@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:16:41.311992Z",
+  "generated_at": "2026-11-28T23:44:13.014323Z",
   "is_demo": false,
   "items": [
     {
@@ -1499,18 +1499,69 @@
       "policy_status": null
     },
     {
-      "id": "bfa3b4b5d6b61449",
-      "category": "tech",
-      "title": "Meta Muse Phone Calls: Our AI Agent Called Nespresso - Stark Insider",
-      "summary": "Meta Muse Phone Calls: Our AI Agent Called Nespresso Stark Insider",
+      "id": "0723acac520fc612",
+      "category": "world",
+      "title": "Victorian election 2026 live results: Wilson win a ‘stunning and catastrophic rejection’ of Labor, Paterson says; One Nation hopeful of winning 3-4 seats",
+      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in gover",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUDZibno5bktBSGlDeDVDVWlvM3VUVW1Tc0tCREkxY2ZXUEtvczM2akgtVEIwSWpUTUdlbVVhVS1mTE9IWXhEOFNMOG9KeTQwQllySXloTWtnTVhhZFhRQXVLbUlvckVDbW0xT2hXaXBoUHZOUnR0TGdQRTEtYnYzbFpGWjI3bnM?oc=5",
+      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-11-28T23:33:25Z",
+      "first_seen": "2026-11-28T23:44:13.014323Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "a36c4f23425c839d",
+      "category": "tech",
+      "title": "Global Privacy Assembly tells AI agent makers privacy law already applies - PPC Land",
+      "summary": "Global Privacy Assembly tells AI agent makers privacy law already applies PPC Land",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0tiUllZMnFjTjE4MUl4XzdFTUdaVi1ScXpldU9kTTZDd2xxV28wUnN0NzgyYXRqX04xajlmQkh1X3ctR2ZXVE5jY2RVM21Hb2FySmxJLTI5RDItMHdmWlU0RUNaWlhuOGhCZDF0ZnpvVkwzeUI1VXVkU0o3ZF9wNjE3WHpPTU54RDNJX0tKMkFrNV93akE?oc=5",
       "source": "AI 行业 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-11-28T19:09:18Z",
-      "first_seen": "2026-11-28T20:16:41.311992Z",
+      "published_at": "2026-11-28T21:35:45Z",
+      "first_seen": "2026-11-28T23:44:13.014323Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f49c9eac0d204a60",
+      "category": "investing",
+      "title": "Apple's (NASDAQ: AAPL) Growing Weight In Vanguard's (NYSEMKT: VUG) $221B Growth ETF Raises Valuation Concerns Heading Into 2027 - Foreign Policy Journal",
+      "summary": "Apple's (NASDAQ: AAPL) Growing Weight In Vanguard's (NYSEMKT: VUG) $221B Growth ETF Raises Valuation Concerns Heading Into 2027 Foreign Policy Journal",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSTVPbDYxdUw2T1JMZWFaX2ZZcy1sNy1IQ0pIQjBGX283dTd1NXZfbzlDcmkweXVsMHVsZkF2RU56NGw0T3FIUGF4a01vMTlua0xBODBIdmV6WXdGTks1WmdhcGcyNE1mYkhxaXZpZms0TDhLZDdhWjAwYkkteWN6d1RwVW1Fc1ktTkRmekZxdFgtV2gwUGcwYndqczBaRW9YbHRQdGtrWUNpcXlVVDJ0LTBWVm55dTdaWEprZkRGS3hfcmpQSUdfaXRpWko2TXdmUTBobWVmRGZOQnlHeHZjZUFPNFdqbUU1a2swVXowWm13Z0l0YV9qTWxRQQ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-11-28T20:40:00Z",
+      "first_seen": "2026-11-28T23:44:13.014323Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "61db941da7565cae",
+      "category": "investing",
+      "title": "iShares Core S&P 500 UCITS ETF (CSSPXZ.XC) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "summary": "iShares Core S&P 500 UCITS ETF (CSSPXZ.XC) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rZlNTOEtwUGE0dmxEZHFkcHp3eVV4QnBNSU95dFRJVEpDLUVMTHF2RFdUbFRsMVdKSXNDMTU3Vy1pa0pxcVdfbFVIc2ZhWFB4dndPMmZXUTV6WldSblkzZ2NlNWR6QzZq?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-11-28T18:24:14Z",
+      "first_seen": "2026-11-28T23:44:13.014323Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1621,7 +1672,7 @@
       "id": "64d9f1a151020272",
       "category": "world",
       "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-      "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone fea",
+      "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals ce",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -1885,40 +1936,6 @@
       "source_kind": "media",
       "published_at": "2026-11-27T14:00:13Z",
       "first_seen": "2026-11-27T16:34:59.234434Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b64f42164d072412",
-      "category": "investing",
-      "title": "BofA Sees S&P 500 Rising 8% in 2027: Are Your ETFs Ready for a Soft Landing? - The Globe and Mail",
-      "summary": "BofA Sees S&P 500 Rising 8% in 2027: Are Your ETFs Ready for a Soft Landing? The Globe and Mail",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLXhOOGgxTzVLUUVSb3hLZVRack9lMDJlNE9GWWNQYmF1ZXRScUl1YzctTXFPNzlOSDB3UjNoUS1ua2VsdWRyLWJrSktCdWUyWWtpbnc1cEM1Ry1velhvUmVyam9OckVCeFdOeDhNdnFmVlBKOVhydEU1QVRRZms0OEl4N05BVUZVeUNEaU5FWnBSSXdvc2JLdXpwQWRUSmJIeW9Md2ZvN1kyZ1VPRDUtV3A0Z2RKYTNjNTdqUXRQdUdRaFJxb1RFOWxUTjdSMFRXc09kakpTV251RF9aODZaTDZjaEdNZE5kbmVZR1Jn?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-27T13:31:41Z",
-      "first_seen": "2026-11-27T16:34:59.234434Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "2251bfa01e4af25c",
-      "category": "investing",
-      "title": "Japan plans new restrictions on DeFi and non-custodial crypto wallets - Traders Union",
-      "summary": "Japan plans new restrictions on DeFi and non-custodial crypto wallets Traders Union",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjB0Nm5RZVE4Q0o4SG1LT29JbFZmVGJkYUVoNUpBWUc4SE9obmVmT2xzcmJzck9oUlJ4UFRpZlJuSVhKQVVBNTdYa1ZubHB3S2wxV0MyOUNWNE90SDQ3UUpVN1UxTEdDZmNCSHpRNUg5SV9FaUhtSDZfSHROUS1xYmNmMndKbUFtZ213UlFTelVLOFBhZDBZ?oc=5",
-      "source": "Web3 监管 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-27T13:03:57Z",
-      "first_seen": "2026-11-27T21:26:29.404166Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2196,10 +2213,61 @@
       "policy_status": null
     },
     {
+      "id": "4c010d619032a5af",
+      "category": "world",
+      "title": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力 - 中国经济网",
+      "summary": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TZThBMVFNVTJvVldMckRYUW04NzZxRklaS2k2OF80OWJLQTJOMXk0eFVpZWgzc2tqclVublJqblNjLTBfTEtUdkdBY0FRd0Y3U2p5c0tvajFmMERocGxQVmFxU3FSZ1l0Q0JaY2p5bw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-11-28T23:15:00Z",
+      "first_seen": "2026-11-28T23:44:13.014323Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "4e43ece25dd2dfe6",
+      "category": "world",
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-11-28T21:47:53Z",
+      "first_seen": "2026-11-28T23:44:13.014323Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c4fa02f571f3e165",
+      "category": "world",
+      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+      "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mount",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-11-28T21:40:35Z",
+      "first_seen": "2026-11-28T23:44:13.014323Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "2162f02bfc7ad104",
       "category": "world",
       "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-      "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minist",
+      "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival The Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime mi",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -2266,7 +2334,7 @@
     {
       "id": "fab1466cd5d585c2",
       "category": "world",
-      "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+      "title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
       "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone fe",
       "title_zh": "",
       "summary_zh": "",
@@ -2298,74 +2366,6 @@
       "policy_status": null
     },
     {
-      "id": "83723fd30aef772f",
-      "category": "world",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-11-28T11:35:34Z",
-      "first_seen": "2026-11-28T15:26:53.025004Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1cd49b99b243d440",
-      "category": "world",
-      "title": "Spain to vote in election that could put far right in power for first time since Franco",
-      "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in governme",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-11-28T11:00:39Z",
-      "first_seen": "2026-11-28T15:26:53.025004Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8bb039eb82f88fe1",
-      "category": "world",
-      "title": "章俊：全球和中国经济展望——在分歧和共识中前行 - 东方财富",
-      "summary": "章俊：全球和中国经济展望——在分歧和共识中前行 东方财富",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wRzA0Ny1tbHdERFV3N0swRnBYOGx4dnJUdEtVRzJnNHdsWjZlQWpTTVhsSGdNMkotUUFON3huTTZZT1hxS0o4c1pQYkpFcXM1VzdvbnhtNFJqOG5IejBMVFJMQjlsQQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-28T07:12:16Z",
-      "first_seen": "2026-11-28T07:53:16.858997Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "9f13d63d69bf8eaf",
-      "category": "world",
-      "title": "中国经济面面观｜赛事经济站上新风口 - 凤凰网",
-      "summary": "中国经济面面观｜赛事经济站上新风口 凤凰网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwaER4Z0Q5V0NLeDNfZEVGd3FzTDIwR3pNVE0wYVZ6eGEyZ05ZUEh3d3RTNmlyNFhRX0ZkV3V3YXhSTXBkSXlHaw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-28T05:37:37Z",
-      "first_seen": "2026-11-28T15:26:53.025004Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "22d156ca8bd4a905",
       "category": "immigration",
       "title": "Approved Premises - Residential Worker - West Yorkshire (Ref: 24679) - Civil Service Jobs",
@@ -2387,8 +2387,8 @@
     "world": [
       "666f43bd74281a99",
       "63b7c41c8dd632de",
-      "b6ec5dd91363cbd7",
-      "86af042112488be8"
+      "0723acac520fc612",
+      "b6ec5dd91363cbd7"
     ],
     "tech": [
       "aa03895220cf1592",
@@ -2440,7 +2440,7 @@
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 9
       },
       {
         "name": "香港入境事务处 · Google 索引",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 19
+        "items": 13
       },
       {
         "name": "MIT Technology Review",
@@ -2531,13 +2531,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 20
+        "items": 19
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 6
+        "items": 9
       }
     ]
   }
