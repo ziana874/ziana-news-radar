@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:28:32.845138Z",
+  "generated_at": "2026-11-29T20:40:32.652714Z",
   "is_demo": false,
   "items": [
     {
@@ -1261,23 +1261,6 @@
       "policy_status": "待核验"
     },
     {
-      "id": "ac8657753795d06a",
-      "category": "investing",
-      "title": "Nasdaq slides deeper as Nvidia rout drags S&P 500 and Dow into correction - Crypto Briefing",
-      "summary": "Nasdaq slides deeper as Nvidia rout drags S&P 500 and Dow into correction Crypto Briefing",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Va2ZlcDFLOEJOSDQ0UlRrT1FWeEVLaUU2YV9hSThaRnhob1ZHYTRWVHllMEwxeGtWdFdxSTRpX3lnVHlhcXd3eUV6N3FoZlhkZ0E5d3ZyS0JpWGdRMklmelQ4dDZsTzRTNVZZTXRaZ3hSM2hCUzNaUDB3?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-22T17:36:13Z",
-      "first_seen": "2026-11-22T19:49:22.222982Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "8ef5a00509a87f31",
       "category": "immigration",
       "title": "Child of a New Zealander Visitor Visa - Immigration New Zealand",
@@ -1499,18 +1482,69 @@
       "policy_status": null
     },
     {
-      "id": "b985f2b2a03e7f1f",
-      "category": "tech",
-      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Globe and Mail",
-      "summary": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. The Globe and Mail",
+      "id": "eef7045cce38def0",
+      "category": "world",
+      "title": "Voting closes in Spain as poll puts rightwing parties on course for potential majority – Europe live",
+      "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spen",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNUlEdnFfbUpKTXZybHZDb040R3hUdlR6cVdZa0d1cTY2MTBueGxOM0ZSMF9Gbm52ZzZyZjBjYWthYmZkMmtRa2ZTS1BNNTZfSWJkSnN0UUNpbWs4UHV3SmFtZlVFUVBoeHVqeU92cXpHVDVSWXQ5TllOSnVPLTNOUUZxZ3ZhTUhRV2VzTFNCdENQcy1LMUt2OUFrX2ZmU3FHSFpFZ1hwdDlxdXFTWkFjek53RTJkWHBvdEdXNjBuZmh2NXRtZk55Y3owWFU3MG0yd3NwOVBPLVRyNnhmTldMS2ptSy1sOWhGbklwSm40NnRYQUdEQnZMaGdldWh5MUsyb2c?oc=5",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-11-29T20:33:39Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "006a6b3e91386af8",
+      "category": "tech",
+      "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots - Business Insider",
+      "summary": "Leopold Aschenbrenner’s next big AI bet: billions of robots Business Insider",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGZUZTljenN0aFhhMXRDemJTNGpnVDhHYTFwOEtvZ1FxemFoWFU4bTA1VThIZDhxTm4tZTA5SlVkU2J6dWduaVpQcFVXUGowMHpEWnNuSUJILTE2R1hXbHo1TkpjQVpxaWVKRS1tajRFTngxWE5vMU9sdUU0U0o2U014Y1cyc1N3MjVyVUQzdzJWZ2xoMVB0TjIyZlZkN3JaMlRPTUNST1NRV01iYXc?oc=5",
       "source": "AI 行业 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-11-29T14:55:40Z",
-      "first_seen": "2026-11-29T15:28:32.845138Z",
+      "published_at": "2026-11-29T20:12:00Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "19b434bfd60ce398",
+      "category": "world",
+      "title": "Spanish general election 2026: live results",
+      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament: the senate and the cong",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-11-29T20:03:21Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "ad3be04ed73a86ad",
+      "category": "investing",
+      "title": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater - Bitcoin News",
+      "summary": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater Bitcoin News",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDJSekNzWHAwaG9lQTVEWjFOZ1RZSGRGSHZOSG9mb3FPSEtPMExWcS1nX3VCS3dVM3ZyQ2ZYZFdQZnZCdVQ2Qy1LV0FmajdZYUhSWUtod3dSR1JMcWZPZzRFSGJDV2lUSWpoeHVfaS1ENWFub1Bub3RwcVI1TUJsUWt5T0dpdlNLdERoUm16MXFvamZXUlEtSW9UbTB3c3JBVGpKSmtfS2NYUG5rVjI2VXJR?oc=5",
+      "source": "Web3 监管 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-11-29T16:58:00Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1562,6 +1596,23 @@
       "source_kind": "media",
       "published_at": "2026-11-29T10:34:59Z",
       "first_seen": "2026-11-29T15:28:32.845138Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3d3c5f60cedd2930",
+      "category": "world",
+      "title": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力- 中国日报网 - China Daily",
+      "summary": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力- 中国日报网 China Daily",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lbG8ySVdKS1lFNUdJVHp6NFlXLW9jN1BlNEZHZGVMRE53UUdKdWxRdF9ZRXk1cmhWNnQ5andUUmdVOWxIdGFOa3JibHRKWXBobUJOZkVaeTNGeGZyNTNwOHdZbHZoak9IeGowSXhoZmlUbkQ0c0xROW03RVQtTkk?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-11-29T08:02:04Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2213,6 +2264,40 @@
       "policy_status": null
     },
     {
+      "id": "926735ca4b4bb36d",
+      "category": "world",
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns C",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-11-29T17:48:30Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "4b48104227cde672",
+      "category": "world",
+      "title": "SpaceX市值要等于中国经济的5百万倍？马斯克这个疯狂设想，暗藏杀招 - Sohu",
+      "summary": "SpaceX市值要等于中国经济的5百万倍？马斯克这个疯狂设想，暗藏杀招 Sohu",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUlFYmhGME5YMFhCYWppQ2ZkRFZ2d0cyMVJBQU9xU2hxRmdYZ05wdTRTU3hGbFppdVA3blBWdVB1OUhMa1Z5U1BnZXVxQmFIbVhiT0lWT2RQcVlRNk5CNm13V2RGYWRjM2ZWcHhzdDM0enVGQ1dmeXRvY1IyMXZqN1A1eGlCWnhySzZPbw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-11-29T16:15:41Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "2162f02bfc7ad104",
       "category": "world",
       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
@@ -2225,6 +2310,23 @@
       "source_kind": "media",
       "published_at": "2026-11-29T14:58:55Z",
       "first_seen": "2026-11-29T15:28:32.845138Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "5d439cd16f108d25",
+      "category": "world",
+      "title": "中国经济大讲堂 | 剖析具身智能产业新机遇 - 经济频道",
+      "summary": "中国经济大讲堂 | 剖析具身智能产业新机遇 经济频道",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NWnpKYU1TbUFGMS11dnV4NFJNMnB5dkNvVDhaUGlfeXhoTURfeFFTT0xpaVlKQU85TlBjcEZWYkxlRXVicDlUZ1c4OURCSHhFSzdRWnZLVkRiMUtya0ttWVA4TlpaSnpjWEd1ZFg1U0hKTlA0MGlndUFDWQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-11-29T14:53:00Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2249,8 +2351,8 @@
     {
       "id": "6dead00c43de7b67",
       "category": "world",
-      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-      "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -2264,120 +2366,18 @@
       "policy_status": null
     },
     {
-      "id": "b948b59b0178ebf8",
-      "category": "world",
-      "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
-      "summary": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government Beleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus T",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-11-29T14:00:14Z",
-      "first_seen": "2026-11-29T15:28:32.845138Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1af6f54f6508ebc7",
-      "category": "world",
-      "title": "Why Spain's election is so important",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-11-29T08:41:47Z",
-      "first_seen": "2026-11-29T15:28:32.845138Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "80d1b6dae3e35b47",
-      "category": "world",
-      "title": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力 - 光明网",
-      "summary": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力 光明网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RNnRVWUJtM0RzSDlJTkpZdVphVERtd2hGSU9ZNmRfeHJHTm0zOGYyTlVQR0RoUlFLc2hkV0Y1aGxVaVA5NlFhVDRZQUU1MC0yTDdTSkdZWEctbk1hMXpvSkpZYkROQQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-29T08:39:49Z",
-      "first_seen": "2026-11-29T15:28:32.845138Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "37ba8d4d9beeb424",
-      "category": "world",
-      "title": "外媒关注中国经济持续向好多个积极信号 - 中国新闻网",
-      "summary": "外媒关注中国经济持续向好多个积极信号 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SYTdmZV9ZelU4T0lxSmcwcXVfSks0TGxhUDQxQTNoeDVGWXVNc2trZWJsUTRDb1pTOC1zb0g2WDZvM25kUUVnQXd2MWNwVGV6Nl9UWWtmUFVkR0JRaVllcVh0R0pnVDF4?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-29T07:55:26Z",
-      "first_seen": "2026-11-29T15:28:32.845138Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c3692e1e294fa122",
-      "category": "world",
-      "title": "#媒体原创 第二十一届中国经济论坛在南沙开幕。大咖齐聚“湾区之心”共话中国经济持续向新向优向好。#中国经济论坛 #南沙 #粤港澳大湾区 #十五五 （[原创]记者：周巍、王丹阳、丁一宁、江皓轩、邓鼎园；编辑：张子皓；审签：郑紫薇） - Sohu",
-      "summary": "#媒体原创 第二十一届中国经济论坛在南沙开幕。大咖齐聚“湾区之心”共话中国经济持续向新向优向好。#中国经济论坛 #南沙 #粤港澳大湾区 #十五五 （[原创]记者：周巍、王丹阳、丁一宁、江皓轩、邓鼎园；编辑：张子皓；审签：郑紫薇） Sohu",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmdnZDX0RGSG1xdmVsWWlWcERnaTJQQW9fYXBGd1F2OFJZSEx4c0RfRGtydk43LWdpcWFvTGlYR3Y4YW5rTi1TWThpZmJiSjJVT0Jxejhn?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-29T07:48:52Z",
-      "first_seen": "2026-11-29T15:28:32.845138Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cbea02317f4b3fe5",
-      "category": "world",
-      "title": "在“湾区之心”，读懂中国经济向新向优向好 - 21财经",
-      "summary": "在“湾区之心”，读懂中国经济向新向优向好 21财经",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTm02cFFYZUZ5M3M1QkUxTmxncEZlS1Y0azRhaU1Nc1dnNWFyODlCZW9CWlJMdXozYlVnVkhKa05vMWVtWm9SUzlrejNsLWxqeFZvWjNnVFZIbzNQUndHMkZLNmRZQXBNSy01b0pqNU4tYmQyOTZVYzNEN3R6QlktRkxnVTBoVlNGTndMMWY0Yw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-29T07:19:58Z",
-      "first_seen": "2026-11-29T15:28:32.845138Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "22d156ca8bd4a905",
+      "id": "7c163d2c1c2c38f1",
       "category": "immigration",
-      "title": "Approved Premises - Residential Worker - West Yorkshire (Ref: 24679) - Civil Service Jobs",
-      "summary": "Approved Premises - Residential Worker - West Yorkshire (Ref: 24679) Civil Service Jobs",
+      "title": "Approved Premises Residential Worker (Ref: 24289) - Civil Service Jobs",
+      "summary": "Approved Premises Residential Worker (Ref: 24289) Civil Service Jobs",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DUnRGMXA5YU90cDBWTXNuZ0kxU0d1LXJfVHhFWnU3RndjVmZTblY3YzNSaDcwc0xGYlhkbEJ5SE5keXN3QjR0OFVDamFUQmdKa1ZCN1NZWXBrOVkyaVF1S0ZfMVhNcUVTUW9sVzdpR2NpellZTFZBMDVn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU0VLUWJMY3R6WlJ6VnNwcFdOSGNZRGJZa3Uyd3JkUDlaTnVic055WThFNHp3Vk1sVXF3M3NkY0ZsUFEwWmFPQUNsZ1lpY3lGUUZaWkpJS2Y0eXJBdmo4VmlwU19Mb084SVZ1RHNncDBvSDhXR1dKWmo3RENBc3JqQUZjZUNOaXgtWnNTZ2Y1NV9PaWxoN0hKRVg0dU02TElfY2ppbHpVV2JySnE1Z2dUWjVkN2NIRmlNRUt4Q0M0ZmRVSUR4VDZRdzlHV3d6WnNZTlQ0SERydU03bl80S1Nn?oc=5",
       "source": "英国移民政策 · Google 索引",
       "source_kind": "index",
-      "published_at": "2026-11-27T17:45:03Z",
-      "first_seen": "2026-11-28T15:26:53.025004Z",
+      "published_at": "2026-11-28T22:40:43Z",
+      "first_seen": "2026-11-29T20:40:32.652714Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": "待核验"
@@ -2387,8 +2387,8 @@
     "world": [
       "666f43bd74281a99",
       "63b7c41c8dd632de",
-      "1f86646e888e1dbe",
-      "1cd49b99b243d440"
+      "eef7045cce38def0",
+      "19b434bfd60ce398"
     ],
     "tech": [
       "aa03895220cf1592",
@@ -2422,7 +2422,7 @@
         "name": "加拿大 IRCC 官方新闻",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "name": "新西兰移民官网 · Google 索引",
@@ -2440,13 +2440,13 @@
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "name": "CoinDesk",
@@ -2519,7 +2519,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 24
+        "items": 25
       },
       {
         "name": "The Guardian World",
@@ -2531,13 +2531,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 19
+        "items": 21
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 8
+        "items": 6
       }
     ]
   }
