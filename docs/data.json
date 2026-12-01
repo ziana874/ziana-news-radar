@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:02:08.342796Z",
+  "generated_at": "2026-12-01T02:31:26.427040Z",
   "is_demo": false,
   "items": [
     {
@@ -217,7 +217,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-11-30T14:00:00Z",
+      "published_at": "2026-11-30T22:54:35Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -460,6 +460,40 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "72fb411c854c3834",
+      "category": "world",
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing ha",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-11-30T21:23:57Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "539f08d68fd999ff",
+      "category": "investing",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "summary": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "source": "CoinDesk",
+      "source_kind": "media",
+      "published_at": "2026-11-30T20:38:01Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "559f6e86deab4cdb",
@@ -819,23 +853,6 @@
       "policy_status": null
     },
     {
-      "id": "63b7c41c8dd632de",
-      "category": "world",
-      "title": "中国经济圆桌会丨专家：我国服务贸易呈现持续增长、结构向优良好态势- 中国日报网 - China Daily",
-      "summary": "中国经济圆桌会丨专家：我国服务贸易呈现持续增长、结构向优良好态势- 中国日报网 China Daily",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzhQU3JJUk56OUtOMGRPbkY4QmRldU5rcEswVWZVZGJ2TWE4QW41azltZ29ZRVlfR2lrU2RkMFVYMWtmWWNHRDcwdUFEeklfVHZneVJOOVhRdDlMSFlwaXczRkw0dzgwUmlOeXNyamxvTVU0dG12RjVjaVZxLVlUbWhwSQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-26T02:02:13Z",
-      "first_seen": "2026-11-26T08:24:28.559448Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "88ddba8ed585d607",
       "category": "tech",
       "title": "AXTI vs. ASX: Which AI Semiconductor Stock Is the Better Buy Now? - Zacks Investment Research",
@@ -1176,40 +1193,6 @@
       "policy_status": null
     },
     {
-      "id": "baa553fc96c46e8e",
-      "category": "investing",
-      "title": "Green Week Ahead? Nvidia Futures Rip 6%, Nasdaq and S&P 500 Futures Snap Back 2% - BeInCrypto",
-      "summary": "Green Week Ahead? Nvidia Futures Rip 6%, Nasdaq and S&P 500 Futures Snap Back 2% BeInCrypto",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NZ29ZSk81dEVOd2xCaXVveE16N0MzZjJRdFpYSkpmWHNjRlBnUjM1VXdtWjdDQ1VncnJfbktGdkNIRkJNQVhaTEFETVE2UFNob2lzZGN4bzBjeXd6VDRqcXZyR3lJY2xibFhPVXFR?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-24T02:00:00Z",
-      "first_seen": "2026-11-24T03:58:45.574119Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "124784440d83de35",
-      "category": "investing",
-      "title": "The Last Time the Fed Kept Raising Rates, the S&P 500 Fell 25%. History Says Long-Term Investors Still Came Out Ahead. - The Motley Fool",
-      "summary": "The Last Time the Fed Kept Raising Rates, the S&P 500 Fell 25%. History Says Long-Term Investors Still Came Out Ahead. The Motley Fool",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRUZCbjZNS2NMWjhiM3ZGdmxTYkQyWEZVMnEza1kyQWFhVGMyT25RWGlkV1lJUDI4UE4tbGZwb1BrYWhRd1JCTWpaNkVQVWlWY3U0eEd2Q1R0OUhIZ1RTLTl5bDVrSm1WRk5zVGp4VE1jYi1IUHY2MzhpWGlNZ2JxTnFVV3hnalJSaGFONmdWVERxZEl4WFFGMWZNV1ZnWEhMcV9TV0NMYWdsZTAta2FFYmxRd09iUk5oMlRKYllVaVg1YVUzRTNDYzVqUktHRF9GQ0p3eEZXeDFNMlpS?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-23T21:18:10Z",
-      "first_seen": "2026-11-24T00:00:34.407860Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "370c1b625f174bb1",
       "category": "immigration",
       "title": "Post-Study and Short-Term Graduate Work Visas now on enhanced Immigration Online - Immigration New Zealand",
@@ -1448,6 +1431,40 @@
       "policy_status": null
     },
     {
+      "id": "aac0e76f1a40fcc9",
+      "category": "world",
+      "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
+      "summary": "Last federal election showed Victorian government ‘was not a positive for us’, says prime minister in first detailed comments since Victorian election Get our daily political email , free app or daily news podcast Anthony Albanese has sough",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-01T01:55:08Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "9e50e626509bd1af",
+      "category": "investing",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-11-30T22:37:43Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "fa737c9a1113c4e5",
       "category": "world",
       "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
@@ -1502,7 +1519,7 @@
       "id": "f94439f37e11003b",
       "category": "world",
       "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
-      "summary": "Centre-right politician to lead minority government after key party in left-leaning bloc switches sides Europe live – latest updates Ulf Kristersson has been re-elected as Sweden’s prime minister to lead a new right-leaning minority governm",
+      "summary": "Centre-right politician to lead minority government after key party in left-leaning bloc switches sides Ulf Kristersson has been re-elected as Sweden’s prime minister to lead a new right-leaning minority government after a key party in a le",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -2247,103 +2264,86 @@
       "policy_status": null
     },
     {
-      "id": "e985cff163de6f0f",
+      "id": "180e45e97f8c6cf7",
       "category": "world",
-      "title": "What we know about Trump's Thanksgiving tariffs",
-      "summary": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs.",
+      "title": "当前中国经济问答①｜前三季度增速4.6%怎么看？ - 新浪新闻_手机新浪网",
+      "summary": "当前中国经济问答①｜前三季度增速4.6%怎么看？ 新浪新闻_手机新浪网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-11-25T19:38:05Z",
-      "first_seen": "2026-11-26T01:48:54.719402Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "fb6e2a7c6c239be0",
-      "category": "world",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-11-30T18:41:40Z",
-      "first_seen": "2026-11-30T19:02:08.342796Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "32be518ac73d988f",
-      "category": "world",
-      "title": "陈吉宁落马冲击扩大 中国经济两大引擎恐熄火 - 文学城",
-      "summary": "陈吉宁落马冲击扩大 中国经济两大引擎恐熄火 文学城",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tUjYwVGtNelF3bno2ajdxbDRNZ3lvNDh4dXlZWTVkclB4dlRmVnNHZnF1WnE2dE4weXU3VXFYSDZodlpUZ19WSEFSYWNEODZBQjFkdFI4dDlGY21kNTdDOFVRTjB6M0hM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BT3laNXc1Zy1BVDE3NGNiNzJVVzdDWndmOEF5ZDV3dDRFMDNYX1c2TkRIYmIzN3lUb2RuOTlLOENFZFJXR3pHaGVGY0daR1VTYzcwQTU3d3VIaVVyalZFTG5LVHpHck5EeS1XNlBULWppT1dUZEJBLXpEc0xTNFk?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-11-30T16:50:39Z",
-      "first_seen": "2026-11-30T19:02:08.342796Z",
+      "published_at": "2026-12-01T02:11:51Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "b476f8de440dded1",
+      "id": "a46d2556542390ad",
       "category": "world",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "title": "Race to save chainsawed King Jarrah south of Perth could involve transplanting sapwood from another tree",
+      "summary": "WA government won’t reveal its plan but experts say damaged trees – even those vandalised with a chainsaw – can survive if there’s swift intervention Get our breaking news email , free app or daily news podcast Tree experts say the 500-year",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
+      "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-11-30T15:46:43Z",
-      "first_seen": "2026-11-30T19:02:08.342796Z",
+      "published_at": "2026-12-01T01:29:58Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "4eb0db90b59e66e3",
+      "id": "8a4c94fa0a9e496c",
       "category": "world",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "title": "North Korea's Kim Jong Un heads to China for state visit",
+      "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-11-30T15:42:06Z",
-      "first_seen": "2026-11-30T19:02:08.342796Z",
+      "published_at": "2026-12-01T01:11:55Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "53ada6bc57c81187",
+      "id": "e89faa2945805af6",
       "category": "world",
-      "title": "Spain's likely new leader looks to his right as coalition looms",
-      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "title": "时报论坛丨从11月PMI看中国经济的积极变化 - Sohu",
+      "summary": "时报论坛丨从11月PMI看中国经济的积极变化 Sohu",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcl9qY3VScUZ4dE4zZjVkYk5UUFRRa3NWT3dnRm5GUzBUSFR3bzZkS3dBUHFQN0VCdmFVRVZoOTV0YlRiLW55eE1QUTNKbGdaakpaczNvVWJSSXFSME9CdFFaTlAyZXRqb3FveDY3N1hKYy0wb0c4U3R5cUhNWjl4OERLeENlTGNX?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-01T01:04:45Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "e098fbb5b984fe7d",
+      "category": "world",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-11-30T15:36:37Z",
-      "first_seen": "2026-11-30T19:02:08.342796Z",
+      "published_at": "2026-12-01T00:40:19Z",
+      "first_seen": "2026-12-01T02:31:26.427040Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2385,10 +2385,10 @@
   ],
   "digests": {
     "world": [
+      "72fb411c854c3834",
       "666f43bd74281a99",
-      "63b7c41c8dd632de",
-      "fa737c9a1113c4e5",
-      "f94439f37e11003b"
+      "aac0e76f1a40fcc9",
+      "fa737c9a1113c4e5"
     ],
     "tech": [
       "aa03895220cf1592",
@@ -2434,13 +2434,13 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 21
+        "items": 22
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "name": "香港入境事务处 · Google 索引",
@@ -2464,13 +2464,14 @@
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
         "ok": true,
-        "items": 32
+        "items": 35
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
       },
       {
         "name": "美国美联储官方公告",
@@ -2481,9 +2482,8 @@
       {
         "name": "AI 行业 · Google 新闻索引",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI%20agent%20OR%20semiconductor%20OR%20robotics%20when%3A3d&hl=zh-CN&gl=US&cei"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "Ars Technica",
@@ -2495,7 +2495,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 13
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2519,25 +2519,25 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 26
+        "items": 29
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 33
+        "items": 32
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 20
+        "items": 14
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 10
+        "items": 7
       }
     ]
   }
