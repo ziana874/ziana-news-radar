@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:37:06.418770Z",
+  "generated_at": "2026-12-03T07:05:13.702050Z",
   "is_demo": false,
   "items": [
     {
@@ -234,7 +234,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-02T13:50:25Z",
+      "published_at": "2026-12-03T06:00:00Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -494,6 +494,40 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "71c1c4a800cf7dec",
+      "category": "tech",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "summary": "arXiv:2612.03065v1 Announce Type: new Abstract: We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitio",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://arxiv.org/abs/2612.03065",
+      "source": "arXiv AI 论文",
+      "source_kind": "research",
+      "published_at": "2026-12-03T05:00:00Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "b051015bcf491d83",
+      "category": "tech",
+      "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+      "summary": "arXiv:2612.03187v1 Announce Type: new Abstract: Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptatio",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://arxiv.org/abs/2612.03187",
+      "source": "arXiv AI 论文",
+      "source_kind": "research",
+      "published_at": "2026-12-03T05:00:00Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "1970f7d16a810ea8",
@@ -1193,23 +1227,6 @@
       "policy_status": null
     },
     {
-      "id": "6f6a6b07f17a726f",
-      "category": "tech",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 322 # Comments: 285",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
-      "source": "Hacker News 热门",
-      "source_kind": "community",
-      "published_at": "2026-11-26T09:44:23Z",
-      "first_seen": "2026-11-26T21:41:33.156577Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "370c1b625f174bb1",
       "category": "immigration",
       "title": "Post-Study and Short-Term Graduate Work Visas now on enhanced Immigration Online - Immigration New Zealand",
@@ -1412,6 +1429,57 @@
       "score": 10,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "dff2a03d95844336",
+      "category": "investing",
+      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+      "summary": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+      "source": "CoinDesk",
+      "source_kind": "media",
+      "published_at": "2026-12-03T05:45:09Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "dc00521067286851",
+      "category": "world",
+      "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+      "summary": "Former opposition leader John Pesutto nominated to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Victorian election results: live votes tracker, map and seat counts Get our daily political email ,",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-03T04:58:52Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "2ac0d4cdc8949e31",
+      "category": "investing",
+      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+      "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-02T22:04:48Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "79335d3456881135",
@@ -1749,57 +1817,6 @@
       "source_kind": "index",
       "published_at": "2026-12-02T09:27:18Z",
       "first_seen": "2026-12-02T10:58:35.221998Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "afff6bbdbd0deff8",
-      "category": "investing",
-      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets - Cryptonews",
-      "summary": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets Cryptonews",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQTZaYlZzQVJmRE9CTnJyTEVyTUk1a3pVYV9vZXh2Ty1zUTNIblpSQmxjZmdfb2tRX1pvbUxKX19QeDREUnktTVVxUFJmT0k0TEtsMGhIOEpLN0ozSkVQVTUwNVgwcUdSQVlXRDNLNVo?oc=5",
-      "source": "Web3 监管 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-02T08:46:36Z",
-      "first_seen": "2026-12-02T15:10:04.429916Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "54d7ddc8fc00a763",
-      "category": "investing",
-      "title": "Vanguard S&P 500 ETF (VOO) stock price, news, quote and history - Yahoo Finance UK",
-      "summary": "Vanguard S&P 500 ETF (VOO) stock price, news, quote and history Yahoo Finance UK",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAycXl6T3hzWGdUMkpyOXkwTmNQb0Rsci1KODlZQ011UjJlMWxreGpqeUx4ZzN4aGZucWw2WTNJY3E2aXJQWkV6NU5pdlpBTmlk?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-02T08:37:43Z",
-      "first_seen": "2026-12-02T02:12:05.382986Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "536a63fa2229b821",
-      "category": "tech",
-      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
-      "summary": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large lang",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.00323",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-02T05:00:00Z",
-      "first_seen": "2026-12-02T21:37:06.418770Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2230,17 +2247,85 @@
       "policy_status": null
     },
     {
+      "id": "3d4765a637e3d835",
+      "category": "world",
+      "title": "Queensland to limit public service workers’ compensation claims for psychological injury under proposed laws",
+      "summary": "Bill will also give minister powers to halt industrial action by public sector workers Get our daily political email , free app or daily news podcast Queensland parliament is set to limit public sector workers’ ability to get compensation f",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-03T06:21:28Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "56152db95f9d7d77",
+      "category": "world",
+      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have ",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-03T05:00:42Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f6da29eccc57ce68",
+      "category": "world",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-03T03:32:31Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "6e50bde3818874d4",
+      "category": "world",
+      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-03T03:00:38Z",
+      "first_seen": "2026-12-03T07:05:13.702050Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "c62347ff0ec8cd7e",
       "category": "world",
       "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-02T17:43:20Z",
+      "published_at": "2026-12-02T23:41:16Z",
       "first_seen": "2026-12-02T21:37:06.418770Z",
       "score": 6,
       "ai_generated": false,
@@ -2296,99 +2381,14 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "c6e57a6ef8e54af7",
-      "category": "world",
-      "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-      "summary": "Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate Iran’s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for possible street prot",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-02T16:12:06Z",
-      "first_seen": "2026-12-02T21:37:06.418770Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "495e894d8eb40b9e",
-      "category": "world",
-      "title": "当前中国经济问答③｜新动能该如何壮大成势？ - Sohu",
-      "summary": "当前中国经济问答③｜新动能该如何壮大成势？ Sohu",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd29pWV9IekU2RFpoTEJYRlVBWXBhRDllY1phRHdqZU1rQWxLaHlybXJESTJZUF9oeVRvT1JoU2Z6SjNOOG9weGRWQWNDUGMzcGZLZm5sU1hnSWszel91bkNnS1lwSTdqS0N2S1lSV3RsNmYyMmlVRzVyVXVaM2ZOYTl5d1RiWnhYaFF6Mw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-02T15:02:01Z",
-      "first_seen": "2026-12-02T15:10:04.429916Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "272145eecdf680f2",
-      "category": "world",
-      "title": "从世界范围和历史纵深看中国经济 增速领先彰显韧性 - 中华网",
-      "summary": "从世界范围和历史纵深看中国经济 增速领先彰显韧性 中华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95NkVvQWFrNkZiZURtNzFRWTYwT1dodjZMM0d5MEJrdmF6Y1VORlN1Mmt1XzJRVHAtbXlzQlBzOGpoU1FnWWpXTjJJUDdSZ3EtUWlnLS1OMjhDelYzQ0xJTVY1ODJ5akFrMU5IbUttUTQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-02T14:43:58Z",
-      "first_seen": "2026-12-02T15:10:04.429916Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ca87987f414eba3c",
-      "category": "world",
-      "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-      "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting. US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some sup",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-02T14:41:55Z",
-      "first_seen": "2026-12-02T10:58:35.221998Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "7fd05ab82218d119",
-      "category": "world",
-      "title": "Victoria’s election broke the two-party system – and it’s making the count more complex than ever",
-      "summary": "Voters’ shift away from major parties leads to fewer seats where Labor and the Coalition are the final two candidates Victorian election results: live votes tracker, map and seat counts Booth-by-booth: see how the Victorian election was won",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/news/2026/dec/03/vic-election-two-party-system-complex-vote-count-results",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-02T14:00:33Z",
-      "first_seen": "2026-12-02T15:10:04.429916Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
     "world": [
       "e62517463112839b",
       "72fb411c854c3834",
-      "4fdf9f1f64332a50",
-      "51f2e059b7307b73"
+      "dc00521067286851",
+      "4fdf9f1f64332a50"
     ],
     "tech": [
       "7d12242dc5c3cfc1",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 19,
-    "failed": 1,
+    "ok": 11,
+    "failed": 9,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2427,26 +2427,30 @@
       {
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 7
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aimmigration.govt.nz%20visa%20OR%20residence%20when%3A14d&hl=en-NZ&gl="
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aimmi.homeaffairs.gov.au%20visa%20OR%20migration%20when%3A14d&hl=en-AU"
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 5
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Agov.uk%20immigration%20rules%20skilled%20worker%20when%3A14d&hl=en-GB"
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 8
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aimmd.gov.hk%20%E7%B0%BD%E8%AD%89%20OR%20%E4%BA%BA%E6%89%8D%20when%3A3"
       },
       {
         "name": "CoinDesk",
@@ -2463,14 +2467,16 @@
       {
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stablecoin%20OR%20DeFi%20OR%20bitcoin%20regulation%20when%3A7d&hl=zh-CN&gl=U"
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-H"
       },
       {
         "name": "美国美联储官方公告",
@@ -2483,7 +2489,7 @@
         "category": "tech",
         "ok": false,
         "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+agent+OR+semiconductor+OR+robotics+when:3d&hl=en-US&gl=US&ceid=US:en"
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI%20agent%20OR%20semiconductor%20OR%20robotics%20when%3A3d&hl=zh-CN&gl=US&c"
       },
       {
         "name": "Ars Technica",
@@ -2495,7 +2501,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 11
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2525,19 +2531,21 @@
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 32
+        "items": 34
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 19
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%20%E6%94%BF%E7%AD%96%20OR%20%E4%B8%AD%E5%9B%BD%E7%BB%8F%E"
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 6
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%A"
       }
     ]
   }
