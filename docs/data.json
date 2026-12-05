@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:03:05.038577Z",
+  "generated_at": "2026-12-05T07:51:55.462155Z",
   "is_demo": false,
   "items": [
     {
@@ -443,6 +443,23 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "de09ca90ba87dbca",
+      "category": "investing",
+      "title": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud - Bitcoin News",
+      "summary": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud Bitcoin News",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2JXNE16S3NSc29LamFIay0ycXlOVDlZR1ZxUEp3T2R4ZHRic3BoZmdDRnFtWDNNSnUteXBQRVlZLXY2MmQybWdoLWs5OFNmX3E5Yl9BQXEzOW9Qa3R2OFhlZWV6aEFkQjhvS1M1cnhRN29rZ1UxZTFQMFYyWEkzbzBsVVdtUV9uN3lmZkdXUGxZTGh1Q0FnRkJoaEVDNzF6d3N1aW5xSEQ5R1k?oc=5",
+      "source": "Web3 监管 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T02:30:00Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "a8af65183ee896d5",
@@ -1482,6 +1499,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "015b76a64ee3d963",
+      "category": "world",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-05T06:57:02Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "5f9c8940a8fb675f",
+      "category": "investing",
+      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot - Yahoo Finance Singapore",
+      "summary": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot Yahoo Finance Singapore",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSWlVvdGNLTlFXbUJJVEp3bHVFVThhQlFrTkMxSmZZWjctLXRXVmhrYXdHM0ZXc0FZbE40N29LYW1yR0NsMld6clZmendNaUN3ZzZ0MUZCaFZzVjVLZFVTNURidnNzZVlXNm04aGVCUU5CWUs5X0NoNGNqaw?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T01:03:00Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "d0b170d3943740c9",
       "category": "tech",
       "title": "F5 to acquire AI agent security specialist Zenity for $700M - SiliconANGLE",
@@ -1645,7 +1696,7 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xenNXTDRjZk5qbV84OW5SVml4VjhRcjlVcnNfeGlaTTNNWk1tY214VnNCMU9RcXpjZWlncW00dkRSRGpDUHktR2Q2WmlYQ3lY?oc=5",
       "source": "纳指与标普 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-04T16:29:17Z",
+      "published_at": "2026-12-04T16:33:58Z",
       "first_seen": "2026-12-05T01:03:05.038577Z",
       "score": 8,
       "ai_generated": false,
@@ -1714,40 +1765,6 @@
       "source": "Web3 监管 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-04T15:20:25Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "11ed8b3b234cac54",
-      "category": "investing",
-      "title": "State Street SPDR S&P 500 ETF Trust (SPY) stock price, news, quote and history - Yahoo Finance Singapore",
-      "summary": "State Street SPDR S&P 500 ETF Trust (SPY) stock price, news, quote and history Yahoo Finance Singapore",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Jckdlc3YyM2tJWGtFb2ZudWhKYUpZSnU3ZnNXQmZfbXVFcDNKazVUcWZGbUZWZmoxanFWMW5jVTFodk9oaUIxVXd5VUtCR09r?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T14:54:52Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "618f745d8a1cbe3b",
-      "category": "investing",
-      "title": "Here Are the 4 ETFs I'm Holding for Decades, Even if a Recession Is Coming - Nasdaq",
-      "summary": "Here Are the 4 ETFs I'm Holding for Decades, Even if a Recession Is Coming Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUm9zYWdrN0JFMzdXTXdTZWpxX251bDZGczBrWUZNY19rSmxzLVRtWjcwbDlTTlk5UDBqeEkyMWx3blVtYnByUEZpVkNsaVkxV3I3NDliNndYcy1pdkExMHJNb1NXS2lwRVpPbXk1WkltSVNYcmtqUXJIa191NG5NWHoxeXotUzQ3SF93RENDOVBjQk5ORkE?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T14:05:00Z",
       "first_seen": "2026-12-04T20:58:35.098673Z",
       "score": 8,
       "ai_generated": false,
@@ -2060,19 +2077,121 @@
       "policy_status": null
     },
     {
-      "id": "19b434bfd60ce398",
+      "id": "7b3df7de8535281a",
       "category": "world",
-      "title": "Spanish general election 2026: full results",
-      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, th",
+      "title": "中国经济新动能加速汇聚 创新引领未来增长 - 中华网",
+      "summary": "中国经济新动能加速汇聚 创新引领未来增长 中华网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-      "source": "The Guardian World",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmZWZvSUl5WkpRdVdoWlJ6WW9fVHV5bjRNTGJpRW5iWVdQSXVnR3cxcDF6aFM2cld0QlZXZUpHTTJWOGNiMzdmRmV5cWlSTHA4ZVNJMFhZdVVxYVliZk9IT2ZSZlpEMC1uWHdLZjlyOW8?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T06:53:09Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "7849b54dd8f5e5e3",
+      "category": "world",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-11-30T07:44:45Z",
-      "first_seen": "2026-11-29T20:40:32.652714Z",
-      "score": 8,
+      "published_at": "2026-12-05T06:05:38Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c49ef82c5e3e6838",
+      "category": "world",
+      "title": "从小小玩具到文化载体 52TOYS在中国经济论坛讲述IP成长之道 - 凤凰网财经",
+      "summary": "从小小玩具到文化载体 52TOYS在中国经济论坛讲述IP成长之道 凤凰网财经",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10U184aW5tbXZ3Y3JCSzlDWHY5alJwYVE0YThDc1dsZUsxSjczYXdZM0NTc0duVXFqS0VEd1ZBVm44R0I3dDRJTlZLTXRRV1k2?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T03:39:43Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f96bca4b0a719880",
+      "category": "world",
+      "title": "把微调当转向，是对中国经济最深的误读 - 新京报",
+      "summary": "把微调当转向，是对中国经济最深的误读 新京报",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IRlY5SzBOd2g3amlja3JwVVFOZlhodWdXSUowSFBpY0sydjlhRlRWNHFFWFFzQkVMUjdIbjcxYVBhSUVXV3ZyWnRCQzBVWkEzbUVncUNYTS1RVW1nLVJtQzJISEI?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T02:24:00Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c0147bb9634d841e",
+      "category": "world",
+      "title": "当前中国经济问答 投资结构优化助力增长 - 中华网",
+      "summary": "当前中国经济问答 投资结构优化助力增长 中华网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xS2VQVXZnNTRDQW9zaHVHek5pZWNoMGRBVU5PRHlkMlJsTnlEYzlkeHBVQ2RsT0d4QjNjT1NRb1dfWEEzdTU0NzdjVFotMld1S0RidjNxNEJpTGxtbmRUcE5zQWtpVERVOG4xMVBKRW4?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T02:10:59Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1924e6cb55273c42",
+      "category": "world",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-05T01:32:28Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "dcccec145e11c570",
+      "category": "world",
+      "title": "好评中国·“经”彩开局丨创新驱动，让中国企业发展更有后劲 - 中国经济网",
+      "summary": "好评中国·“经”彩开局丨创新驱动，让中国企业发展更有后劲 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vdVZjT2pXakxNb29HQkxjemhta2I5d1dkZ0JsMlhEdnBYS2NDcW52TGdaLUdaYUtYdmJpMmxoUzVVRDJldDE4dy1RNTMyYnBUakFySjYxeEs3SWx3RG5HVlRMYlZzd0NRWUE?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T00:00:00Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
@@ -2213,123 +2332,21 @@
       "policy_status": null
     },
     {
-      "id": "30e89647b2debf21",
-      "category": "world",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "summary": "Economists had expected the economy to add 90,000 in the month.",
+      "id": "3687d128467cd698",
+      "category": "immigration",
+      "title": "Archive: Immigration Rules - GOV.UK",
+      "summary": "Archive: Immigration Rules GOV.UK",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-04T14:59:42Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "4d718b7a36196e9b",
-      "category": "world",
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has ret",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-04T14:14:50Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "91357d3317b1727c",
-      "category": "world",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC China",
-      "source_kind": "media",
-      "published_at": "2026-12-04T12:41:08Z",
-      "first_seen": "2026-12-04T01:07:54.213404Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c40ae26d54a8aeda",
-      "category": "world",
-      "title": "姚景源解读中国经济：稳中有进，牢牢把握高质量发展主线｜2026华夏机构投资者年会 - Sohu",
-      "summary": "姚景源解读中国经济：稳中有进，牢牢把握高质量发展主线｜2026华夏机构投资者年会 Sohu",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3VCbU9FSGJBQkE2UnhLak1zaFZEXzZnSXRtdExBTDc3NzU3M1ZPT29BOUVyRGRGcDk4Yl8wSUVfVFVnVFB2V0ZabEI3Mngwd2Z3WEZqS0dQbWUtMkZCQlpyTDgyMkdobGwwYTJDVlZ4M016a3pvTE9CWVlPaWlwR04yNGFRaG5fNnZqYw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01WTdxOVlXSF9sbWRjc3g3NzgzNk15MEZ2bmVXRF9Tc3lwSWxLZUFyVW9XckNkS3ZyeUFXZXotVFJiamFabGFtZUdGdzVkTzJTbUZydHdiblRoWXZ3cTVqUmRvbmR0RXpHU1pGR0VCQnZPR3dLVkE?oc=5",
+      "source": "英国移民政策 · Google 索引",
       "source_kind": "index",
-      "published_at": "2026-12-04T11:34:46Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
+      "published_at": "2026-12-02T08:00:00Z",
+      "first_seen": "2026-12-05T07:51:55.462155Z",
       "score": 6,
       "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "678503056c5236f7",
-      "category": "world",
-      "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 - 央视网",
-      "summary": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 央视网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WWVJtMnkzcVBFcV8ycjdqSGRPUTJqWUZVZVZLSGZ5c3Y3aHcwTXBkTDExemNKSHBfTE9BUHV5RFlhbWJBSHhocHZTQ2F1VHcwZGdCek56cENobVZsa1lkNEM0MmFZOEZOMDBwMDQ3dDlzNEZtekE?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T11:11:00Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b221345601dc9179",
-      "category": "world",
-      "title": "“中关村指数2026”在京发布 - 中国经济网",
-      "summary": "“中关村指数2026”在京发布 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KdFJNcDFjdl9HQlBnRUlrZ29HdHNneGRPY3h0NmVMR1c3VjJBYkdINWdudzVCcGRDTldJWHRkcFp3SUNxV1NPSGtScmUyRmZhYnRBbDl3V2RsTG9JTV9qSzFXTVN1WDF1dGVJeHZSSQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T10:56:00Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "365d56adb0b4431d",
-      "category": "world",
-      "title": "国际锐评丨主要国际经济组织负责人为何高度评价中国经济？ - 新浪新闻_手机新浪网",
-      "summary": "国际锐评丨主要国际经济组织负责人为何高度评价中国经济？ 新浪新闻_手机新浪网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YSmZPbEtWNDFkMk95M21iUDBBU3VZNzJGa3EtTzBuNFhraXAzdHR5ZGFRYVBlMjBQbmhlRWNmY2syQVVQMUJMMllFcUp0d2NVVWQydk1yWVA4eFpfUmRUQkx2RGxyTGpTVE8zZ0d1VWk5TzFPWkhodVhScGMwRGc?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T10:52:34Z",
-      "first_seen": "2026-12-05T01:03:05.038577Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
+      "policy_status": "待核验"
     },
     {
       "id": "86675f786d3c2ea3",
@@ -2364,31 +2381,14 @@
       "score": 3,
       "ai_generated": false,
       "policy_status": "待核验"
-    },
-    {
-      "id": "823365359c36052e",
-      "category": "immigration",
-      "title": "Immigration Rules - Archive 29-10-26 - GOV.UK",
-      "summary": "Immigration Rules - Archive 29-10-26 GOV.UK",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMlNheUljaGEtM3BHMGZRREVxcVU1ZDE0T1hwb2taVUJYcXdQQmhCXzBLWHFjZzFHN0d0RW5GdTFVZUpydk9CQ3RjemFkc290cmFKempWZ1hzeG9PUVRnUGI1RjBQc0wxVUdBRzBFcU5uTmxaUDIwc25pbTlMVUVkMkpwcVpMekE5ZWpXbG83TGloZW1KWUkxTmQ4enZhTjYwcDVKZlhzUTZhbm0zYTk0YkdB?oc=5",
-      "source": "英国移民政策 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-11-29T08:00:00Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 3,
-      "ai_generated": false,
-      "policy_status": "待核验"
     }
   ],
   "digests": {
     "world": [
       "e62517463112839b",
       "72fb411c854c3834",
-      "3c64f73f2ebd8a69",
-      "0a59e3f2e7740791"
+      "015b76a64ee3d963",
+      "3c64f73f2ebd8a69"
     ],
     "tech": [
       "7d12242dc5c3cfc1",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 18,
+    "failed": 2,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,13 +2434,13 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 21
+        "items": 22
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 6
+        "items": 8
       },
       {
         "name": "香港入境事务处 · Google 索引",
@@ -2481,8 +2481,9 @@
       {
         "name": "AI 行业 · Google 新闻索引",
         "category": "tech",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI%20agent%20OR%20semiconductor%20OR%20robotics%20when%3A3d&hl=zh-CN&gl=US&cei"
       },
       {
         "name": "Ars Technica",
@@ -2494,7 +2495,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 20
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2505,8 +2506,9 @@
       {
         "name": "arXiv AI 论文",
         "category": "tech",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "Feed returned no entries (invalid, empty or blocked)"
       },
       {
         "name": "BBC China",
@@ -2518,7 +2520,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 35
+        "items": 32
       },
       {
         "name": "The Guardian World",
@@ -2530,13 +2532,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 20
+        "items": 19
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 6
+        "items": 5
       }
     ]
   }
