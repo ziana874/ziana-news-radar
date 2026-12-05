@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:51:55.462155Z",
+  "generated_at": "2026-12-05T15:31:54.128219Z",
   "is_demo": false,
   "items": [
     {
@@ -234,7 +234,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-04T22:28:34Z",
+      "published_at": "2026-12-05T14:31:00Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -443,6 +443,57 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "f1125ec3880c8c81",
+      "category": "tech",
+      "title": "AWS targets AI agent adoption with new security tools and low-cost model - Storyboard18",
+      "summary": "AWS targets AI agent adoption with new security tools and low-cost model Storyboard18",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1FfWE1sWE04aHM5U1lJUEJaUmZzNGlORDVqdXdwazFPMjI1cDUzdmpNdlBfWUNFVHlwQXlvVW5wSWV5Vmp5Mk5McEUwY292N18wb1hKTVhWOGpWdEdYT3NSb3RWNVNBZnFQb1Fvd1ppeGpSZ3JneWdtdmEtQWVXbmdrVkJBYV9nNUh2dWdHbExYWkdCak1pbENxM2pMcTQxVUhLRXo4NGd0REkweHFJY1dWS3Y0dXJUMHBiRdIBwgFBVV95cUxQRTMzaXBEdUZYM3JWRGduaDdBdFlTUTdUWGlhQkY1dFJCVkM4SWpEN3E0SG01VXl1QjNwQnRuQzVoN0xNcjZkQjFBM1NwbC1jS0kwM0lYR1B3eERHVk0zUnpkMWs5bUhDUEQ2VUNQbmE1aEFTaWJTUEhSZlJPbVBRaG1QSXliSENlNWZRWXBDSmFULWpfTlFIVmtJek5oX2t2Vy1ualhHOV9SZnRqZl94dHByMEtYQ2o0RzFqR2xBMlRUQQ?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T12:11:02Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "13f18c9c5201b500",
+      "category": "world",
+      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-05T11:00:24Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "b4a6c9f7faea2dd3",
+      "category": "tech",
+      "title": "OpenLedger's HeyOpen Ties x402 Agent Payments to 100-Plus AI Models - BigGo Finance",
+      "summary": "OpenLedger's HeyOpen Ties x402 Agent Payments to 100-Plus AI Models BigGo Finance",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00d3lWWVU3NEpRZTFSYUZYc0xaZmVfR0ZVQkpaS0RHejk0bjQ1MFdWVUpHNXAxYnpxWngyWDdvZl83NHZDTkZSeWQ1WllaWFU1ZGRqdTA2dExmRkVkWWRHdENXMVhEMkNqR1FnN1pxb2g4dWJ0Znc?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T09:05:00Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "de09ca90ba87dbca",
@@ -1278,23 +1329,6 @@
       "policy_status": null
     },
     {
-      "id": "d0fbb0e12361d6dc",
-      "category": "tech",
-      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots - The Decoder",
-      "summary": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots The Decoder",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-11-28T10:48:18Z",
-      "first_seen": "2026-11-28T15:26:53.025004Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "370c1b625f174bb1",
       "category": "immigration",
       "title": "Post-Study and Short-Term Graduate Work Visas now on enhanced Immigration Online - Immigration New Zealand",
@@ -1509,8 +1543,25 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-05T06:57:02Z",
+      "published_at": "2026-12-05T10:59:40Z",
       "first_seen": "2026-12-05T07:51:55.462155Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d88be9516b0cde52",
+      "category": "investing",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-05T10:23:00Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1533,23 +1584,6 @@
       "policy_status": null
     },
     {
-      "id": "d0b170d3943740c9",
-      "category": "tech",
-      "title": "F5 to acquire AI agent security specialist Zenity for $700M - SiliconANGLE",
-      "summary": "F5 to acquire AI agent security specialist Zenity for $700M SiliconANGLE",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T23:46:00Z",
-      "first_seen": "2026-12-05T01:03:05.038577Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "16cd2da1ad63c0ac",
       "category": "investing",
       "title": "Silver Crashed in 2026. Buy the ETF or Its Biggest Miner for 2027? - Nasdaq",
@@ -1562,6 +1596,23 @@
       "source_kind": "index",
       "published_at": "2026-12-04T22:07:00Z",
       "first_seen": "2026-12-05T01:03:05.038577Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "ee1ffafe5200d868",
+      "category": "investing",
+      "title": "CFTC data shows Bitcoin futures speculators net long 2,956 contracts - Crypto Briefing",
+      "summary": "CFTC data shows Bitcoin futures speculators net long 2,956 contracts Crypto Briefing",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ha0piTVpUUThMbnVDa3Z1MUxQb3ZycHV6M0paUm1SUVZ1Q0tjck9QLVpOQURQNGJRaUNGOGgyTUtPUG1ZVGl0aHFkNTBoNndmZFE1RjhvVTlfdTk5T1EwNEZmTWJxYW9JanpZeWlaNDFJQQ?oc=5",
+      "source": "Web3 监管 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-04T20:46:46Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1731,40 +1782,6 @@
       "source": "纳指与标普 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-04T15:52:00Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c0ea4472b8f2fcc4",
-      "category": "investing",
-      "title": "Noteworthy ETF Inflows: VUG, EQIX, GLW, PWR - Nasdaq",
-      "summary": "Noteworthy ETF Inflows: VUG, EQIX, GLW, PWR Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xZ2xydmFNZ0xWR2VWcWZaZ2psR1pkQlJraUVJRWE2c1UyQTlCSXNPRTZMZWxYRTRPTlNRS2s5UjFqZC10emQ5MVA4dHZKdjRUWW9TeEZndG5lTGpRUUxhTFZqZEFCZ1M1cXJsMUhIaUEzQTFKWUtlVlgyQQ?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T15:50:00Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b817ba85e21e5f04",
-      "category": "investing",
-      "title": "Quantum-resistant tokens surge as Bitcoin drops after NSA advisory - Crypto Briefing",
-      "summary": "Quantum-resistant tokens surge as Bitcoin drops after NSA advisory Crypto Briefing",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmhKT3BmY01ITm05amVkOFc5Ymd2ZGNSb1FOUGQ4a2lTU21fd3A5TnF0UlFmbDc5T240NmtYWGtvNzc5OG9zSUpjNGdUbHcyV1UyUzh6Sm9vNFVJUFlGYjQ3bjBfdHBSMmNFbkdOOHNrS2ZBMTZ6Y19EOXBpb2Y0YVl0Q3g4Zw?oc=5",
-      "source": "Web3 监管 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T15:20:25Z",
       "first_seen": "2026-12-04T20:58:35.098673Z",
       "score": 8,
       "ai_generated": false,
@@ -2060,19 +2077,87 @@
       "policy_status": null
     },
     {
-      "id": "09db298455c92c46",
+      "id": "3e786faff5df5256",
       "category": "world",
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intellige",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-11-30T10:07:27Z",
-      "first_seen": "2026-11-30T19:02:08.342796Z",
-      "score": 8,
+      "published_at": "2026-12-05T13:49:14Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "42572ecb77afc8c1",
+      "category": "world",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-05T13:01:34Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c731b1c6c6cd410a",
+      "category": "world",
+      "title": "勇毅前行开新局——2026年中国经济回望丨全国统一大市场建设向纵深推进 - ThePaper.cn",
+      "summary": "勇毅前行开新局——2026年中国经济回望丨全国统一大市场建设向纵深推进 ThePaper.cn",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zNHBzcmZ5MEd5aloyVTVzaFRBSzJtQkw1R0NfakVxdkVwTmtweXBxMXJzLVl5RVNQNWVPbFQ3SEdWaXpadngxcmtpZFdydUszekhvejdiZ3pSUFR4eXJieA?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T11:51:23Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "652e11abf5b20d29",
+      "category": "world",
+      "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 - 中国新闻网",
+      "summary": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwdjZIUGdCcFl0Y0xBTnFzak5XYjJBU04zMmlIWTdyTmUtV1VCVXVrTk1QWnF1MjVkUTdXdmJyQ3RmTnozcnM3MmxmZlByWGE4YkdvdS1teDh4MmU2YjloS0E0eC1hYTR5?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T09:24:22Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "228b59f914835c2a",
+      "category": "world",
+      "title": "【数说经济】从两个“50.9%”看中国经济动能向新 - 凤凰网",
+      "summary": "【数说经济】从两个“50.9%”看中国经济动能向新 凤凰网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZSDg3bzBiN0NkVVFhQnhQbWpmWDY1Zm0yTU5DZG5LMkYtMnlnWlNOQXRobU04QVhFWEw4bEVLcFBld1ZYRGVmTVFLMUU?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T07:44:28Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
@@ -2111,10 +2196,27 @@
       "policy_status": null
     },
     {
+      "id": "0d86ccdef86cf5ba",
+      "category": "world",
+      "title": "稳中有进、动能向新！一组数据看中国经济活力 - 浙江在线",
+      "summary": "稳中有进、动能向新！一组数据看中国经济活力 浙江在线",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1La3JMVXNXVzluX0h5aWdRV2Qwc3hIYUpxSkZ1S3JQT1lFUjVNUDNBZms3WUhNSmJQcWtVRlF0YnFzRjRkOE9aQ2JYTFRwVjZtNThxUWZpSEFqa2I1RTVUcmJFUWRpM1A3aXZUNA?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T05:02:28Z",
+      "first_seen": "2026-12-05T15:31:54.128219Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "c49ef82c5e3e6838",
       "category": "world",
-      "title": "从小小玩具到文化载体 52TOYS在中国经济论坛讲述IP成长之道 - 凤凰网财经",
-      "summary": "从小小玩具到文化载体 52TOYS在中国经济论坛讲述IP成长之道 凤凰网财经",
+      "title": "从小小玩具到文化载体 52TOYS在中国经济论坛讲述IP成长之道 - 凤凰网",
+      "summary": "从小小玩具到文化载体 52TOYS在中国经济论坛讲述IP成长之道 凤凰网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -2230,108 +2332,6 @@
       "policy_status": null
     },
     {
-      "id": "27c5d4d59ec169f4",
-      "category": "world",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-04T18:34:47Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b929f0733e07da51",
-      "category": "world",
-      "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-      "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France afte",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-04T17:33:32Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6b97c4c45ec4dd44",
-      "category": "world",
-      "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？ - 新华网",
-      "summary": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？ 新华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjNvMERHVU13REJuR3llMGZkc1lEMldnSnl3TUJPZFFmYVNuX3FncEltMDlaXzlnYTV3YUdKaFBHR0QzSXpPa3I2ZGdlMnFmZGYwelhoX0JwVUJFOEdVVDAySGhTbm5TN21uXzFlaUZ2dVBMc0VQY2JZMU1ZREpJRjh3?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T17:30:35Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "d23024669e8c5e44",
-      "category": "world",
-      "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
-      "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at th",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-04T17:11:00Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "be352d8c31bc9207",
-      "category": "world",
-      "title": "第二十一届中国经济论坛在广州举行 - 广东新闻",
-      "summary": "第二十一届中国经济论坛在广州举行 广东新闻",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00aUdjd0ZCbFVUcU5IdVFXN1ZEckVsSnZuM0xWd3lMZjRGdXhXRWtyNWJTSmVQMS11N0RJQ0hxQk5EX1F6YzFYUlBiN01QWS1WTmNhRnZDN0JRVW5LdndaUXNCQjkwb0xUOUdZ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T15:15:00Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cc221b860b0e9cb6",
-      "category": "world",
-      "title": "Israel’s Eisenkot races to form government before Sunday deadline",
-      "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-04T15:04:53Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "3687d128467cd698",
       "category": "immigration",
       "title": "Archive: Immigration Rules - GOV.UK",
@@ -2385,10 +2385,10 @@
   ],
   "digests": {
     "world": [
+      "13f18c9c5201b500",
       "e62517463112839b",
       "72fb411c854c3834",
-      "015b76a64ee3d963",
-      "3c64f73f2ebd8a69"
+      "015b76a64ee3d963"
     ],
     "tech": [
       "7d12242dc5c3cfc1",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 22
+        "items": 23
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "name": "CoinDesk",
@@ -2469,8 +2469,9 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+S%26P+500+OR+ETF+when:3d&hl=en-US&gl=US&ceid=US:en"
       },
       {
         "name": "美国美联储官方公告",
@@ -2481,9 +2482,8 @@
       {
         "name": "AI 行业 · Google 新闻索引",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI%20agent%20OR%20semiconductor%20OR%20robotics%20when%3A3d&hl=zh-CN&gl=US&cei"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "Ars Technica",
@@ -2495,7 +2495,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 19
+        "items": 20
       },
       {
         "name": "MIT Technology Review",
@@ -2520,7 +2520,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 32
+        "items": 28
       },
       {
         "name": "The Guardian World",
@@ -2532,13 +2532,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 19
+        "items": 18
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 5
+        "items": 6
       }
     ]
   }
