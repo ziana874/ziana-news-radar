@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:35:16.697273Z",
+  "generated_at": "2026-12-06T20:41:17.953285Z",
   "is_demo": false,
   "items": [
     {
@@ -2060,6 +2060,125 @@
       "policy_status": "待核验"
     },
     {
+      "id": "c2d5b072e7523d0d",
+      "category": "world",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Benjamin Netanyahu ’s party claimed on Sunday that rival Gadi Eisenkot , who announced he will form a minority governm",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T20:23:37Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "e2b9ce6aedd80429",
+      "category": "world",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister,",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T19:34:09Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "51262481d8534080",
+      "category": "world",
+      "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+      "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot is",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T19:22:11Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c6a72370ccc6484b",
+      "category": "world",
+      "title": "Gambian president wins third term in tight election",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T18:53:33Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d259017cb7113c4b",
+      "category": "world",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T18:02:44Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f0c7cb03bae2d508",
+      "category": "world",
+      "title": "出口狂飙，内需疲软！中国经济陷入怪圈 - 焦点新闻",
+      "summary": "出口狂飙，内需疲软！中国经济陷入怪圈 焦点新闻",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BcEpQUGhQbVdKWlZBU05RWWJ4SHNwaWNkT0JBQTVkdE1wNXhQN2E5M2RNdmhMaVduTXlIM2p3ZGc5YjI1TDlQaXUwRk9qSUItOUJOSFRBU1oxMWtHM0djN0FDZ2FuQQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-06T16:41:48Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "98c10a8339ef7632",
+      "category": "world",
+      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+      "summary": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible Gulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisio",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T15:40:50Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "7506d89e494be544",
       "category": "world",
       "title": "勇毅前行开新局——2026年中国经济回望丨服务业扩能提质 拓展经济增长新空间 - 华龙网",
@@ -2072,6 +2191,57 @@
       "source_kind": "index",
       "published_at": "2026-12-06T15:30:21Z",
       "first_seen": "2026-12-06T15:35:16.697273Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1c1774a721f86ce0",
+      "category": "world",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T14:08:35Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "a659fb8a0028edb7",
+      "category": "world",
+      "title": "德银熊奕：2027年中国增长动能将重回内需 财政政策成为关键 - 财新",
+      "summary": "德银熊奕：2027年中国增长动能将重回内需 财政政策成为关键 财新",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NdmI3cU9GdlhybDQ3bU1SUnM3MjF4a25pVnNlTUdzMjhPTVdCbUJlRVJFenVSZHFPaU9lWU5jQVVXUWRROHdpLVdkcFNtMmNzYUJnSU05ZnVreWhsRFhRZ0JR?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-06T13:29:00Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "045c4766a0b6da50",
+      "category": "world",
+      "title": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能 - 中国新闻网",
+      "summary": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2aDVxSnA0aTFSZlVDNWVKZ1FUb09IM2JHQ0JFeHlMMEJGWnlTQ3lpYWdxcE1GaTRfQnFJYlk5OHpteC1iNjdCb2xXOWFabDhfMVh2N21hTi1SbXZoRmFZYnQ0eTA4YmNK?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-06T13:24:33Z",
+      "first_seen": "2026-12-06T20:41:17.953285Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2179,176 +2349,6 @@
       "policy_status": null
     },
     {
-      "id": "859a57d09925a04e",
-      "category": "world",
-      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
-      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-06T07:26:23Z",
-      "first_seen": "2026-12-06T07:38:42.726898Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ce6433a58388641b",
-      "category": "world",
-      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠l",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-06T05:15:15Z",
-      "first_seen": "2026-12-06T07:38:42.726898Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "9493987c3373790e",
-      "category": "world",
-      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
-      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition govern",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-06T03:55:29Z",
-      "first_seen": "2026-12-06T07:38:42.726898Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "048e31b5a8439246",
-      "category": "world",
-      "title": "持续提升！较快增长！“数”看中国经济活力 - 中国经济网",
-      "summary": "持续提升！较快增长！“数”看中国经济活力 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QaXd4OXllQlgzdE1YV2l6OFJDMFpSWjZCN0VhYklEcEkzeTBXM0JySlJBRjVrQW1PclhnM085c1RXVkw4cG1fODFZSXczaXcxVTBMN3NRS2JrZ0VBU0JmbkhwdDJvYXpnRHB0bF96VQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-06T02:28:00Z",
-      "first_seen": "2026-12-06T07:38:42.726898Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "4c18d884045cd9c9",
-      "category": "world",
-      "title": "体验中国 - 中国经济网",
-      "summary": "体验中国 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40dmNGcXR0MkY5bmNnbTQySGwwR3Z0Xy00TFkwSms2amFqVURmakFwMlZ0aFJrRkdzNThXZW5reDVSeUdGRl9Da0ttQ294cE0yaVNJNE5XTDYxckhlc01kanJ3ejgybkxfd3QtWTRDaw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T22:37:00Z",
-      "first_seen": "2026-12-06T00:12:43.132367Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "469b18d291cd82c3",
-      "category": "world",
-      "title": "“三峡黄金果”全链生金 - 中国经济网",
-      "summary": "“三峡黄金果”全链生金 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PQk90eGtMWkkyV19PekZPQkxBTkxzdEVHSUcyTXVMaGRVem1wWWN6ZkZnX3RuTFhnR1Z2eWh5T0NOSUZDWWY2Mkg1WWV2blROeHdJV0pmeVA5LVVFT2pZb211R0xMcHUzUE5scTJuNA?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T22:30:00Z",
-      "first_seen": "2026-12-06T07:38:42.726898Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "54f956f595da49c2",
-      "category": "world",
-      "title": "金融支持重点领域稳固有力 - 中国经济网",
-      "summary": "金融支持重点领域稳固有力 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XVDd1TEh5S0JGalptQ25SQ1k3QUtLYzJBLVRoa3Rnd01rNDhCZ19qX0JwRUQzMGZUMzVrZEFJckJzcm5tTVREM0lKcS1tTWUySy1iNkVfTmsxTElSaDg3RXoyNUtoU3ZNVlBfLXpWMA?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T22:04:00Z",
-      "first_seen": "2026-12-06T00:12:43.132367Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "0fed4fa552f1eed5",
-      "category": "world",
-      "title": "政策底进一步夯实 中国股市回升仍待基本面改善 - 联合早报",
-      "summary": "政策底进一步夯实 中国股市回升仍待基本面改善 联合早报",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aOWVOa1NDNm1kcWJuMS1wMG5ubVN3cjdnTk01N09FdWU0N3lNMUd4eHNmRTlhXzN6bW84N1VreE1aeWlMLXJWcGhkMExZck5kSDFpd1RSMGFwLW1CQkl3VG5fejRKWEJrUDM4Qi1qZw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T21:00:00Z",
-      "first_seen": "2026-12-06T00:12:43.132367Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "4586a994d7084de5",
-      "category": "world",
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-05T20:16:36Z",
-      "first_seen": "2026-12-05T20:40:23.182187Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1b1e18feae50c4f3",
-      "category": "world",
-      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-      "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations peop",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-05T19:00:35Z",
-      "first_seen": "2026-12-05T20:40:23.182187Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "af68c5b7a97a7348",
       "category": "immigration",
       "title": "Immigration and citizenship Website - Department of Home Affairs Website",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 18,
-    "failed": 2,
+    "ok": 15,
+    "failed": 5,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2428,7 +2428,7 @@
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "name": "澳洲移民官网 · Google 索引",
@@ -2439,14 +2439,16 @@
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 7
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Agov.uk%20immigration%20rules%20skilled%20worker%20when%3A14d&hl=en-GB&g"
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 6
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmd.gov.hk%20%E7%B0%BD%E8%AD%89%20OR%20%E4%BA%BA%E6%89%8D%20when%3A30d"
       },
       {
         "name": "CoinDesk",
@@ -2463,14 +2465,16 @@
       {
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stablecoin%20OR%20DeFi%20OR%20bitcoin%20regulation%20when%3A7d&hl=zh-CN&gl=US&"
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
       },
       {
         "name": "美国美联储官方公告",
@@ -2493,9 +2497,8 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
+        "ok": true,
+        "items": 20
       },
       {
         "name": "MIT Technology Review",
@@ -2514,13 +2517,13 @@
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 26
+        "items": 34
       },
       {
         "name": "The Guardian World",
@@ -2532,7 +2535,7 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 21
+        "items": 23
       },
       {
         "name": "国际要闻 · Google 新闻索引",
