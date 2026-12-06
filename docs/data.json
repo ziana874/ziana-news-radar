@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:12:43.132367Z",
+  "generated_at": "2026-12-06T07:38:42.726898Z",
   "is_demo": false,
   "items": [
     {
@@ -1516,6 +1516,91 @@
       "policy_status": "待核验"
     },
     {
+      "id": "dd6aaeb5e7127e96",
+      "category": "world",
+      "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+      "summary": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent ju",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T07:00:49Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c88df3f2ad924bbd",
+      "category": "world",
+      "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+      "summary": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and nee",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T06:00:46Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "596c31f74d82c606",
+      "category": "world",
+      "title": "读懂中国经济发展中的“政策耐心” - Sohu",
+      "summary": "读懂中国经济发展中的“政策耐心” Sohu",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzNTX0NmeDZmeWFwb01YTE95SEU4YU1odzZpWjZ0Tl93UXdMN3d6TVh3dDFXZEsxUVRUSzVHOThvVTkwdUh5b25EbDJQM3BIbG0zdzJVOHpKbUhXZ0ZVOEM2SWpsbVZiZXdXYjRJQ3gwSThIQzFfOFdDYlprLTFVRGRxcHNGcl9PZmZBZg?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-06T03:30:14Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "6ae453a258e941c0",
+      "category": "investing",
+      "title": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind. - Nasdaq",
+      "summary": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind. Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOS1Oc0pBQXFkSENWbFlBdnNxb0drSXRveXd4dzNhQURROWZIR2F1bUFHaXlneFRRcC1lVUViUmVwRFd2MjJZWGxWNjV6QWFQNUZCa001MW1kcmpNVjJ2cTJXVjVPY0hpWTVSNmRfaFk1YkhVZFpQOEtzWmw5dm9NTnYydHREbXhZZ2d2akFFbnBqdVdKdmZBaFRGa3pfODNYRVBZ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-06T03:27:00Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "dffe10321fa1a00a",
+      "category": "world",
+      "title": "持续提升！“数”看中国经济活力 服务贸易与物流业强劲增长 - 中华网",
+      "summary": "持续提升！“数”看中国经济活力 服务贸易与物流业强劲增长 中华网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nUGc0YVpnOVlGNzlETlJSY21sX2p3eUkyaGNkWHZWQmt6bGdKUmNSOTJZcF9seFpIeE1rTEdPSlBkZFJfS01scWJ2cThZZVRIcUpSWmR2dktkTGxVSlBTVGs5SzZENVNQdXppWHBSWkw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-06T02:22:35Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "0505c625a5a14fef",
       "category": "investing",
       "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends. - Nasdaq",
@@ -1771,23 +1856,6 @@
       "policy_status": null
     },
     {
-      "id": "3cc55e3dd769681a",
-      "category": "investing",
-      "title": "Friday's ETF Movers: SGDM, PSI - Nasdaq",
-      "summary": "Friday's ETF Movers: SGDM, PSI Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tSERSSWptcWc3VmZsRzRzTHNqN2pPTG05THNFSm85eDc2MnlnTE5RUXQwYWRPTExqUTBOLTJyZHdZN3YwS1dnR2hoVVNCNDVSak9PYlZlM3lwUHF2Wjk5MzEzYWU5UG1iOTJN?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T20:07:00Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "3c64f73f2ebd8a69",
       "category": "world",
       "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
@@ -2009,36 +2077,70 @@
       "policy_status": "待核验"
     },
     {
-      "id": "1cc2c03e628335f8",
+      "id": "859a57d09925a04e",
       "category": "world",
-      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, appa",
+      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-      "source": "The Guardian World",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-01T03:19:08Z",
-      "first_seen": "2026-12-01T08:34:33.526279Z",
-      "score": 8,
+      "published_at": "2026-12-06T07:26:23Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "aac0e76f1a40fcc9",
+      "id": "ce6433a58388641b",
       "category": "world",
-      "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
-      "summary": "Last federal election showed Victorian government ‘was not a positive for us’, says prime minister in first detailed comments since Victorian election Get our daily political email , free app or daily news podcast Anthony Albanese has sough",
+      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠l",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-01T01:55:08Z",
-      "first_seen": "2026-12-01T02:31:26.427040Z",
-      "score": 8,
+      "published_at": "2026-12-06T05:15:15Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "9493987c3373790e",
+      "category": "world",
+      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition govern",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-06T03:55:29Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "048e31b5a8439246",
+      "category": "world",
+      "title": "持续提升！较快增长！“数”看中国经济活力 - 中国经济网",
+      "summary": "持续提升！较快增长！“数”看中国经济活力 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QaXd4OXllQlgzdE1YV2l6OFJDMFpSWjZCN0VhYklEcEkzeTBXM0JySlJBRjVrQW1PclhnM085c1RXVkw4cG1fODFZSXczaXcxVTBMN3NRS2JrZ0VBU0JmbkhwdDJvYXpnRHB0bF96VQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-06T02:28:00Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
@@ -2060,23 +2162,6 @@
       "policy_status": null
     },
     {
-      "id": "c4e3d628478470d8",
-      "category": "world",
-      "title": "持续提升！较快增长！“数”看中国经济活力 - 京报网",
-      "summary": "持续提升！较快增长！“数”看中国经济活力 京报网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10bldPb25tYk82N0hiVmtTd0pCMm03aV9QVXlrRGV0TWREZ3hiUDY1V1ZTcXBWRHV3S1VJU1NWZ3JJZEdCYndNanp1RnN1U0U4UWFaVXV4c1BDY0VLN1JmMTZ0Mm93b0xXVzJHMjU4YXRCdw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T22:48:00Z",
-      "first_seen": "2026-12-06T00:12:43.132367Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "4c18d884045cd9c9",
       "category": "world",
       "title": "体验中国 - 中国经济网",
@@ -2089,6 +2174,23 @@
       "source_kind": "index",
       "published_at": "2026-12-05T22:37:00Z",
       "first_seen": "2026-12-06T00:12:43.132367Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "469b18d291cd82c3",
+      "category": "world",
+      "title": "“三峡黄金果”全链生金 - 中国经济网",
+      "summary": "“三峡黄金果”全链生金 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PQk90eGtMWkkyV19PekZPQkxBTkxzdEVHSUcyTXVMaGRVem1wWWN6ZkZnX3RuTFhnR1Z2eWh5T0NOSUZDWWY2Mkg1WWV2blROeHdJV0pmeVA5LVVFT2pZb211R0xMcHUzUE5scTJuNA?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-05T22:30:00Z",
+      "first_seen": "2026-12-06T07:38:42.726898Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2230,108 +2332,6 @@
       "policy_status": null
     },
     {
-      "id": "10a47beae68626b4",
-      "category": "world",
-      "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进 - 央视网",
-      "summary": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进 央视网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93SWo1TlE3Y0cxLUdMd2pmb2Nnc0NSeXZtZXk3bXc0WU9Rbkg2d0YyR05LR3EyODFJaDV6ZHM3R1Z6VGNQUnVYRVZTUEJ4SmtnQzYxRk1DRkFqUDdiUk1EVGw1aVM0NnowWDlkN0tPVWRFZ2RQdFE?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T11:11:00Z",
-      "first_seen": "2026-12-05T20:40:23.182187Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "652e11abf5b20d29",
-      "category": "world",
-      "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 - 中国新闻网",
-      "summary": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwdjZIUGdCcFl0Y0xBTnFzak5XYjJBU04zMmlIWTdyTmUtV1VCVXVrTk1QWnF1MjVkUTdXdmJyQ3RmTnozcnM3MmxmZlByWGE4YkdvdS1teDh4MmU2YjloS0E0eC1hYTR5?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T09:24:22Z",
-      "first_seen": "2026-12-05T15:31:54.128219Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c097a903267eb5ff",
-      "category": "world",
-      "title": "【数说经济】从两个“50.9%”看中国经济动能向新 - 新浪财经",
-      "summary": "【数说经济】从两个“50.9%”看中国经济动能向新 新浪财经",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Vd0JTWkR0WlpuaUplXzRZZmc2aFFkeGtlV2d3bGI3RUNZbU9xa0h4dnFnM0J1NDBoU25nSVVnYl9kQVJmR3I2SWdPWVpaOXlDNzdqdFlaeURRWXBLMmJ3ZHhvOG1BdE1QUWxGNzJ5bWFjQQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T07:52:33Z",
-      "first_seen": "2026-12-06T00:12:43.132367Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "7b3df7de8535281a",
-      "category": "world",
-      "title": "中国经济新动能加速汇聚 创新引领未来增长 - 中华网",
-      "summary": "中国经济新动能加速汇聚 创新引领未来增长 中华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmZWZvSUl5WkpRdVdoWlJ6WW9fVHV5bjRNTGJpRW5iWVdQSXVnR3cxcDF6aFM2cld0QlZXZUpHTTJWOGNiMzdmRmV5cWlSTHA4ZVNJMFhZdVVxYVliZk9IT2ZSZlpEMC1uWHdLZjlyOW8?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T06:53:09Z",
-      "first_seen": "2026-12-05T07:51:55.462155Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "7849b54dd8f5e5e3",
-      "category": "world",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-05T06:05:38Z",
-      "first_seen": "2026-12-05T07:51:55.462155Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "0d86ccdef86cf5ba",
-      "category": "world",
-      "title": "稳中有进、动能向新！一组数据看中国经济活力 - 浙江在线",
-      "summary": "稳中有进、动能向新！一组数据看中国经济活力 浙江在线",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1La3JMVXNXVzluX0h5aWdRV2Qwc3hIYUpxSkZ1S3JQT1lFUjVNUDNBZms3WUhNSmJQcWtVRlF0YnFzRjRkOE9aQ2JYTFRwVjZtNThxUWZpSEFqa2I1RTVUcmJFUWRpM1A3aXZUNA?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T05:02:28Z",
-      "first_seen": "2026-12-05T15:31:54.128219Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "3687d128467cd698",
       "category": "immigration",
       "title": "Archive: Immigration Rules - GOV.UK",
@@ -2387,8 +2387,8 @@
     "world": [
       "13f18c9c5201b500",
       "e62517463112839b",
-      "015b76a64ee3d963",
-      "6962739a8baa1fb3"
+      "dd6aaeb5e7127e96",
+      "c88df3f2ad924bbd"
     ],
     "tech": [
       "7d12242dc5c3cfc1",
@@ -2428,13 +2428,13 @@
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 6
+        "items": 5
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 24
+        "items": 23
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 6
+        "items": 8
       },
       {
         "name": "CoinDesk",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 17
+        "items": 15
       },
       {
         "name": "MIT Technology Review",
@@ -2519,19 +2519,19 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 23
+        "items": 25
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 33
+        "items": 34
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 20
+        "items": 19
       },
       {
         "name": "国际要闻 · Google 新闻索引",
