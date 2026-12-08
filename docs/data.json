@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:12:56.577413Z",
+  "generated_at": "2026-12-08T23:37:01.834874Z",
   "is_demo": false,
   "items": [
     {
@@ -190,6 +190,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-08T22:34:51Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "de99ccaf50e4125f",
       "category": "investing",
       "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
@@ -219,23 +236,6 @@
       "source_kind": "index",
       "published_at": "2026-12-08T15:11:01Z",
       "first_seen": "2026-12-08T18:12:56.577413Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b431ea497743c593",
-      "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-08T14:18:07Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -423,23 +423,6 @@
       "source_kind": "official",
       "published_at": "2026-12-04T21:30:00Z",
       "first_seen": "2026-12-05T01:03:05.038577Z",
-      "score": 11,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cbcaa1ffd1177ac5",
-      "category": "investing",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "source": "美国美联储官方公告",
-      "source_kind": "official",
-      "published_at": "2026-12-01T21:00:00Z",
-      "first_seen": "2026-12-02T02:12:05.382986Z",
       "score": 11,
       "ai_generated": false,
       "policy_status": null
@@ -1720,35 +1703,52 @@
       "policy_status": "待核验"
     },
     {
-      "id": "b6f4a5886d42648b",
+      "id": "3c6cbfa7731bc9b5",
       "category": "investing",
-      "title": "Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower - Nasdaq",
-      "summary": "Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower Nasdaq",
+      "title": "Invesco S&P 500 Equal Weight Materials (RSPM) Shares Cross Below 200 DMA - Nasdaq",
+      "summary": "Invesco S&P 500 Equal Weight Materials (RSPM) Shares Cross Below 200 DMA Nasdaq",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkpjbUVJZXQycjRjSUZ2ZzlGNzAyWUhIMXo1Wkd6Qy1MaTVDVUk0RzAyZzJnN2FMQUh0VXlnaDg4S3U0SGU0Q2xvWkg0T0pWclcxYndoa19OTGtiUHZZbzJscGxVNzVQN3RQM2c0QXgwY0xJSTVjSnZoRmtLaXhrN2JicnBPVU1uajQzbkh5cw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFfelNMUjVINVBPaGFPRnJJcU1zem4xRXpCY1pVQ2t6VXlQbHA3eVJMNlJubDFtTnNxeVN1Z29aWWZ5dDVzdGxocFVYdEs0RWJrZTItZF9YRVVzdERDV1pwNG5BMk9tZXFfRWtXYUROeTlTdU1iRDhzWkl6VFJZRGlPYV9Cd08wbUtwNU5XaEdGNk9nZ2k3eEV6ZGVXUzF2S0VF?oc=5",
       "source": "纳指与标普 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-08T17:55:00Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
+      "published_at": "2026-12-08T22:14:00Z",
+      "first_seen": "2026-12-08T23:37:01.834874Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "9895caab39dc9911",
+      "id": "d660b9b01213a6df",
       "category": "investing",
-      "title": "Is Diversifying Out of the U.S. Market a Good Strategy for 2027? - Nasdaq",
-      "summary": "Is Diversifying Out of the U.S. Market a Good Strategy for 2027? Nasdaq",
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd01rQ1hSYkdoNnBCeVE5X2UxSDM1WHA5VDdUUm8tRGVhVVNJSnc2aFZYalZBSWExN0JvYkhKbk1WczhGeEZUR2pIRThpYlpNT0haMldfaW1hQ25SMm5KRld5SGtGZkpjdjBEYzlGTTBlbEFKSnRtSVVCTHpqQ1RYalRLRQ?oc=5",
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-08T21:19:13Z",
+      "first_seen": "2026-12-08T23:37:01.834874Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "48022169accc1b4d",
+      "category": "investing",
+      "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - AP News",
+      "summary": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher AP News",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
       "source": "纳指与标普 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-08T17:50:00Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
+      "published_at": "2026-12-08T21:03:00Z",
+      "first_seen": "2026-12-08T23:37:01.834874Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2162,9 +2162,43 @@
       "policy_status": "待核验"
     },
     {
+      "id": "769cb803b226f30f",
+      "category": "world",
+      "title": "二〇二六中国经济微镜头--经济·科技 - 人民网财经",
+      "summary": "二〇二六中国经济微镜头--经济·科技 人民网财经",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95RjI2WEU5Qi0yR3hHRWZidnRlSkZTc2pFYXFfNDJMZEpsSk5xMmhUamtlQzBsSG42ODhLd0hfYVpEaWpEVkprZjJIQnhrX1puMEhXVUpsMk5QMEJGLVlaaGQwWGJFRUpZTkpWcVB3?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-08T22:11:00Z",
+      "first_seen": "2026-12-08T23:37:01.834874Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "57ee126b9d9cd96b",
+      "category": "world",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert c",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-08T20:05:39Z",
+      "first_seen": "2026-12-08T23:37:01.834874Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "bbc82080d61d613e",
       "category": "world",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "title_zh": "",
       "summary_zh": "",
@@ -2172,7 +2206,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-08T17:54:28Z",
+      "published_at": "2026-12-08T18:58:15Z",
       "first_seen": "2026-12-08T18:12:56.577413Z",
       "score": 6,
       "ai_generated": false,
@@ -2281,40 +2315,6 @@
       "policy_status": null
     },
     {
-      "id": "b8a11cf2f51250e5",
-      "category": "world",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-08T15:16:32Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ceab15b71f4ed5f5",
-      "category": "world",
-      "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
-      "summary": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as h",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-08T14:43:44Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "91ac7be24bc8f201",
       "category": "immigration",
       "title": "Approved Premises - Residential Worker - West Yorkshire (Ref: 24679) - Civil Service Jobs",
@@ -2403,9 +2403,9 @@
       "bf80ecedea996d4d"
     ],
     "investing": [
+      "b431ea497743c593",
       "de99ccaf50e4125f",
       "c115b8831d4f42d7",
-      "b431ea497743c593",
       "3d7b3f3260957ff3"
     ]
   },
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 19,
-    "failed": 1,
+    "ok": 20,
+    "failed": 0,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2428,13 +2428,13 @@
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 21
+        "items": 20
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2475,9 +2475,8 @@
       {
         "name": "美国美联储官方公告",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
+        "ok": true,
+        "items": 1
       },
       {
         "name": "AI 行业 · Google 新闻索引",
@@ -2495,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 16
+        "items": 18
       },
       {
         "name": "MIT Technology Review",
@@ -2513,7 +2512,7 @@
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "name": "BBC World",
@@ -2531,13 +2530,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 21
+        "items": 16
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 7
+        "items": 6
       }
     ]
   }
