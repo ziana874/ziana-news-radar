@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:29:22.699137Z",
+  "generated_at": "2026-12-09T20:46:50.671906Z",
   "is_demo": false,
   "items": [
     {
@@ -190,6 +190,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "90e2f2f70b007a91",
+      "category": "investing",
+      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+      "summary": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-09T19:05:45Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "b431ea497743c593",
       "category": "investing",
       "title": "Here’s what happened in crypto today",
@@ -200,7 +217,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-09T06:00:00Z",
+      "published_at": "2026-12-09T13:24:23Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -428,6 +445,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "7d236629684d16d9",
+      "category": "investing",
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "Federal Reserve issues FOMC statement",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "美国美联储官方公告",
+      "source_kind": "official",
+      "published_at": "2026-12-09T19:00:00Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 11,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "df5e436ca74d4a86",
+      "category": "investing",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "美国美联储官方公告",
+      "source_kind": "official",
+      "published_at": "2026-12-09T19:00:00Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 11,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "5c685d9e5389a86e",
       "category": "investing",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -460,6 +511,91 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "ea1eae29c0a7005d",
+      "category": "tech",
+      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates - The Decoder",
+      "summary": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates The Decoder",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTZ2bjNRWS1OZ09XYkxPREdaYW1uU1ByUXl4MDRUaGt6RmVCcWNtMGU3TXotZF9MYXJCdXdkc0V2dDFIUmdZTXdXRHJtUWkwMk1tVXZnRGhOTEJZd1JuMWpDQVc1OWR0NktieV82cXlvQjFqRVZwR05OV0F5NkFVZ2lYQXYwbnVIYmN0QWtkaE1LamhGMXlwN2s3aEpyalJQMWl4TU4weW4xMjZOclNKdHpIT1ZacnQ1blRfN1EwUTk?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-09T17:59:47Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "693c6f47782632a1",
+      "category": "investing",
+      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-09T16:27:50Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "7c09e32e2d0273a9",
+      "category": "tech",
+      "title": "Google's new enterprise AI agent allows users to tap into Anthropic, OpenAI models - Seeking Alpha",
+      "summary": "Google's new enterprise AI agent allows users to tap into Anthropic, OpenAI models Seeking Alpha",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNC0yLUFkSi1UZ0lmMGxpckdldU5WT2dQYWt3V2hoc3A2SENPbV9DUklCbjJsVW9mejlLSjBkTFpKN28ySFBIbTFCYUJuN2FRTk5hLUZ1UE16bktxRVlRcXdGWHNNOUVNMGJnelBXczdnNjNQMlRCdGl5T2hPS2pBODZmMFZCZVJIcmNWM2tjNXdkQ20tbURzbGo3S2xJT1BXUDRMWmxMX3Q1RGVJZEN6MzVqSzAyNlZpV2c?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-09T15:46:36Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "500656cb5b97148b",
+      "category": "investing",
+      "title": "Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases",
+      "summary": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+      "source": "CoinDesk",
+      "source_kind": "media",
+      "published_at": "2026-12-09T13:02:02Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "bcf6879708efb9b0",
+      "category": "investing",
+      "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
+      "summary": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+      "source": "CoinDesk",
+      "source_kind": "media",
+      "published_at": "2026-12-09T11:54:09Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "96e09103d2b8c813",
@@ -1363,40 +1499,6 @@
       "policy_status": null
     },
     {
-      "id": "2f75979c35f288df",
-      "category": "tech",
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "summary": "arXiv:2612.04936v1 Announce Type: new Abstract: Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in l",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.04936",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-04T05:00:00Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "fb5f78ff0e310d28",
-      "category": "tech",
-      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
-      "summary": "arXiv:2612.04946v1 Announce Type: new Abstract: World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, h",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.04946",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-04T05:00:00Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "16e409a652fad302",
       "category": "investing",
       "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Nasdaq",
@@ -1409,57 +1511,6 @@
       "source_kind": "index",
       "published_at": "2026-12-03T22:36:00Z",
       "first_seen": "2026-12-04T01:07:54.213404Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "50def14a1c103934",
-      "category": "investing",
-      "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge - Nasdaq",
-      "summary": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc254YXgxYmgzVzlVOVNMZUNZVmdGZmtzVG1QYnBDZUl3X0RDX0tyaXRUTzVaNEVCTGRkT2hrNkpWeTBMZ05NOE1qQ20zSGJtSl9xNU9ZRFFPUkh5U19SblJicXh4QXdoM1Z0dzZBTmkyLW5Ta29rNGJhLWxWNFpCaVp0MGRkYjZRM1h0WENQNHJvN0tZQWRNQWlPNWdSR2FXWGlGUXk2SGcyYlVOOXBTeFlDVUtBcktrVE1V?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-03T22:16:00Z",
-      "first_seen": "2026-12-04T01:07:54.213404Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "d456bb2fb5b7c7a9",
-      "category": "investing",
-      "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - Nasdaq",
-      "summary": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc203WndWU0hXZUowVkRCa0NjV25DSnJhckVyRFd2emFJaC1vejlKS2Zrd1FyS0FXc1QtUG9qeGlXX3hsNkNYLUV4Z3U1SjhVM2hwRXFQTFB3d1VJR1d1MEdtYnRfZ1N6a2llMkMta0VMS2lBWkUzeHVRRUJaU1NJWEgwWlJFV2hrSGRnY0VTVkRYSmJEU2JWQTdUeHRMUHE4NHdmRDJ5MVlpOE91aGtfYnVMUkVjMkUtbFBBNg?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-03T18:07:00Z",
-      "first_seen": "2026-12-03T19:37:37.412700Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6e2cf610fdbb76d2",
-      "category": "investing",
-      "title": "S&P 500 and Bitcoin outlook: AI worries and crypto sell-off test risk appetite - FOREX.com",
-      "summary": "S&P 500 and Bitcoin outlook: AI worries and crypto sell-off test risk appetite FOREX.com",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM08wSVFGWUR6MVZfTHlLSWp0Mm42TTRKT3lyaVJvZ1I1MUNCblVZSEZFSnVJZjVwQ0dpczlXcmM5Nmhpc3lyNnY2Q05lZXM3VXlTOWNjandqS0FWWUlLaTNBaGN4UWZWUFBTUnhpd0FITURjZVc2T2g0Rm51RHk5Yzcwb1NtN1A5SGNFNTh0cmx0bjA0UWd4TUhpOGltazBuTXEzamRVLUFXMDZiaDQxdTJNQ19FeHdXQ1NsUm4tRWd1NmNCanhlUVkzN3d6WVYy0gHQAUFVX3lxTE4zTzBJUUZZRHoxVl9MeUtJanQybjZNNEpPeXJpUm9nUjUxQ0JuVVlIRkVKdUlmNXBDR2lzOVdyYzk2aGlzeXI2djZDTmVlczdVeVM5Y2Nqd2pLQVZZSUtpM0FoY3hRZlZQUFNSeGl3QUhNRGNlVzZPaDRGbnVEeTljNzBvU203UDlIY0U1OHRybHRuMDRRZ3hNSGk4aW1rMG5NcTNqZFUtQVcwNmJoNDF1Mk1DX0V4d1dDU2xSbi1FZ3U2Y0JqeGVRWTM3d3pZVjI?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-03T13:07:51Z",
-      "first_seen": "2026-12-03T15:07:44.188780Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1480,57 +1531,6 @@
       "score": 10,
       "ai_generated": false,
       "policy_status": "待核验"
-    },
-    {
-      "id": "1970f7d16a810ea8",
-      "category": "investing",
-      "title": "Invesco S&P 500 Low Volatility ETF Experiences Big Outflow - Nasdaq",
-      "summary": "Invesco S&P 500 Low Volatility ETF Experiences Big Outflow Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHJSSUY0aXlreVdXUGxoQnQ2M0JPUHFUNEFLTlhacWRRTVh3MWoxdF84ZklWNUVQTlpIczhnNWRlOWVTLTdobkY4M1h2Q2hmS2JnQmJXd0dtcjZLdTh2YTJONEwxanVlcElSWEtfR2JUVktrYk1YS3JGNkpOZTZZUU5HcjRUOEN5QXJFLWtQamkxb3M?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-02T15:51:00Z",
-      "first_seen": "2026-12-02T21:37:06.418770Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1c93db509226ddf4",
-      "category": "investing",
-      "title": "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus - KELO-AM",
-      "summary": "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus KELO-AM",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUs1ekR4UjIwMDBvX2hOMTQ1MV9HRWpWVFNBdHNneUl3TVlxZDhZS0JSeWN6UjBEaUJ1U3MyRTFsZ3NxT1RRajN6Q0ZRRDJuMVRiTm5ocDlvQmx4M29mRER0aVJ5djZvTVJPZU5JandzLThuZktVN054dkN5Qm9zRDlGWDdGNTY0SmZERXNfNGdMQQ?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-02T15:00:50Z",
-      "first_seen": "2026-12-02T15:10:04.429916Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "7cd0bbd61f5822ca",
-      "category": "investing",
-      "title": "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus By Reuters - Investing.com",
-      "summary": "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus By Reuters Investing.com",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUjExbndZN2FyMjlpMS1Wa0xzaktxSlRGSEw4ZUQ3TWlPOUhWa045LUlPazVqSmhSbDVaVGdTaTlxZmFsdUo2MWxTMzBfYmZTS3JwcmptbU1tNWFMRWJzaU1tRlVVLWpxMXgzYU1ISm9aWVMtck9ZUVpnVlZhVGRXV2NGNHdlZDhoM2ZZbGNxVHlQMXUxSUpQckFfeE0yUVFtaHZRY2hrRjJKVW5yX3VVbGRyNEpoS0k?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-02T14:50:58Z",
-      "first_seen": "2026-12-02T15:10:04.429916Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
     },
     {
       "id": "cf8822440c4a4c1a",
@@ -1754,6 +1754,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "1317b41048cd3770",
+      "category": "world",
+      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+      "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy pla",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-09T19:04:07Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "7b9833ba1f2841a5",
       "category": "world",
       "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
@@ -1764,7 +1781,7 @@
       "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-09T10:56:29Z",
+      "published_at": "2026-12-09T12:32:30Z",
       "first_seen": "2026-12-09T11:29:22.699137Z",
       "score": 8,
       "ai_generated": false,
@@ -2230,52 +2247,35 @@
       "policy_status": "待核验"
     },
     {
-      "id": "cdfadfa9bcded6fa",
+      "id": "c0b016d990264084",
       "category": "world",
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-09T11:01:36Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
+      "published_at": "2026-12-09T19:25:51Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "752eb0b78ffd01f2",
+      "id": "e1f5a4822eee24f3",
       "category": "world",
-      "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
-      "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center . Harvard University",
+      "title": "Knesset to vote on installing new Israeli government on Thursday",
+      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and table",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+      "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-09T11:00:38Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "5ce8697c09ea131a",
-      "category": "world",
-      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T11:00:37Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
+      "published_at": "2026-12-09T17:28:04Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2283,67 +2283,67 @@
     {
       "id": "6f206875d32358c1",
       "category": "world",
-      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
-      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat Russian president Vladimir ⁠Putin told his top military commander on Wednesd",
+      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
+      "summary": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
       "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-09T10:59:04Z",
+      "published_at": "2026-12-09T17:10:54Z",
       "first_seen": "2026-12-09T11:29:22.699137Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "4de71e58e8cf7709",
+      "id": "27d5bb279437459e",
       "category": "world",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-09T10:33:42Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
+      "published_at": "2026-12-09T14:14:29Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "d7e5ec97c8abf6f2",
+      "id": "e3af41030125d7ad",
       "category": "world",
-      "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-      "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regula",
+      "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+      "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My ",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-09T09:25:32Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
+      "published_at": "2026-12-09T14:01:40Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "2e3a0eb82c984e8e",
+      "id": "304fa6f3a74b0866",
       "category": "world",
-      "title": "二〇二六中国经济微镜头 - 中国新闻网",
-      "summary": "二〇二六中国经济微镜头 中国新闻网",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56dHZWbFhfLVNlVVNkLUxNbWdKRGtOb2ZDOWZsSEJjTjh4UUlBUmpFbWhZV1JSQ2NyNUdQT2dQbkY3V0JrbTA0aVFfekdEUlAxaUk1UWRfLVdTcmloMWZ6R0hubVZldGNi?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-09T07:57:25Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-09T12:49:43Z",
+      "first_seen": "2026-12-09T20:46:50.671906Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2388,13 +2388,13 @@
       "12a72cf79418708d",
       "82cd82dd2243b5db",
       "13f18c9c5201b500",
-      "7b9833ba1f2841a5"
+      "1317b41048cd3770"
     ],
     "tech": [
       "b150bfaa024c1608",
       "c6fec30c6b1ceece",
-      "721aed7b04fee2da",
-      "4ae7b85b68f2e3c8"
+      "ea1eae29c0a7005d",
+      "7c09e32e2d0273a9"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2403,10 +2403,10 @@
       "bf80ecedea996d4d"
     ],
     "investing": [
+      "90e2f2f70b007a91",
       "b431ea497743c593",
       "bf9aeef7672c60a2",
-      "de99ccaf50e4125f",
-      "c115b8831d4f42d7"
+      "de99ccaf50e4125f"
     ]
   },
   "ai": {
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 18,
+    "failed": 2,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2428,19 +2428,19 @@
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 20
+        "items": 21
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 6
+        "items": 1
       },
       {
         "name": "香港入境事务处 · Google 索引",
@@ -2469,14 +2469,15 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
       },
       {
         "name": "美国美联储官方公告",
         "category": "investing",
         "ok": true,
-        "items": 1
+        "items": 3
       },
       {
         "name": "AI 行业 · Google 新闻索引",
@@ -2494,7 +2495,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 19
+        "items": 20
       },
       {
         "name": "MIT Technology Review",
@@ -2512,7 +2513,7 @@
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 2
+        "items": 0
       },
       {
         "name": "BBC World",
@@ -2529,14 +2530,15 @@
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 14
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%20%E6%94%BF%E7%AD%96%20OR%20%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%"
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 6
+        "items": 4
       }
     ]
   }
