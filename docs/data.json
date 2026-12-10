@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:18:46.888646Z",
+  "generated_at": "2026-12-10T07:41:35.461137Z",
   "is_demo": false,
   "items": [
     {
@@ -200,8 +200,25 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-09T22:26:52Z",
+      "published_at": "2026-12-10T06:00:00Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "b5d4da4ce0932726",
+      "category": "tech",
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or he",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://arxiv.org/abs/2612.14029",
+      "source": "arXiv AI 论文",
+      "source_kind": "research",
+      "published_at": "2026-12-10T05:00:00Z",
+      "first_seen": "2026-12-10T07:41:35.461137Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -1499,23 +1516,6 @@
       "policy_status": null
     },
     {
-      "id": "31e69a151a30cbbf",
-      "category": "tech",
-      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-      "summary": "arXiv:2612.04831v1 Announce Type: new Abstract: Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.04831",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-04T05:00:00Z",
-      "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "cd67e88f3ff1aef6",
       "category": "immigration",
       "title": "Investor visa changes take effect on 7 December - Immigration New Zealand",
@@ -1752,6 +1752,40 @@
       "score": 10,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "b4ca76f565af4a0f",
+      "category": "world",
+      "title": "政策“组合拳”精准发力 中国经济交出亮眼“成绩单” - 中国青年网",
+      "summary": "政策“组合拳”精准发力 中国经济交出亮眼“成绩单” 中国青年网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mV1ZkMnVNYmxGcTBKRURQMEVNQWtkUDVRTkdmWlkydkdTNzJYdDVLaHk5LU51TDNBREU2dVJtUC12NDRRTU5GUjVDam1VNHhmRUp3RlVudlFZVFhBRWhVTDlmVjc?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-10T07:09:00Z",
+      "first_seen": "2026-12-10T07:41:35.461137Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "7cd768f9859ac2d5",
+      "category": "world",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-10T03:59:52Z",
+      "first_seen": "2026-12-10T07:41:35.461137Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "8b0598661dd8ca49",
@@ -2298,69 +2332,35 @@
       "policy_status": "待核验"
     },
     {
-      "id": "04cedf7130fcd2c2",
+      "id": "2696cbb9bcca0f95",
       "category": "world",
-      "title": "一组数据看2026中国经济新突破 活力奔涌图景 - 中华网",
-      "summary": "一组数据看2026中国经济新突破 活力奔涌图景 中华网",
+      "title": "外媒关注中国经济稳健前行、动能向新 - 胶东在线",
+      "summary": "外媒关注中国经济稳健前行、动能向新 胶东在线",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pM2UwRTJHazlYTlRyejVDTjFJM2FrNnN3MExUQjNVVEI1V055ZjFrUHpKX2VHVVRxRGNDMUVTd1dlYnF3Q0EwdWY2VDFyWElON2JQTmppeEl5dURDbXRqYWs5TDdHa1pJQ0J5NEFWemI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oclFIbEtaQms0RjhDcHpneENwdnN0U0xHZTZIMERkSEplMTV0bHFGYkdZOU51dDlzWjlxR1QxeEc0VVBLajhNRDJtOWhMaWxvSFRFODZRVXdwVWloQjhzU1NDWTNycTNBWHN0bDN6NA?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-10T03:08:59Z",
-      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "published_at": "2026-12-10T07:31:56Z",
+      "first_seen": "2026-12-10T07:41:35.461137Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "36b5f3f79413e2a5",
+      "id": "29769028d1cbb76c",
       "category": "world",
-      "title": "勇毅前行开新局——2026年中国经济回望丨关山万重 一路向前 - 中国青年网",
-      "summary": "勇毅前行开新局——2026年中国经济回望丨关山万重 一路向前 中国青年网",
+      "title": "“中国经济学理论创新与中国式现代化实践探索”系列讲座暨经世报国主题“大思政课”开讲 - 上海立信会计金融学院",
+      "summary": "“中国经济学理论创新与中国式现代化实践探索”系列讲座暨经世报国主题“大思政课”开讲 上海立信会计金融学院",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nOXN2dWFVWVAwVTd0N3VDYms0RUZMbHp3cm1WeGQ1dDloMTNEX1pfaXkzNHFrQ2JaSnZFeXljQkZwajdkSTl3Qm1VRmtsa0s2amhPZ194Z1JUQmFDYkxIMXRHaDg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kQ0EzaUJFaGdseURMUEQ4bXZGbmtJal82MTJ4SkNsV0xlZDFVNk9QWUt6bFBnOEt5UExyZTMybWp4RkpLRFRucjlOekNMb01sM1NJ?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-10T03:07:00Z",
-      "first_seen": "2026-12-10T03:18:46.888646Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "d522ccba99d61731",
-      "category": "world",
-      "title": "全球媒体聚焦 | 外媒关注中国经济稳健前行、动能向新 - Sohu",
-      "summary": "全球媒体聚焦 | 外媒关注中国经济稳健前行、动能向新 Sohu",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZlZVUWpReTRLX2psNGoxbTd1dUtfQ2g2dW9pLVp0Q0VONGVsQ3JEODE2Y1JGQ3dZcnVMdlZ0Z1lQZUFpM1pseUtDSEFNTkhnOUJqVE5GcXBYdmYxTTZ1b0RxbXNlYnNFX2xhb1lCU3A5Z2p3d2lBTnF2SEFKWE15MGEwZk1qWXVyMXc4Tg?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-10T03:04:01Z",
-      "first_seen": "2026-12-10T03:18:46.888646Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "42ba1b50201f03a1",
-      "category": "world",
-      "title": "一组数据看2026中国经济新突破 - 京报网",
-      "summary": "一组数据看2026中国经济新突破 京报网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpd2pGbldhYTJPMERRZFFQZXZrdGIyOGl3ZHFpZVhMR2prYUNvZmRYVU5Jb0lMaWNXZG0wZXVnai1VY3k1c3JELVRCYzI0RFYzWE41cjVNRnJndGZIbHc?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-10T02:29:53Z",
-      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "published_at": "2026-12-10T05:16:00Z",
+      "first_seen": "2026-12-10T07:41:35.461137Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2388,13 +2388,13 @@
       "12a72cf79418708d",
       "82cd82dd2243b5db",
       "13f18c9c5201b500",
-      "8b0598661dd8ca49"
+      "b4ca76f565af4a0f"
     ],
     "tech": [
+      "b5d4da4ce0932726",
       "b150bfaa024c1608",
       "c6fec30c6b1ceece",
-      "ea1eae29c0a7005d",
-      "7c09e32e2d0273a9"
+      "ea1eae29c0a7005d"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2428,7 +2428,7 @@
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "name": "澳洲移民官网 · Google 索引",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 16
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2512,7 +2512,7 @@
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "name": "BBC World",
@@ -2530,13 +2530,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 16
+        "items": 14
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 5
+        "items": 6
       }
     ]
   }
