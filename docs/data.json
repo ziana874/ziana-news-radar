@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:46:50.671906Z",
+  "generated_at": "2026-12-10T03:18:46.888646Z",
   "is_demo": false,
   "items": [
     {
@@ -190,6 +190,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-09T22:26:52Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "90e2f2f70b007a91",
       "category": "investing",
       "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
@@ -207,18 +224,18 @@
       "policy_status": null
     },
     {
-      "id": "b431ea497743c593",
+      "id": "437fa9ba6e94ffdb",
       "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title": "Move Over, AI: This Healthcare ETF Has Dwarfed the S&P 500's Return in 2026 - Nasdaq",
+      "summary": "Move Over, AI: This Healthcare ETF Has Dwarfed the S&P 500's Return in 2026 Nasdaq",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-09T13:24:23Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGc5Zy1FdFhFYW1SMHBsb3dVckdKZmRFamxyQXJnLVhNVnNyZ0pNeU54LUIzSnF5aXlnNVNHQ2VrVUZIRXdYb1U4WGRiMS1xUWFrWGRDc2ZVNDZFc2tJOVJGV3p0Y0xrMG4wZGhNTUozYjVUcGpDMVgzcTZ4bTZxTlFuZjhHNUlUUlJSdWxBMEp3bWsyZUE?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-09T16:05:00Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -513,6 +530,57 @@
       "policy_status": "待核验"
     },
     {
+      "id": "4d27a4bcf3d8087c",
+      "category": "investing",
+      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+      "summary": "S&P 500 finishes near flat after Fed raises rates, flags more hikes Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-10T01:16:36Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3e4e18301f890eb1",
+      "category": "investing",
+      "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - Nasdaq",
+      "summary": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVJOZ3FJX1NlSUl5UG9LTVE0dDhLSzJKYUtJTlNta3h6QnlsbDY4cUxTYlZVNGFTTEhzbF94c1hQa0pSVHgzREk1SnpzUW9IamJWd0daS0lYWXExemxZTzRLeWxGTnd0TjdfcUQ1Um9fNlpCNzF5ZVRRamMtc2w1Qm5Nb1Ywa3lvV2Jn?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-10T00:50:00Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f7e8a22ac228d24f",
+      "category": "investing",
+      "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-09T22:23:37Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "ea1eae29c0a7005d",
       "category": "tech",
       "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates - The Decoder",
@@ -566,7 +634,7 @@
     {
       "id": "500656cb5b97148b",
       "category": "investing",
-      "title": "Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases",
+      "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
       "summary": "",
       "title_zh": "",
       "summary_zh": "",
@@ -1346,23 +1414,6 @@
       "policy_status": null
     },
     {
-      "id": "a8af65183ee896d5",
-      "category": "investing",
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead - Investor's Business Daily",
-      "summary": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead Investor's Business Daily",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T23:10:00Z",
-      "first_seen": "2026-12-05T01:03:05.038577Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "79065cc3749c6f72",
       "category": "tech",
       "title": "U of T and Vector researchers create AI agent containment guidelines - Digital Journal",
@@ -1375,40 +1426,6 @@
       "source_kind": "index",
       "published_at": "2026-12-04T22:26:35Z",
       "first_seen": "2026-12-05T01:03:05.038577Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "9636ff37fa747f2b",
-      "category": "investing",
-      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-      "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-04T17:18:57Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "db66d987aa6fbb56",
-      "category": "investing",
-      "title": "Winning & Losing ETF Areas From NSA's Cryptographic Security Warning - Nasdaq",
-      "summary": "Winning & Losing ETF Areas From NSA's Cryptographic Security Warning Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3g3Q3VMUFhJazI5RGtMc25yMU5lTTlRWXM0THRadlF6anNQUy15S1kyRFNVay1rMTZ5QUYtczl4ZW1GWUE4Q0RaNGJaSzBQa0h1ZEUtZkF2c2NKMDVhNk96aWZoejM3Y2Y2eXRwRm5mUExSU0Jvbk9WVHN2ZGN1NVBWMXlCSGVFMnZPaTVjWUw3dFZhVzJn?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-04T12:00:00Z",
-      "first_seen": "2026-12-04T20:58:35.098673Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1494,23 +1511,6 @@
       "source_kind": "research",
       "published_at": "2026-12-04T05:00:00Z",
       "first_seen": "2026-12-04T14:44:20.801484Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "16e409a652fad302",
-      "category": "investing",
-      "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Nasdaq",
-      "summary": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDJQUlRMQ29oc0xFWkoyMFltTDg2SzZES09uUDR0U1NpczlmRE0tblk3OUZMSERMdnZfR1ZuS0xnSl9jaVA2a3NvS1c1LVVweG5kMnVxclBsM29Gdi1vNDJVeWRtYnJWYW9MMGRHdHctMUJDbUJZVHRvUHJwN2tyV1BXc1Q0Y0tyRGVZV1J2V01uQUVLdWctdTdMSFdQMDNBUW1PQ20xSzRtbGkzS0NwalpTdW0?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-03T22:36:00Z",
-      "first_seen": "2026-12-04T01:07:54.213404Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1754,6 +1754,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "8b0598661dd8ca49",
+      "category": "world",
+      "title": "总书记引领中国经济巨轮行稳致远- 中国日报网 - China Daily",
+      "summary": "总书记引领中国经济巨轮行稳致远- 中国日报网 China Daily",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalNXbDM2OXphQks3aWU0aG9adTEyZ2NNcmdrSmVPWU5Oa0hMVkNhUWxwZWZlcV9HaDdHOVpWR0NtN0phMTVsMHgxUWFYTUNIQXMxYTNncTlUV1FjUnJ3QVlNSXB0UEVWSTduOGFvVDFNNjdwbUpwS1JNMS1CdXloNQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-10T01:58:59Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "72b7aa946993e8f3",
+      "category": "world",
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-10T01:56:53Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "1317b41048cd3770",
       "category": "world",
       "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
@@ -1803,6 +1837,23 @@
       "score": 8,
       "ai_generated": false,
       "policy_status": null
+    },
+    {
+      "id": "1ba5cd1a636c6dd2",
+      "category": "immigration",
+      "title": "Broken promises and unpaid wages: Auckland operator sentenced to 9 months' home detention for exploiting migrant workers - Immigration New Zealand",
+      "summary": "Broken promises and unpaid wages: Auckland operator sentenced to 9 months' home detention for exploiting migrant workers Immigration New Zealand",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYW50RVlsLU9kYWZNT0p4OHk5SHhWRUxWa2p2LUN0bTRTRTNWRUh3R0lJaVpVZ0lYSEQyNmthNmMzaTlmdmU5dlRmQzhpZXJ5RWRzMThoNVlhZ1FfOW1yZkJ5ejRNVHhVaWR1R0FxU3BqNEJGU3F1MVRQcWNVMjFuSTc2MGtUdkgxM0YyM2FncGowSW5uZ25jRWkwcDZLQ080UjhhRUZMY1dodXNHdHVhSWhGMmNvZ213VjJ3SHM5anA0VmsyYTdpd2F0aUE3ZnhNdE9oZnZJVF9lcmZvLTBwRHd1dzQ5ZHFUdXFPb1B2ck41QWk0b1Y1REFKQVZjVjlGT2c?oc=5",
+      "source": "新西兰移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-09T04:40:07Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": "待核验"
     },
     {
       "id": "1dbf55d0a2966801",
@@ -2247,137 +2298,86 @@
       "policy_status": "待核验"
     },
     {
-      "id": "c0b016d990264084",
+      "id": "04cedf7130fcd2c2",
       "category": "world",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "title": "一组数据看2026中国经济新突破 活力奔涌图景 - 中华网",
+      "summary": "一组数据看2026中国经济新突破 活力奔涌图景 中华网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T19:25:51Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "e1f5a4822eee24f3",
-      "category": "world",
-      "title": "Knesset to vote on installing new Israeli government on Thursday",
-      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and table",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T17:28:04Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6f206875d32358c1",
-      "category": "world",
-      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-      "summary": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T17:10:54Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "27d5bb279437459e",
-      "category": "world",
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T14:14:29Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "e3af41030125d7ad",
-      "category": "world",
-      "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-      "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T14:01:40Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "304fa6f3a74b0866",
-      "category": "world",
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T12:49:43Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "91ac7be24bc8f201",
-      "category": "immigration",
-      "title": "Approved Premises - Residential Worker - West Yorkshire (Ref: 24679) - Civil Service Jobs",
-      "summary": "Approved Premises - Residential Worker - West Yorkshire (Ref: 24679) Civil Service Jobs",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPSkgyQ05MckQzTDRKcFFEaVdrTW1vcWxQR2ZvbWVnbEdpRXBzMUpIRl9lb254Q1JCWFR5emVUSS1GMmp5bWFzMkMwMmdobVVuWW9YNmFhN251RnFfY0pzOTUtaVNmUzRxNmdkVTliNEJCQXpFMlhSMmxlQzdvdDdXaDRtWUZPd3RZcDZyS3BBUnN4LTltaXQ1bXlBRUxzc3pDSzExQ1Bfb3NCdUVUYThHMDJVN1pWTmJua2lMX3RBV1l2N2cyTEJsX1RMZ2xhMnhkT0tMWDJNZGVoZzJncVcyOHZrMVZabHZlQ2xHU2NDbmQ2dF9fdlRtbkRfLWpLblFKZVo5VGlqRW14eFJKWXlwa3RnaWdGRkdqR0owYTd2bHNkMnBLR3lDRnFFWnhPdDRKS3QxdWpaY2l3bE5fWWIxZUVZNEhWZ1BRdHZKMGtvdEZFU2E5OWkyRDFNNG5RdWlxUHY5TmMxYVpsYU51a190STBka2tsR2wwSUxPYV9xdHI2Ql9O?oc=5",
-      "source": "英国移民政策 · Google 索引",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pM2UwRTJHazlYTlRyejVDTjFJM2FrNnN3MExUQjNVVEI1V055ZjFrUHpKX2VHVVRxRGNDMUVTd1dlYnF3Q0EwdWY2VDFyWElON2JQTmppeEl5dURDbXRqYWs5TDdHa1pJQ0J5NEFWemI?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-06T11:47:39Z",
-      "first_seen": "2026-12-06T15:35:16.697273Z",
+      "published_at": "2026-12-10T03:08:59Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
       "score": 6,
       "ai_generated": false,
-      "policy_status": "待核验"
+      "policy_status": null
     },
     {
-      "id": "3687d128467cd698",
-      "category": "immigration",
-      "title": "Archive: Immigration Rules - GOV.UK",
-      "summary": "Archive: Immigration Rules GOV.UK",
+      "id": "36b5f3f79413e2a5",
+      "category": "world",
+      "title": "勇毅前行开新局——2026年中国经济回望丨关山万重 一路向前 - 中国青年网",
+      "summary": "勇毅前行开新局——2026年中国经济回望丨关山万重 一路向前 中国青年网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01WTdxOVlXSF9sbWRjc3g3NzgzNk15MEZ2bmVXRF9Tc3lwSWxLZUFyVW9XckNkS3ZyeUFXZXotVFJiamFabGFtZUdGdzVkTzJTbUZydHdiblRoWXZ3cTVqUmRvbmR0RXpHU1pGR0VCQnZPR3dLVkE?oc=5",
-      "source": "英国移民政策 · Google 索引",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nOXN2dWFVWVAwVTd0N3VDYms0RUZMbHp3cm1WeGQ1dDloMTNEX1pfaXkzNHFrQ2JaSnZFeXljQkZwajdkSTl3Qm1VRmtsa0s2amhPZ194Z1JUQmFDYkxIMXRHaDg?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-02T08:00:00Z",
-      "first_seen": "2026-12-05T07:51:55.462155Z",
+      "published_at": "2026-12-10T03:07:00Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d522ccba99d61731",
+      "category": "world",
+      "title": "全球媒体聚焦 | 外媒关注中国经济稳健前行、动能向新 - Sohu",
+      "summary": "全球媒体聚焦 | 外媒关注中国经济稳健前行、动能向新 Sohu",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZlZVUWpReTRLX2psNGoxbTd1dUtfQ2g2dW9pLVp0Q0VONGVsQ3JEODE2Y1JGQ3dZcnVMdlZ0Z1lQZUFpM1pseUtDSEFNTkhnOUJqVE5GcXBYdmYxTTZ1b0RxbXNlYnNFX2xhb1lCU3A5Z2p3d2lBTnF2SEFKWE15MGEwZk1qWXVyMXc4Tg?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-10T03:04:01Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "42ba1b50201f03a1",
+      "category": "world",
+      "title": "一组数据看2026中国经济新突破 - 京报网",
+      "summary": "一组数据看2026中国经济新突破 京报网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpd2pGbldhYTJPMERRZFFQZXZrdGIyOGl3ZHFpZVhMR2prYUNvZmRYVU5Jb0lMaWNXZG0wZXVnai1VY3k1c3JELVRCYzI0RFYzWE41cjVNRnJndGZIbHc?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-10T02:29:53Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "0570535637f649fc",
+      "category": "immigration",
+      "title": "「智傭易」服務 | 入境事務處 - Immigration Department",
+      "summary": "「智傭易」服務 | 入境事務處 Immigration Department",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRVBST2ExVnc2WDdWRFJQcXZZT2RXR25oVTF6WlFqN1hoMVJ5elBjUHNjbnhvSjYwTV90NHBPS1hxYmg2MVh1X1ZnbURkbVZ1bk00WDd2NVRtMmtSR1N1b1B0eGxJSWJjUE5lQ0tyWDFyZw?oc=5",
+      "source": "香港入境事务处 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-07T08:00:00Z",
+      "first_seen": "2026-12-10T03:18:46.888646Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": "待核验"
@@ -2388,7 +2388,7 @@
       "12a72cf79418708d",
       "82cd82dd2243b5db",
       "13f18c9c5201b500",
-      "1317b41048cd3770"
+      "8b0598661dd8ca49"
     ],
     "tech": [
       "b150bfaa024c1608",
@@ -2403,10 +2403,10 @@
       "bf80ecedea996d4d"
     ],
     "investing": [
-      "90e2f2f70b007a91",
       "b431ea497743c593",
-      "bf9aeef7672c60a2",
-      "de99ccaf50e4125f"
+      "90e2f2f70b007a91",
+      "437fa9ba6e94ffdb",
+      "bf9aeef7672c60a2"
     ]
   },
   "ai": {
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 18,
-    "failed": 2,
+    "ok": 20,
+    "failed": 0,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2440,13 +2440,13 @@
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 1
+        "items": 2
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "name": "CoinDesk",
@@ -2469,9 +2469,8 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "美国美联储官方公告",
@@ -2495,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 20
+        "items": 16
       },
       {
         "name": "MIT Technology Review",
@@ -2513,7 +2512,7 @@
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 0
+        "items": 5
       },
       {
         "name": "BBC World",
@@ -2530,15 +2529,14 @@
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%20%E6%94%BF%E7%AD%96%20OR%20%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%"
+        "ok": true,
+        "items": 16
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 4
+        "items": 5
       }
     ]
   }
