@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:16:50.276513Z",
+  "generated_at": "2026-12-11T15:12:11.957593Z",
   "is_demo": false,
   "items": [
     {
@@ -217,7 +217,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-11T06:00:00Z",
+      "published_at": "2026-12-11T13:38:21Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -562,6 +562,40 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "b430ca2312bddf79",
+      "category": "investing",
+      "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+      "summary": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+      "source": "CoinDesk",
+      "source_kind": "media",
+      "published_at": "2026-12-11T10:27:34Z",
+      "first_seen": "2026-12-11T15:12:11.957593Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "87a3a81fa2e9d8bf",
+      "category": "investing",
+      "title": "Prediction: This S&P 500 ETF Will Outperform the S&P 500 Over the Next Decade. Here's Why. - Nasdaq",
+      "summary": "Prediction: This S&P 500 ETF Will Outperform the S&P 500 Over the Next Decade. Here's Why. Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2V4TnEtUjRyWENiMi0ySjh0Ykt1UWszUWZYRkluVDgxdWhQVTFGLWs2RGdVblRHQlFlWkNxSFlwdXpQT3RhYnkxNTF3bGEyWVpxdmxIeXJsTHo0czRCSFJVMDY5S09RU0dpVUo2eXBPdmoteEMtUXhSZTV6alBXRnhnT01DT0VGY1JrTFRpem9aaU1zd2VYNERWMkhuNkEzbmE3TWJn?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-11T10:04:00Z",
+      "first_seen": "2026-12-11T15:12:11.957593Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "5989cd6d8ae5541f",
@@ -1205,40 +1239,6 @@
       "source_kind": "media",
       "published_at": "2026-12-08T16:52:36Z",
       "first_seen": "2026-12-08T10:57:44.356318Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "121867ffd7304337",
-      "category": "investing",
-      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-      "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-08T13:30:00Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "0bdd168f6f7e4018",
-      "category": "investing",
-      "title": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
-      "summary": "",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-      "source": "CoinDesk",
-      "source_kind": "media",
-      "published_at": "2026-12-08T12:44:07Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 17,
-    "failed": 3,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2427,15 +2427,14 @@
       {
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmigration.govt.nz%20visa%20OR%20residence%20when%3A14d&hl=en-NZ&gl=NZ"
+        "ok": true,
+        "items": 4
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 23
+        "items": 24
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2470,9 +2469,8 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "美国美联储官方公告",
@@ -2496,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 20
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2520,26 +2518,26 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 31
+        "items": 24
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 35
+        "items": 34
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 29
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%20%E6%94%BF%E7%AD%96%20OR%20%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%"
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%"
+        "ok": true,
+        "items": 6
       }
     ]
   }
