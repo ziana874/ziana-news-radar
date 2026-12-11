@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:12:11.957593Z",
+  "generated_at": "2026-12-11T23:21:11.162092Z",
   "is_demo": false,
   "items": [
     {
@@ -217,7 +217,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-11T13:38:21Z",
+      "published_at": "2026-12-11T21:57:21Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -496,6 +496,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "d0d0930caf4f908a",
+      "category": "investing",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "source": "美国美联储官方公告",
+      "source_kind": "official",
+      "published_at": "2026-12-11T16:00:00Z",
+      "first_seen": "2026-12-11T23:21:11.162092Z",
+      "score": 11,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "7d236629684d16d9",
       "category": "investing",
       "title": "Federal Reserve issues FOMC statement",
@@ -530,23 +547,6 @@
       "policy_status": null
     },
     {
-      "id": "5c685d9e5389a86e",
-      "category": "investing",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "source": "美国美联储官方公告",
-      "source_kind": "official",
-      "published_at": "2026-12-04T21:30:00Z",
-      "first_seen": "2026-12-05T01:03:05.038577Z",
-      "score": 11,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "9b61e0497e5544a2",
       "category": "immigration",
       "title": "Minister Metlege Diab to make an announcement on attracting and retaining skilled talent in rural and remote communities",
@@ -562,6 +562,74 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "0e0b9ca5e0c27485",
+      "category": "investing",
+      "title": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust - The Block",
+      "summary": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust The Block",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajJjWml3VHhtVjZua2gzSm9LSnd2eGR6VS1VSDlPOEwyaERvallYZ0VTNVVsY0hNc2dMYWswZ3VER1F3ZDhQWXdFQ3hWN0tPZ05NVlNUTFhmcm1CX3o4STJKWWxIeGRRQVhaMTFaVE91SzllZTlBMkhZNjVyVEdwbWVuX0UxWDFHY1dMUk82aHBRa2hEdVRvQnlTTWJFclRsaS10Slc3RHkzVmNCZzN5N0RxdjZQcnc?oc=5",
+      "source": "Web3 监管 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-11T20:16:00Z",
+      "first_seen": "2026-12-11T23:21:11.162092Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "33e43abe348f9609",
+      "category": "tech",
+      "title": "Solid Introduces AI Modeling Agent to Accelerate Reliable Enterprise AI - HPCwire",
+      "summary": "Solid Introduces AI Modeling Agent to Accelerate Reliable Enterprise AI HPCwire",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdk92U3kwUFJQSUM2ZVZQbDRvekIzYU1HRi14c1BtQVVWSGdtVWlFUEl5TDE1Q3ZqYTA1T0FNZVJaMUNJZDFGUlN6dEFvUHZ0MzRQXzlQMTJhZTdVMVFmcTNyUkxFSEdsMlVOeE9wUVFtN2ZzQlBuVW1seVlnSUNsV3M4MGF0WmN5TGtJNE9oOGRwZUhDQlp4RHQxY0xpbXNHUE1lVFEtbFY0SmhBOVRYbGJzeGM5ZVJSRGN5NnpR?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-11T20:06:05Z",
+      "first_seen": "2026-12-11T23:21:11.162092Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "2390da8d5316bf98",
+      "category": "tech",
+      "title": "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo - GeekWire",
+      "summary": "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo GeekWire",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVE1Tkd3akZnUVEwZWFQZFkyaGFiN0RpeUxiMHFuYXNVWi1ha0t6Q0sxNl95S3FmMTZzYWVTQUR0M0FxeG8wUWFYQ1hVRmlTdUFDb00yZGdVamg5NVpUQVBuSzNEVWptWUZhWTBqUnJIa3F2ZHFabmZZbFlTQzVUdE5QOEtLR2Y0TzR3YzN0RV9FeW9jWU5OSGZpcDltZENwenNsdy1lYXhwdUtnTFdPMVhEeElXYjA4Y3hXa25qd09kcHB5ejJXUVNn?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-11T15:59:03Z",
+      "first_seen": "2026-12-11T23:21:11.162092Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c1f06581091989c2",
+      "category": "tech",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1729 # Comments: 847",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News 热门",
+      "source_kind": "community",
+      "published_at": "2026-12-11T12:28:05Z",
+      "first_seen": "2026-12-11T23:21:11.162092Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "b430ca2312bddf79",
@@ -763,23 +831,6 @@
       "source_kind": "media",
       "published_at": "2026-12-10T16:45:07Z",
       "first_seen": "2026-12-10T22:31:36.309300Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "74f9c9bf8794f0a4",
-      "category": "tech",
-      "title": "Solid Introduces AI Modeling Agent to Accelerate Reliable Enterprise AI - Yahoo Finance",
-      "summary": "Solid Introduces AI Modeling Agent to Accelerate Reliable Enterprise AI Yahoo Finance",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXdCNmpvUkxEVmczRnd1cVNZMElIQTYtQzdRYXVXSmNQM0U4enN2UW1sRHhBSkt2MEVuQzQ3Z3J2Wk5YVzlzbWJRdk1aeWVsTjdJR3VsVVhtQmhpVHlfd1A1WUJjcElBaTktUUp5b1FOTmhnVFRJWlc3aWU2eml4bVlRSTZRZ2JtNFFrV2NFeFl1emtIRjBKekxqYmdhelU?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-10T13:30:00Z",
-      "first_seen": "2026-12-10T14:30:58.960398Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1210,23 +1261,6 @@
       "policy_status": null
     },
     {
-      "id": "cb815d8e17a0fa6b",
-      "category": "investing",
-      "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting - Reuters",
-      "summary": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting Reuters",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-08T17:17:19Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "12a72cf79418708d",
       "category": "world",
       "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
@@ -1460,40 +1494,6 @@
       "source_kind": "index",
       "published_at": "2026-12-07T16:50:01Z",
       "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "125efd9bd41d4a36",
-      "category": "tech",
-      "title": "EPFL researchers use an AI agent to design a faster consensus algorithm - Greater Geneva Bern area (GGBa)",
-      "summary": "EPFL researchers use an AI agent to design a faster consensus algorithm Greater Geneva Bern area (GGBa)",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2wzZEY4R0czVF9scWhSWjdxQjJtVDFXSVhEMm8yS0FyZFZiOVgxUW1RNFUxSGdXNXA1b2daVGlpM3h6NmpVNEthT0UzUms0UGlJOVZyd1E5eU9PVzZiNVZPOGZxei1JdVMwZkwwcXNIb0V1WVlRS0NwRjB5d1hnUHNLVnJ3YVFwR1VZOTJsX1V6Y1VkQ05qY1Vn?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T07:37:24Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "f3840c9c548f2384",
-      "category": "tech",
-      "title": "Amazon Introduces FAR-1 Robotics AI Model Already Running on 500 Robots - AI Insider",
-      "summary": "Amazon Introduces FAR-1 Robotics AI Model Already Running on 500 Robots AI Insider",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE9ETUZ0aFY4TENQdlhaVmVjcl9uWTdESFNWek5IYlFTcThQUHMzLUU4X0IzeXdxRjJLdEFCdUVseFRiQVRGOVRzZHdrRFZKNktvbUhhM0lDRzBUdEFScmprSUVFRDNua2xRaEd4d2FwcFJqY3Npa24xQjhvMFAtdnNZWmpUQVQzSE5Qd3lGdjJ4N1ZuUzYwWW9qU29LRVpsc0k0SWZrSWV6b0pZVEE?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-05T16:15:43Z",
-      "first_seen": "2026-12-05T20:40:23.182187Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1737,6 +1737,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "91de0a54423b4379",
+      "category": "world",
+      "title": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 - 光明网",
+      "summary": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 光明网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wSm9DUURXSEVoX0lpT09CbFNYdndkb3owcDIzLVJhd0RBWjMyTTRRNWw3c0w1MU5FV29zbDNBWTZ3SF9QWFlPRmNfZjR1dGtpUWhLN3pSMExnWjZqWW5vdjR0cndYdw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-11T12:57:08Z",
+      "first_seen": "2026-12-11T23:21:11.162092Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "d58cd48228b30776",
       "category": "world",
       "title": "（经济观察）强化就业优先政策 中国筑牢民生底线 - 中国新闻网",
@@ -1749,23 +1766,6 @@
       "source_kind": "index",
       "published_at": "2026-12-11T07:37:18Z",
       "first_seen": "2026-12-11T09:16:50.276513Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b93f541f975092a0",
-      "category": "world",
-      "title": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 - 京报网",
-      "summary": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 京报网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xcF9Bbk00aGd0VndoODlWQVQ3NjJZOElWZ1hMejhEVkowM3Bvbzk1MUVLWE8wQ09RSWtROWhuX0Q1REc1cDNUWlB3QTJCX0JIWkEwdUVoRlpfR0w4cnc?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-11T01:44:25Z",
-      "first_seen": "2026-12-11T05:58:05.042001Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2366,18 +2366,18 @@
       "policy_status": "待核验"
     },
     {
-      "id": "a395e57efa2c8057",
+      "id": "07573a76b5d5d221",
       "category": "immigration",
-      "title": "Fee Paying Student Visa - Immigration New Zealand",
-      "summary": "Fee Paying Student Visa Immigration New Zealand",
+      "title": "Statistics — Occupation and region for resident principal applicants - Immigration New Zealand",
+      "summary": "Statistics — Occupation and region for resident principal applicants Immigration New Zealand",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQTVyWDh2SHZuVk5HUzQwMEEtWGNycEU3R3dYU0FlM3FDTGdfQ3VvYXQ0U29Vd1ZEc2pWbElCeXlMRFluNktXMGlOLVdoQk1jLVNoVjNvREhlYWdnRFdfekVGcEhFZzhXVWxDVFJqeWptLVJ1a2E5cC0tRkY3MkIzcldtY0xQVW9FTl9rZlp3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkdXVktaWEx5MW1JaDNZdTdFVnJEUDNuY0l0ZTBaanktd204RnZDNmN2bGhKYWh5TjV3QnVJamFWcG45UFctRDZHQzZFcm5tV0hmTVdkUFJtcDBvYlhkXzQyVlU1dFF0NXltT3daQU9lRmV1Vjh4TUozVUZHaWV0Q3hyNDdBMTRSa0U4X01aazM1YjdmalZlZWFpc3RGVTVYT2NGX3pnTFZ4ajJLVTZDQ1Vlb0tSNjUxWHpoWU9jWC1lRnliMm45eQ?oc=5",
       "source": "新西兰移民官网 · Google 索引",
       "source_kind": "index",
-      "published_at": "2026-11-14T14:37:56Z",
-      "first_seen": "2026-12-10T22:31:36.309300Z",
+      "published_at": "2026-11-30T08:00:00Z",
+      "first_seen": "2026-12-11T23:21:11.162092Z",
       "score": 7,
       "ai_generated": false,
       "policy_status": "待核验"
@@ -2388,13 +2388,13 @@
       "1e1dbb174ab2572c",
       "12a72cf79418708d",
       "82cd82dd2243b5db",
-      "d58cd48228b30776"
+      "91de0a54423b4379"
     ],
     "tech": [
       "12d6fc7b8981cf09",
       "b5d4da4ce0932726",
       "b150bfaa024c1608",
-      "5989cd6d8ae5541f"
+      "33e43abe348f9609"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 19,
-    "failed": 1,
+    "ok": 20,
+    "failed": 0,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2428,25 +2428,25 @@
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 4
+        "items": 6
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 24
+        "items": 23
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "name": "CoinDesk",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 19
+        "items": 13
       },
       {
         "name": "MIT Technology Review",
@@ -2518,7 +2518,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 24
+        "items": 27
       },
       {
         "name": "The Guardian World",
@@ -2529,9 +2529,8 @@
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%20%E6%94%BF%E7%AD%96%20OR%20%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "国际要闻 · Google 新闻索引",
