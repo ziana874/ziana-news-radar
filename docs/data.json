@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:58:05.042001Z",
+  "generated_at": "2026-12-11T09:16:50.276513Z",
   "is_demo": false,
   "items": [
     {
@@ -207,6 +207,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-11T06:00:00Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "12d6fc7b8981cf09",
       "category": "tech",
       "title": "Can Weight-Space Programming Misalign LLMs?",
@@ -219,23 +236,6 @@
       "source_kind": "research",
       "published_at": "2026-12-11T05:00:00Z",
       "first_seen": "2026-12-11T05:58:05.042001Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b431ea497743c593",
-      "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-10T21:51:43Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -1737,6 +1737,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "d58cd48228b30776",
+      "category": "world",
+      "title": "（经济观察）强化就业优先政策 中国筑牢民生底线 - 中国新闻网",
+      "summary": "（经济观察）强化就业优先政策 中国筑牢民生底线 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsR203Z0pKNmtzWGtFcEdrckNCSkdXMF9GcFU2NnluWkcxaWJ1Y1JtMjlBMkl4cFp6bU45amFhVV9RZk51QjlkWUV6UVlaQW9EbDJJRl9uNTQ1b3lxbDk0NnprajY3MmVB?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-11T07:37:18Z",
+      "first_seen": "2026-12-11T09:16:50.276513Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "b93f541f975092a0",
       "category": "world",
       "title": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 - 京报网",
@@ -1788,18 +1805,18 @@
       "policy_status": null
     },
     {
-      "id": "5c727d550d71f0a7",
+      "id": "f69b304b2098087a",
       "category": "world",
-      "title": "（经济观察）中国明年财政政策重“效” 货币政策延续“适度宽松” - Sohu",
-      "summary": "（经济观察）中国明年财政政策重“效” 货币政策延续“适度宽松” Sohu",
+      "title": "（经济观察）中国明年财政政策重“效” 货币政策延续“适度宽松” - 中国新闻网",
+      "summary": "（经济观察）中国明年财政政策重“效” 货币政策延续“适度宽松” 中国新闻网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcF91dFg1YTduM0xQTHkyeHVYZFFEekZrQjJpZjVqVTZyZW9HOXNpVnQtb1lULUZxUFJXTVpNTVI0QnlJY2ZJY2VoTXNXQnJzdXB5WmpxRGhYMTlHVTAtcE9PY1NkS01NQ1J0elN1UDFYNFIzVmFMYi1NbVZSLThvdUYxUjVBZVI2UG9OZg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQNndXeFRwdmFDM0cxa3FMTW1kNzdlTnlZMFpNNU9FS04yTDU4TWdtVURaZ05QdF9CcGZUNlVjZnJiOENLM3ZmOU9QUjRHbTVDVVVRMGFGU1kzcmlPRndpaVptUURaZ01u?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-10T14:50:00Z",
-      "first_seen": "2026-12-10T22:31:36.309300Z",
+      "published_at": "2026-12-10T14:50:56Z",
+      "first_seen": "2026-12-11T09:16:50.276513Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2332,23 +2349,6 @@
       "policy_status": null
     },
     {
-      "id": "a6fa6caef21ed07e",
-      "category": "world",
-      "title": "Australia lags behind Asian trading partners in electrification, report finds",
-      "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economi",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-06T14:01:00Z",
-      "first_seen": "2026-12-06T15:35:16.697273Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "812c6f03b95ed215",
       "category": "immigration",
       "title": "2026年11月30日 | 出入境人次統計數字| 入境事務處 - Immigration Department",
@@ -2388,7 +2388,7 @@
       "1e1dbb174ab2572c",
       "12a72cf79418708d",
       "82cd82dd2243b5db",
-      "b93f541f975092a0"
+      "d58cd48228b30776"
     ],
     "tech": [
       "12d6fc7b8981cf09",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 17,
+    "failed": 3,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2427,14 +2427,15 @@
       {
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 6
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmigration.govt.nz%20visa%20OR%20residence%20when%3A14d&hl=en-NZ&gl=NZ"
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 25
+        "items": 23
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2469,8 +2470,9 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
       },
       {
         "name": "美国美联储官方公告",
@@ -2494,7 +2496,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 18
+        "items": 20
       },
       {
         "name": "MIT Technology Review",
@@ -2518,7 +2520,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 35
+        "items": 31
       },
       {
         "name": "The Guardian World",
@@ -2530,13 +2532,14 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 25
+        "items": 29
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 7
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%"
       }
     ]
   }
