@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:50:51.395337Z",
+  "generated_at": "2026-12-12T22:01:46.825425Z",
   "is_demo": false,
   "items": [
     {
@@ -190,21 +190,21 @@
       "policy_status": "待核验"
     },
     {
-      "id": "4fe17dd8de716c64",
-      "category": "immigration",
-      "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
-      "summary": "The Government of Canada is committed to upholding the integrity of its immigration and citizenship systems and protecting applicants from fraud and exploitation. To help safeguard applicants from those who would take advantage of them, new",
+      "id": "41cf4b295fde8dbd",
+      "category": "investing",
+      "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? - Nasdaq",
+      "summary": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? Nasdaq",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/new-penalties-for-fraudulent-and-unauthorized-immigration-and-citizenship-representatives.html",
-      "source": "加拿大 IRCC 官方新闻",
-      "source_kind": "official",
-      "published_at": "2026-10-28T20:17:00Z",
-      "first_seen": "2026-10-28T22:40:42.018091Z",
-      "score": 13,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek1MMXhMaUpnLW9HaFZyaEk0WG1TcDBCb3RyaF9TMGlTc0FkbU1vLThQck9SaHM4U0ZmQzZxVTZhV1M5MjMwY2FYcUxfVmEwZnNxQVF2dmx2TGxfbWppbk5kOHc5Mm9XZjJBS3czdjloVDdyQVVmYW5HazQ3c05ZUjNveW9OcXRhSE9OOWQyemZjQVhxVXFRTlMtbWZ3VGF4QmFrVW5tdjlHWWV4TlNfeEZyS1pEQQ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T14:26:00Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
+      "score": 12,
       "ai_generated": false,
-      "policy_status": "待核验"
+      "policy_status": null
     },
     {
       "id": "b431ea497743c593",
@@ -564,35 +564,35 @@
       "policy_status": "待核验"
     },
     {
-      "id": "16b2c09e2125e278",
-      "category": "investing",
-      "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? - Yahoo Finance",
-      "summary": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? Yahoo Finance",
+      "id": "cba64404fababe47",
+      "category": "tech",
+      "title": "GitLab softens hidden AI-agent instructions after disclosure - CASRAI",
+      "summary": "GitLab softens hidden AI-agent instructions after disclosure CASRAI",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnlKWng2cHpNXzhBN2NfNEZQQ0xkRXlzSWFyZk1FajF4Znc0R0wySUJoTFNPY2U0U2dzZEZDYXJFRHR3a2drb0hGWDB1QlBSTGNERnhfY2I4dDlXSzNXLTJrQWVGQ28yWlRxXy1ndW1wT1dKWV9BUEdMakRRaEhjdDQxaWlyTmhhUjcwSzJKMmN3YjJLRTd5bFRYUW5abjNzZjN3azREbEZtLVdG?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQODdIaWEzV2RNajF2SXQ1Q3NNd3djYTREQ1h0NVlmTktsTjR6aWN6RHJlTl9ueFBvMW9tTi1Pc2w3aXllNjdaVXhZTGxUbFNxeV8xakhfaENFbC1RcVEzVE8tZGFIaHZublE0azc3bGlYNVhSWU5DZzZPcTl6SnpjUk1ObWpMUFBQcFpLR3VyeUl6QQ?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-12T14:26:01Z",
-      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "published_at": "2026-12-12T17:42:48Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "6ec57c03de84882d",
+      "id": "6ff86c0ea5e09148",
       "category": "tech",
       "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303",
-      "summary": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models Yahoo Tech",
+      "summary": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models Tom's Hardwa",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmc0UWlDTGZfQUo3N1RySi05N0ZKSTU4c2ZjWVFtY3NlQ0M5cmIyeTBwbUhyMlg5TVF4WEVSUV85S3dPZXdVOXNEazFRNVhXeG9Gd19YbXNmbnlpVmUzZzNNVjNjcHpCRXg2SEZaZ1diSlIzM0doZTY4N0tRY2dQcVh6TG5mNDVPQUVqZjhwY0U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOTUw1clJNaHVoSE1heVdWRGpIMTI3dTdVbkpXYmtRTFk4Q0I4T2owOGNFd29MRFFPUnJSclloY0NmcXE4U1RhRTd4clRHaGVDZVlIRDFJM1pJd01tZm53LVd5TFZFLUl1LVY2ZGVXbU1xQ3RiODRtdHdwN01QY0FLNWJBMF9YVmhuRTVqc005cDZubGJjd2RHMGZLbFdVUnl1SXA3a3N0a1BiU0gyXzJCVmRhQXo0SkphbWxpMXFZd1FPS3RpWFllYjhYRG15RWZCX0o2X3gzUUhJelhONWxaazdEdWc0Q01HbVlRa0QwNEo5NlUzRlJOcTFLZ1pOeVpvWWZ5dEVyZUdUTWlDSmhhUkdGUXZKSzFJdkYxcTl2bWdSSzB3eHU2a3pVYWZDRkZiNlEtalowc1FVRTk5YldpN3N2ZjFGbmNMc2RRYkJZVEdoUnQySUJTVkxwMWZWekowT1pPR2hBdWZvVi1OSWNTNWhqektXMC1FbkZNdWUzM1JJaWZ4TkgwQXJNSmlOZ0ZCX09N?oc=5",
       "source": "AI 行业 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-12T12:35:00Z",
-      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -627,6 +627,23 @@
       "source_kind": "index",
       "published_at": "2026-12-12T12:12:36Z",
       "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "23f5604409738e25",
+      "category": "tech",
+      "title": "RSA Research Finds Nearly 80% of Organizations Struggle to Quickly Contain Compromised AI Agents - Cybersecurity Insiders",
+      "summary": "RSA Research Finds Nearly 80% of Organizations Struggle to Quickly Contain Compromised AI Agents Cybersecurity Insiders",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0dncWlqZWlrLU5UcEZzNUhfc3ZVdHlzZ1JhTl9tNG90NjdZckRrMnI3RTBnTFJXYW0ybG9DSVUtM1FuZXIzYk9Xd1Jud00xbnZMQUxxdW9KUU90MmpYT1V3dWNvdEJzYW9FWW1GT1FsLWVxenRuRDNMR3hxZmZqc3JzaV9MbVRZUDdGOHM0bWQtYUFQNkt5b0hFN3VMbkhyRS1MbEd5RWZFcExhSF9mRzZZZVhkVlNUSHI3UFNrS2pvbnZFX081Z2llZ1pwTklt?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T10:53:12Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1448,40 +1465,6 @@
       "policy_status": null
     },
     {
-      "id": "f60b9bf801f6f313",
-      "category": "tech",
-      "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
-      "summary": "arXiv:2612.06726v1 Announce Type: new Abstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benc",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.06726",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-08T05:00:00Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c3304a515612ac9d",
-      "category": "tech",
-      "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
-      "summary": "arXiv:2612.06756v1 Announce Type: new Abstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agent",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.06756",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-08T05:00:00Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "82cd82dd2243b5db",
       "category": "world",
       "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
@@ -2230,19 +2213,87 @@
       "policy_status": null
     },
     {
-      "id": "f0ba0eb9eb605261",
-      "category": "world",
-      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-      "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly brie",
+      "id": "07573a76b5d5d221",
+      "category": "immigration",
+      "title": "Statistics — Occupation and region for resident principal applicants - Immigration New Zealand",
+      "summary": "Statistics — Occupation and region for resident principal applicants Immigration New Zealand",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkdXVktaWEx5MW1JaDNZdTdFVnJEUDNuY0l0ZTBaanktd204RnZDNmN2bGhKYWh5TjV3QnVJamFWcG45UFctRDZHQzZFcm5tV0hmTVdkUFJtcDBvYlhkXzQyVlU1dFF0NXltT3daQU9lRmV1Vjh4TUozVUZHaWV0Q3hyNDdBMTRSa0U4X01aazM1YjdmalZlZWFpc3RGVTVYT2NGX3pnTFZ4ajJLVTZDQ1Vlb0tSNjUxWHpoWU9jWC1lRnliMm45eQ?oc=5",
+      "source": "新西兰移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-11-30T08:00:00Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
+      "score": 7,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
+      "id": "0879a357dd9baafb",
+      "category": "world",
+      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-07T17:50:13Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 8,
+      "published_at": "2026-12-12T20:15:54Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "0358887cfb9d38fd",
+      "category": "world",
+      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+      "summary": "Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-12T18:38:29Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f267dc5675499972",
+      "category": "world",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-12T18:35:31Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "beb47ebd5136d7d0",
+      "category": "world",
+      "title": "中国经济面面观｜“中餐”申遗：烟火气里的文化自信 - 新华网",
+      "summary": "中国经济面面观｜“中餐”申遗：烟火气里的文化自信 新华网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sS0R0VkNRZVUwYzhlYTQ5LW1Va2h5dFFuMUZiUjI1N2l2Y0ZnUVFUYk9VeXIyQUt3WFJXXzFiS1RYRURrWjlmZ0RoTDVYc0N4anNQN3d1MGVHWnQzNHNTeENfdS10Q1ZGc1cxanBSd01CcklrZ1BZ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T15:20:11Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
@@ -2315,69 +2366,18 @@
       "policy_status": null
     },
     {
-      "id": "e43693b588d00ffa",
+      "id": "7ad5928d2be6d032",
       "category": "world",
-      "title": "中国经济面面观丨中餐背后的科学密码 - 新华网",
-      "summary": "中国经济面面观丨中餐背后的科学密码 新华网",
+      "title": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池” - 中国新闻网",
+      "summary": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池” 中国新闻网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWlpHR2NKRnp1cGZUQjRYWmFUS0tCYzI0NTU4ZGd6dE9SeHRWN0U5bDZTUmx0bFViS2p6bDBiOUZmVFdXNHRDSkFYSWhyWUNWR3MyODVGRFBnSVMxUkhORmltc0VRRFI4d0F4VXBvZ29JVlptcFphRm9TUk9FdEkwMWZn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TSHVsQXZTeS03RXNxQzFhY19iUk5kdlRMT3hlYnhjVE9xSmwxdU1jaTNmaEROV1pkcnJLc29mMHlaSUVja1BBbWVyQXRPanRpSjE2QXlwOUt1VU9Tb1Z5amd1NGFTNlZ1?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-12T09:28:10Z",
-      "first_seen": "2026-12-12T14:50:51.395337Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "abb90365cebfc9c8",
-      "category": "world",
-      "title": "新增“有效”，明年财政政策取向释放新信号 - 新浪财经",
-      "summary": "新增“有效”，明年财政政策取向释放新信号 新浪财经",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbkdFdllkYmREWHFHTW9lbkw3MWQ4N2R1M0hxMkw2YllDQjU0amczYUVQOFd5dUZUTGUycWY4WEJRaGJhandLVHluVEJNYTVGZ2RuNXV4THhqX3dxZGFhWmNQMHJZOG1SVWpCVWpHYlhsZXJFQ0FrRHNWMXdGTEFGTFE4SWtDQXNZLVJR?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-12T09:00:00Z",
-      "first_seen": "2026-12-12T09:43:24.721513Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "3c9cbca9b91e3a92",
-      "category": "world",
-      "title": "时政微观察丨从良好开局看中国经济的韧性与活力 - 光明网",
-      "summary": "时政微观察丨从良好开局看中国经济的韧性与活力 光明网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YaXFfQVJMOVJvdXZOTDlFTWptcDgxWGFNNFMyMWxlX0VwTUxDZnBEejJmbjJla3ZrOTFFRTBNYnB3LVMtWjVjUmtKRWk5X1VWVEtUelhsaWhaUkNmMWdiMzEzbnFRdw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-12T08:43:07Z",
-      "first_seen": "2026-12-12T09:43:24.721513Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "e09eddec573ea5ae",
-      "category": "world",
-      "title": "中国经济面面观丨一餐一饭里的生活哲学 - 新华网",
-      "summary": "中国经济面面观丨一餐一饭里的生活哲学 新华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xUmZHUTJzR05DcGhHenhKekJubVMzN0lSMjJkUXJFendFZUdZb0phQnFmNXlTVDBzM2lTM2dPVGl5OWl2R3JYV05Dc09WZUdvc1B5SV9CczcyR3hnaGZzVGlXTE9LMnE0dGdZblFEZldpb3RqVGZ4X2lfZ1JrQQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-12T07:46:14Z",
-      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "published_at": "2026-12-12T11:18:01Z",
+      "first_seen": "2026-12-12T22:01:46.825425Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2394,7 +2394,7 @@
       "12d6fc7b8981cf09",
       "b5d4da4ce0932726",
       "b150bfaa024c1608",
-      "6ec57c03de84882d"
+      "cba64404fababe47"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2404,9 +2404,9 @@
     ],
     "investing": [
       "3ae9c909ec7b492a",
+      "41cf4b295fde8dbd",
       "b431ea497743c593",
-      "7c89eaa5bd4f24d7",
-      "90e2f2f70b007a91"
+      "7c89eaa5bd4f24d7"
     ]
   },
   "ai": {
@@ -2415,14 +2415,14 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 19,
-    "failed": 1,
+    "ok": 18,
+    "failed": 2,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
         "category": "immigration",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "name": "新西兰移民官网 · Google 索引",
@@ -2433,14 +2433,16 @@
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 14
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmi.homeaffairs.gov.au%20visa%20OR%20migration%20when%3A14d&hl=en-AU&g"
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 6
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Agov.uk%20immigration%20rules%20skilled%20worker%20when%3A14d&hl=en-GB&g"
       },
       {
         "name": "香港入境事务处 · Google 索引",
@@ -2493,9 +2495,8 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
+        "ok": true,
+        "items": 10
       },
       {
         "name": "MIT Technology Review",
@@ -2519,7 +2520,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 32
+        "items": 30
       },
       {
         "name": "The Guardian World",
@@ -2531,7 +2532,7 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 28
+        "items": 31
       },
       {
         "name": "国际要闻 · Google 新闻索引",
