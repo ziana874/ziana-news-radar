@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:21:11.162092Z",
+  "generated_at": "2026-12-12T05:57:02.262117Z",
   "is_demo": false,
   "items": [
     {
@@ -207,6 +207,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "12d6fc7b8981cf09",
+      "category": "tech",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights a",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://arxiv.org/abs/2612.15908",
+      "source": "arXiv AI 论文",
+      "source_kind": "research",
+      "published_at": "2026-12-12T05:00:00Z",
+      "first_seen": "2026-12-11T05:58:05.042001Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "b431ea497743c593",
       "category": "investing",
       "title": "Here’s what happened in crypto today",
@@ -219,23 +236,6 @@
       "source_kind": "media",
       "published_at": "2026-12-11T21:57:21Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "12d6fc7b8981cf09",
-      "category": "tech",
-      "title": "Can Weight-Space Programming Misalign LLMs?",
-      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights a",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.15908",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-11T05:00:00Z",
-      "first_seen": "2026-12-11T05:58:05.042001Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -564,6 +564,57 @@
       "policy_status": "待核验"
     },
     {
+      "id": "5989cd6d8ae5541f",
+      "category": "tech",
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These ",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://arxiv.org/abs/2612.15898",
+      "source": "arXiv AI 论文",
+      "source_kind": "research",
+      "published_at": "2026-12-12T05:00:00Z",
+      "first_seen": "2026-12-11T05:58:05.042001Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "8c84d61ae0e6c60b",
+      "category": "tech",
+      "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
+      "summary": "arXiv:2612.16233v1 Announce Type: new Abstract: AI agents can now prove hard theorems and find new constructions, but most are built to solve a single, fixed problem. Mathematical research runs for weeks or months: attempts fail, lemmas are",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://arxiv.org/abs/2612.16233",
+      "source": "arXiv AI 论文",
+      "source_kind": "research",
+      "published_at": "2026-12-12T05:00:00Z",
+      "first_seen": "2026-12-11T05:58:05.042001Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d64a7cec6e8ecc37",
+      "category": "tech",
+      "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+      "summary": "arXiv:2612.16239v1 Announce Type: new Abstract: When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://arxiv.org/abs/2612.16239",
+      "source": "arXiv AI 论文",
+      "source_kind": "research",
+      "published_at": "2026-12-12T05:00:00Z",
+      "first_seen": "2026-12-11T05:58:05.042001Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "0e0b9ca5e0c27485",
       "category": "investing",
       "title": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust - The Block",
@@ -618,7 +669,7 @@
       "id": "c1f06581091989c2",
       "category": "tech",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1729 # Comments: 847",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1916 # Comments: 924",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -661,57 +712,6 @@
       "source_kind": "index",
       "published_at": "2026-12-11T10:04:00Z",
       "first_seen": "2026-12-11T15:12:11.957593Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "5989cd6d8ae5541f",
-      "category": "tech",
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.15898",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-11T05:00:00Z",
-      "first_seen": "2026-12-11T05:58:05.042001Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8c84d61ae0e6c60b",
-      "category": "tech",
-      "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
-      "summary": "arXiv:2612.16233v1 Announce Type: new Abstract: AI agents can now prove hard theorems and find new constructions, but most are built to solve a single, fixed problem. Mathematical research runs for weeks or months: attempts fail, lemmas are",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.16233",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-11T05:00:00Z",
-      "first_seen": "2026-12-11T05:58:05.042001Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "d64a7cec6e8ecc37",
-      "category": "tech",
-      "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
-      "summary": "arXiv:2612.16239v1 Announce Type: new Abstract: When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.16239",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-11T05:00:00Z",
-      "first_seen": "2026-12-11T05:58:05.042001Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1737,18 +1737,18 @@
       "policy_status": "待核验"
     },
     {
-      "id": "91de0a54423b4379",
+      "id": "d0b5fa3ba1167b4b",
       "category": "world",
-      "title": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 - 光明网",
-      "summary": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 光明网",
+      "title": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 - 中青在线",
+      "summary": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化 中青在线",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wSm9DUURXSEVoX0lpT09CbFNYdndkb3owcDIzLVJhd0RBWjMyTTRRNWw3c0w1MU5FV29zbDNBWTZ3SF9QWFlPRmNfZjR1dGtpUWhLN3pSMExnWjZqWW5vdjR0cndYdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XSGh5TmhBMEJWRzU2LXlSemhMLVVlMHFaYjNFNEU1RDYxS3dwMG9wZEl4MkVqUkE2VWFMQ09kaS1mTlRDc2RUeFpsUVlTNEpuQnJTVmRpdXVsOTU3emR2QkZZM3labHNfMVZKY1I4OTZJbXRyakd3bw?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-11T12:57:08Z",
-      "first_seen": "2026-12-11T23:21:11.162092Z",
+      "published_at": "2026-12-12T00:26:00Z",
+      "first_seen": "2026-12-12T05:57:02.262117Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2281,74 +2281,6 @@
       "policy_status": null
     },
     {
-      "id": "67d313e0d3a17e00",
-      "category": "world",
-      "title": "外部周期扰动下，中国经济的修复韧性与政策空间 - 中国新闻网",
-      "summary": "外部周期扰动下，中国经济的修复韧性与政策空间 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qU3o3cUlHN3lmV2FRWi1HWnVXNE9xcG1CTDJhQm9wb2N0VVc4bHlsbGtMdWE1dGJGMTR1eWFvUmh4aHBzem5ySVNrOEpEZW9PSjAtbHRpb0VNdzJKbnNYQjdjZWlmbWoxTGdj?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T02:59:00Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8661c7d9fa4be0bd",
-      "category": "world",
-      "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？ - China Daily",
-      "summary": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？ China Daily",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS01yeWhZVGQ0VzJ0ejZQTVBaS0E5R0RSMUpuYWJ6ZmNKYzVlR0htRTI5SVNaMnJMV2pCTnZmVW9nRXhFNnQxWXljYkxhSjhGa0o3ZkdfclJ1N2h1UUlNZFZkbmxiUnVEdTVORHp6Y1c5dDhHSWV1dWltOHhOTWdycGxfcw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T02:06:16Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "217ae12eb9ec44b2",
-      "category": "world",
-      "title": "点“经”之笔丨读懂中国经济发展中的“政策耐心” - 新湖南",
-      "summary": "点“经”之笔丨读懂中国经济发展中的“政策耐心” 新湖南",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUWg5MGJxUDdPM0JRczRaZkt6Ni1YUlhuS1VrRGNJd3dOd1NaVm9MTDFfdDRfQ0NWZkc2T2c5MHFEdGlQbEwteThKcndBXzR6eldtUDFTYWVITDY3SU9V?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T00:57:10Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8da72acf0f26430f",
-      "category": "world",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-07T00:28:13Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "812c6f03b95ed215",
       "category": "immigration",
       "title": "2026年11月30日 | 出入境人次統計數字| 入境事務處 - Immigration Department",
@@ -2381,6 +2313,74 @@
       "score": 7,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "8495baf269c9d862",
+      "category": "world",
+      "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies across the weekend",
+      "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week The second major heatwave of the summer is in full swing, with all of mainland Australia resigned to s",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-12T05:41:26Z",
+      "first_seen": "2026-12-12T05:57:02.262117Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "5ff8a18cc7f38d2b",
+      "category": "world",
+      "title": "一见·“两个超大规模”，中国经济里的世界机遇 - 中国青年网",
+      "summary": "一见·“两个超大规模”，中国经济里的世界机遇 中国青年网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80aDhjZms1X0ZKaUQ2Q2pjN0tyakQ1aWh6VThJbEhRcHFMT2dldDNlSy1ERzF0RjFvd1FlaEJocHdpSVloT1ItRnhvd3h3c3l5eUUtN05BcF9GbEJSZUwybTdLNDg?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T05:39:00Z",
+      "first_seen": "2026-12-12T05:57:02.262117Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "a7e84dfc3c9ba8d6",
+      "category": "world",
+      "title": "中国入世25年｜中国经济每增长1%，将带动世界其他经济体的产出水平平均提高0.3% - Sohu",
+      "summary": "中国入世25年｜中国经济每增长1%，将带动世界其他经济体的产出水平平均提高0.3% Sohu",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGJ4YWlzX1dTZVZlMjFNQmVBbXBBaVljaEwzVjJUSXhqa0N0MGNnLV9IQVVENFNPRkt4LUFWcjlyMnktdjRwYVEtSFhJMktsLWRzc1RpNkxTTzhMX0QyYzdGenpQX0Vxb3JGNHFWVHlZNmE3aWZaazVzb2xZY1gzOG9rejl0ZHJrZExaUA?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T04:20:02Z",
+      "first_seen": "2026-12-12T05:57:02.262117Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "0bf2b2c2bc68a505",
+      "category": "world",
+      "title": "视频丨字解中央经济工作会议，从主动看中国经济三大趋势 - 京报网",
+      "summary": "视频丨字解中央经济工作会议，从主动看中国经济三大趋势 京报网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZVzEyZmp3WHBWeHVXMXAtZlJ3V3lyX01vb3ZNbUJWMnhvZnlGTW1nSlV3aVZYMGNYLWo1aXNCVWZXcVlsWDZsdUhKTVoydWJ1YWpmYmpaM3BtQjJwa2c?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T04:01:05Z",
+      "first_seen": "2026-12-12T05:57:02.262117Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
     }
   ],
   "digests": {
@@ -2388,13 +2388,13 @@
       "1e1dbb174ab2572c",
       "12a72cf79418708d",
       "82cd82dd2243b5db",
-      "91de0a54423b4379"
+      "d0b5fa3ba1167b4b"
     ],
     "tech": [
       "12d6fc7b8981cf09",
       "b5d4da4ce0932726",
       "b150bfaa024c1608",
-      "33e43abe348f9609"
+      "5989cd6d8ae5541f"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 13
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2518,7 +2518,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 27
+        "items": 28
       },
       {
         "name": "The Guardian World",
@@ -2530,13 +2530,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 35
+        "items": 33
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 6
+        "items": 5
       }
     ]
   }
