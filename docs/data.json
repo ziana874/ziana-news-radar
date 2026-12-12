@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:43:24.721513Z",
+  "generated_at": "2026-12-12T14:50:51.395337Z",
   "is_demo": false,
   "items": [
     {
@@ -207,6 +207,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-12T13:19:00Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "12d6fc7b8981cf09",
       "category": "tech",
       "title": "Can Weight-Space Programming Misalign LLMs?",
@@ -219,23 +236,6 @@
       "source_kind": "research",
       "published_at": "2026-12-12T05:00:00Z",
       "first_seen": "2026-12-11T05:58:05.042001Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b431ea497743c593",
-      "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-11T21:57:21Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -562,6 +562,74 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "16b2c09e2125e278",
+      "category": "investing",
+      "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? - Yahoo Finance",
+      "summary": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? Yahoo Finance",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnlKWng2cHpNXzhBN2NfNEZQQ0xkRXlzSWFyZk1FajF4Znc0R0wySUJoTFNPY2U0U2dzZEZDYXJFRHR3a2drb0hGWDB1QlBSTGNERnhfY2I4dDlXSzNXLTJrQWVGQ28yWlRxXy1ndW1wT1dKWV9BUEdMakRRaEhjdDQxaWlyTmhhUjcwSzJKMmN3YjJLRTd5bFRYUW5abjNzZjN3azREbEZtLVdG?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T14:26:01Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "6ec57c03de84882d",
+      "category": "tech",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303",
+      "summary": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models Yahoo Tech",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmc0UWlDTGZfQUo3N1RySi05N0ZKSTU4c2ZjWVFtY3NlQ0M5cmIyeTBwbUhyMlg5TVF4WEVSUV85S3dPZXdVOXNEazFRNVhXeG9Gd19YbXNmbnlpVmUzZzNNVjNjcHpCRXg2SEZaZ1diSlIzM0doZTY4N0tRY2dQcVh6TG5mNDVPQUVqZjhwY0U?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T12:35:00Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "8f053ca83e29c66b",
+      "category": "tech",
+      "title": "EY Survey of 1,754 Execs: 99% of AI-Agent Deployments Hit a Near-Miss, Only 6% Have a Chain-of-Control - AI Weekly",
+      "summary": "EY Survey of 1,754 Execs: 99% of AI-Agent Deployments Hit a Near-Miss, Only 6% Have a Chain-of-Control AI Weekly",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDVGbThsMGRHY1JEYzFfaWZEU1lYejlhbVJia2w4T1ZycEozRFMzNUVKWC1iRHVZR1ptMUEzWWZFTVBJX05SVU1uN0Uzc2VhMm5ORzhmanRNQ3RfclRTdnZlcENscFowbnhiS3dSNk85bmFfejRhU3I3ZjhHRGJudV9qRHA1TVFEWnR3ZTlwWEZhc2JPRUFhZ0FkTl90VjhacHNnOGZldkY?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T12:28:09Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "98566e123e8de877",
+      "category": "tech",
+      "title": "Advantest ACS Edge 4.0 Brings Agentic AI to the Semiconductor Test Cell - The Futurum Group",
+      "summary": "Advantest ACS Edge 4.0 Brings Agentic AI to the Semiconductor Test Cell The Futurum Group",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3FWX0Q4SHotbUR4VmtVV19yX2dnTVF0SmoyREJTVmFDbHBsc3c1NjBGMmUxdlRXODNRRWt5Y0xYWGhnanNDQUMwek9DY1NJbV9ZWWN5RVRGQzBjTllDLVJTOU0yMFFqa0NHQ1VVTWI2cGtyY3cxV015Mkdpcy1xelA3MTdhYWVpNkJoeXE2aC1TTkVRNWJhTHdwQzR6bWdHTmFtSGNPMFM?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T12:12:36Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "5989cd6d8ae5541f",
@@ -1210,23 +1278,6 @@
       "policy_status": null
     },
     {
-      "id": "11712ecfdbfb23c5",
-      "category": "investing",
-      "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus - Yahoo Finance",
-      "summary": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus Yahoo Finance",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZmUtM253eUVMd0pENFpubnpqRndFMXpoWUl0d1dQb0M4MU41aW9FRzRYNE5oMjM4R0dmQ3lxQ2wtU29FX2tzRnJrWTVkNkpFVHp6YlRxSWNlUDhKdDB2TU02NzV4XzN4cjZaYVlaaTJ6UTMtSzlTZ29NNzdhaERBOUZ0aDJHb2hjUGFzd0QyUWY?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-09T01:35:00Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "758780b0242f505c",
       "category": "tech",
       "title": "Foil Combines AI-Agent Detection With an Early-Access Browser - Unite.AI",
@@ -1431,23 +1482,6 @@
       "policy_status": null
     },
     {
-      "id": "7918dc0a6ec316ad",
-      "category": "tech",
-      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
-      "summary": "arXiv:2612.06827v1 Announce Type: new Abstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creatin",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.06827",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-08T05:00:00Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "82cd82dd2243b5db",
       "category": "world",
       "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
@@ -1460,40 +1494,6 @@
       "source_kind": "media",
       "published_at": "2026-12-08T01:19:54Z",
       "first_seen": "2026-12-08T02:16:01.376324Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "51f5758d8712c1e7",
-      "category": "tech",
-      "title": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips - 24/7 Wall St.",
-      "summary": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips 24/7 Wall St.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFLeWRCODVSLVJCbGVsZHI5bDFVdHJ4Wm9femJhYWkzSWdwRDhrUDZuRW93MWYxT2MyYU1OZHQyY2l4amctN0R5eHUtU3RUa0RnYm9FNzNkbU1RNUVPd21GeFhGeWJfR0lCR1VGM2RseUxaQXF5ZGhWNWhrZGlmQWVIYnhESHB3NDNtb0t0dDZfekdueW9ySzBIcHBGOGh0UUlRLVRLVjRWSUhMeTJSVnpvaXRrWGNBSVlGbkFsOVdxRlhMazNXUFNQSElQczVVMkE?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T17:45:00Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "5cafe73c0f260c97",
-      "category": "tech",
-      "title": "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers - Unite.AI",
-      "summary": "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers Unite.AI",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdUpaOElBOXZOd1lkRktUT0huQUpfQ1ZFcFVtNEU2RlRFeFp5Qkw1bndFeDJ3QTZILWNOaUpIWUZmbnpvSGxwOHA0YTNIMmRoWGk3ejlYdWI0d3Z2LXRIV0lFUTJJbGo2ZUlvWUJSRGRpd1NSXzJYb0g5eldnbmlGRGlwaEVCZmhqVi1waA?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T16:50:01Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -2247,53 +2247,87 @@
       "policy_status": null
     },
     {
-      "id": "b1db829c3975f8fe",
+      "id": "065222504161bdc2",
       "category": "world",
-      "title": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say",
-      "summary": "Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woods",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-07T14:00:27Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "9b9fc16d7d7fb595",
-      "category": "world",
-      "title": "（经济观察）政治局会议定调 2027年中国楼市政策主线明确 - 中国新闻网",
-      "summary": "（经济观察）政治局会议定调 2027年中国楼市政策主线明确 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pR01Rdmo0U20zcjg3LVlVVlFYRThvNTNkYkpCcWdxTVBROUQ1ZkgtWkdJWFhnY1c5cmFRQk1MNnBlbThFRkZYOGJSczhXZTJkQm8zd3o1R0dMaG1ab3ZKdzc0eFI2NzhO?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T13:13:59Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "0a11f998244449e0",
-      "category": "world",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-07T13:10:26Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 8,
+      "published_at": "2026-12-12T13:56:31Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "194043a2e37fc4b5",
+      "category": "world",
+      "title": "国际锐评丨中国经济“任务书”为世界提供了“机遇清单” - 中国新闻网",
+      "summary": "国际锐评丨中国经济“任务书”为世界提供了“机遇清单” 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kV3dzYW9mSmFrNjhQYzdwb1JSTzN3QzViMkJkQ0pGTVI4akFlN0hlQTRLR2Nta0ZmTjlBa2dnR0Nac0c1TUpZekNOZ19wWnNrZERsLVRxeDB2cmNHTEIybndjdzAtaDdw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T12:17:14Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d44c035201189662",
+      "category": "world",
+      "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心 - 中国青年网",
+      "summary": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心 中国青年网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kU0pzZzdnSkM3SWJLU2tnY3RRVTZnRmpSRU5XR1hrWTJmcUZkRUN5bnY4TVN4bkoyMHFEMXJIak9CN0ZBMzdoeGVTQ09Dd2Zfam1fR3Q4UXcwN1k3UjQ3cy1YdHQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T12:14:00Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3973f36450a8042d",
+      "category": "world",
+      "title": "全球洞察│世行前副行长：“六张网”建设支持中国经济释放潜能、增强韧性-中新网 - 中国新闻网",
+      "summary": "全球洞察│世行前副行长：“六张网”建设支持中国经济释放潜能、增强韧性-中新网 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSmpwUWQ1YWdGb0JxZjM4UVVhYXRnOFlzYzZMcGF5ZTB3UnhVMExIekF0MDBjY0U2Mm5QWkY1aW1jSEtwdGhGVkNZMWxjbzBsUWdRVGNyTXdzR01SQnl3WW8yejB5WmI5?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T12:07:42Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "e43693b588d00ffa",
+      "category": "world",
+      "title": "中国经济面面观丨中餐背后的科学密码 - 新华网",
+      "summary": "中国经济面面观丨中餐背后的科学密码 新华网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWlpHR2NKRnp1cGZUQjRYWmFUS0tCYzI0NTU4ZGd6dE9SeHRWN0U5bDZTUmx0bFViS2p6bDBiOUZmVFdXNHRDSkFYSWhyWUNWR3MyODVGRFBnSVMxUkhORmltc0VRRFI4d0F4VXBvZ29JVlptcFphRm9TUk9FdEkwMWZn?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-12T09:28:10Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
@@ -2332,52 +2366,18 @@
       "policy_status": null
     },
     {
-      "id": "30695f82aa1e113e",
+      "id": "e09eddec573ea5ae",
       "category": "world",
       "title": "中国经济面面观丨一餐一饭里的生活哲学 - 新华网",
       "summary": "中国经济面面观丨一餐一饭里的生活哲学 新华网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXJfVmVCLVo3YmNNeEUzZnphakRfRldhRHUwU2g3clAwZmZtOGI5bHRjczhaN3Zfa0Nld1U5QnQ3LW9PY0V1cGU1RWoxbDdrWU1kQXRmZnJfUmo2Q005VDRRNW5ndFJaTThNSm5sMGVDeXZkUkVkc0R4LW9FQktyeEMtWlY4R0J0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xUmZHUTJzR05DcGhHenhKekJubVMzN0lSMjJkUXJFendFZUdZb0phQnFmNXlTVDBzM2lTM2dPVGl5OWl2R3JYV05Dc09WZUdvc1B5SV9CczcyR3hnaGZzVGlXTE9LMnE0dGdZblFEZldpb3RqVGZ4X2lfZ1JrQQ?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-12T07:46:03Z",
-      "first_seen": "2026-12-12T09:43:24.721513Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ccfe84d152bedfcd",
-      "category": "world",
-      "title": "国际锐评丨中国经济“任务书”为世界提供了“机遇清单” - 中国网新闻中心",
-      "summary": "国际锐评丨中国经济“任务书”为世界提供了“机遇清单” 中国网新闻中心",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VWnZGODlXeUlVbXFkc0NySGg1eloxVE1ZQTUyOFJmUXBycGRueTM5Z1pHSldFNkZFcDVfcDRqR215M0hkR0dieXBLMWFOREhaN0RPeGhrNE1MdTkySlRHSFFRa2pBaXBIaGxj?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-12T07:24:00Z",
-      "first_seen": "2026-12-12T09:43:24.721513Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "516e165e92c2935b",
-      "category": "world",
-      "title": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池” - 光明网",
-      "summary": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池” 光明网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jUlF0cmhNRHF6X3djYkpRWWRfeTlLSEpqWllFMDMzTVJhdkJCY3hTLVV4SXFfZnlaMlVCcDFsR3ZhM3ZWcXZhOE5JT1lRQUZiTzMtLWhoWmdtdTFxOG44U3BTa1MwZw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-12T07:19:44Z",
-      "first_seen": "2026-12-12T09:43:24.721513Z",
+      "published_at": "2026-12-12T07:46:14Z",
+      "first_seen": "2026-12-12T14:50:51.395337Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2394,7 +2394,7 @@
       "12d6fc7b8981cf09",
       "b5d4da4ce0932726",
       "b150bfaa024c1608",
-      "5989cd6d8ae5541f"
+      "6ec57c03de84882d"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2440,7 +2440,7 @@
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 7
+        "items": 6
       },
       {
         "name": "香港入境事务处 · Google 索引",
@@ -2493,8 +2493,9 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": true,
-        "items": 19
+        "ok": false,
+        "items": 0,
+        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
       },
       {
         "name": "MIT Technology Review",
@@ -2518,7 +2519,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 29
+        "items": 32
       },
       {
         "name": "The Guardian World",
@@ -2536,7 +2537,7 @@
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 5
+        "items": 3
       }
     ]
   }
