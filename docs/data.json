@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:31:09.001563Z",
+  "generated_at": "2026-12-13T21:25:18.408233Z",
   "is_demo": false,
   "items": [
     {
@@ -190,6 +190,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-13T14:25:00Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "41cf4b295fde8dbd",
       "category": "investing",
       "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? - Nasdaq",
@@ -202,23 +219,6 @@
       "source_kind": "index",
       "published_at": "2026-12-12T14:26:00Z",
       "first_seen": "2026-12-12T22:01:46.825425Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b431ea497743c593",
-      "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-12T13:19:00Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -564,6 +564,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "d80592ee5eb63a91",
+      "category": "tech",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 173 # Comments: 152",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News 热门",
+      "source_kind": "community",
+      "published_at": "2026-12-13T19:06:06Z",
+      "first_seen": "2026-12-13T21:25:18.408233Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "ad0b0e293ee13a0f",
       "category": "investing",
       "title": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. - Nasdaq",
@@ -610,6 +627,23 @@
       "source_kind": "index",
       "published_at": "2026-12-13T03:28:45Z",
       "first_seen": "2026-12-13T07:36:40.720075Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "ed455fa4563c1beb",
+      "category": "tech",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 133 # Comments: 26",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "source": "Hacker News 热门",
+      "source_kind": "community",
+      "published_at": "2026-12-12T21:18:38Z",
+      "first_seen": "2026-12-13T21:25:18.408233Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1346,23 +1380,6 @@
       "policy_status": null
     },
     {
-      "id": "12a72cf79418708d",
-      "category": "world",
-      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-      "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a p",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-08T16:52:36Z",
-      "first_seen": "2026-12-08T10:57:44.356318Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "4ae5e03d4317e686",
       "category": "tech",
       "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
@@ -1422,40 +1439,6 @@
       "summary_zh": "",
       "why_zh": "",
       "url": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-08T05:00:00Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "f53fbe3f0369318c",
-      "category": "tech",
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HA",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.06385",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-08T05:00:00Z",
-      "first_seen": "2026-12-07T08:19:39.258260Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8541d150bcf420c4",
-      "category": "tech",
-      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
-      "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.06387",
       "source": "arXiv AI 论文",
       "source_kind": "research",
       "published_at": "2026-12-08T05:00:00Z",
@@ -2196,40 +2179,6 @@
       "policy_status": "待核验"
     },
     {
-      "id": "0452146731e10a02",
-      "category": "world",
-      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-08T16:34:44Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c0ec77401105f9ed",
-      "category": "world",
-      "title": "Far-right politician elected as German state premier for first time since 1945",
-      "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-An",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-08T15:45:55Z",
-      "first_seen": "2026-12-08T18:12:56.577413Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "5a13b7fb5360f523",
       "category": "immigration",
       "title": "Statistics — student visa applications - Immigration New Zealand",
@@ -2247,9 +2196,26 @@
       "policy_status": "待核验"
     },
     {
+      "id": "f08121e1250ec342",
+      "category": "world",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-13T20:59:41Z",
+      "first_seen": "2026-12-13T21:25:18.408233Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "14e0eeef4fd4487b",
       "category": "world",
-      "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
+      "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
       "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threaten",
       "title_zh": "",
       "summary_zh": "",
@@ -2257,7 +2223,7 @@
       "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-13T13:11:07Z",
+      "published_at": "2026-12-13T15:54:54Z",
       "first_seen": "2026-12-13T13:31:09.001563Z",
       "score": 6,
       "ai_generated": false,
@@ -2381,20 +2347,54 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
+    },
+    {
+      "id": "cddc1aab26ca3714",
+      "category": "world",
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "summary": "South-east Queensland, Adelaide and inner Melbourne are worst-hit areas for supply disruptions Get our breaking news email , free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermarkets across A",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-13T06:43:25Z",
+      "first_seen": "2026-12-13T21:25:18.408233Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "5ac14809f0e14e5c",
+      "category": "world",
+      "title": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
+      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters ear",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-13T21:12:03Z",
+      "first_seen": "2026-12-13T21:25:18.408233Z",
+      "score": 4,
+      "ai_generated": false,
+      "policy_status": null
     }
   ],
   "digests": {
     "world": [
       "1e1dbb174ab2572c",
-      "12a72cf79418708d",
       "0bc138824fdbaac1",
-      "55a3359db9d36545"
+      "55a3359db9d36545",
+      "561bc33965ea1097"
     ],
     "tech": [
       "12d6fc7b8981cf09",
       "b5d4da4ce0932726",
       "b150bfaa024c1608",
-      "d190c6bbcce6df1a"
+      "d80592ee5eb63a91"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2404,8 +2404,8 @@
     ],
     "investing": [
       "3ae9c909ec7b492a",
-      "41cf4b295fde8dbd",
       "b431ea497743c593",
+      "41cf4b295fde8dbd",
       "7c89eaa5bd4f24d7"
     ]
   },
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 18,
-    "failed": 2,
+    "ok": 10,
+    "failed": 10,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2427,27 +2427,30 @@
       {
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 6
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aimmigration.govt.nz%20visa%20OR%20residence%20when%3A14d&hl=en-NZ&gl="
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 12
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aimmi.homeaffairs.gov.au%20visa%20OR%20migration%20when%3A14d&hl=en-AU"
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 6
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Agov.uk%20immigration%20rules%20skilled%20worker%20when%3A14d&hl=en-GB"
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": false,
         "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmd.gov.hk%20%E7%B0%BD%E8%AD%89%20OR%20%E4%BA%BA%E6%89%8D%20when%3A30d"
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aimmd.gov.hk%20%E7%B0%BD%E8%AD%89%20OR%20%E4%BA%BA%E6%89%8D%20when%3A3"
       },
       {
         "name": "CoinDesk",
@@ -2464,14 +2467,16 @@
       {
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stablecoin%20OR%20DeFi%20OR%20bitcoin%20regulation%20when%3A7d&hl=zh-CN&gl=U"
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-H"
       },
       {
         "name": "美国美联储官方公告",
@@ -2482,8 +2487,9 @@
       {
         "name": "AI 行业 · Google 新闻索引",
         "category": "tech",
-        "ok": true,
-        "items": 34
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI%20agent%20OR%20semiconductor%20OR%20robotics%20when%3A3d&hl=zh-CN&gl=US&c"
       },
       {
         "name": "Ars Technica",
@@ -2495,7 +2501,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 17
+        "items": 15
       },
       {
         "name": "MIT Technology Review",
@@ -2531,14 +2537,16 @@
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 32
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%20%E6%94%BF%E7%AD%96%20OR%20%E4%B8%AD%E5%9B%BD%E7%BB%8F%E"
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 3
+        "ok": false,
+        "items": 0,
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%A"
       }
     ]
   }
