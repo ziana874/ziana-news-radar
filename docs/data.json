@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:38:54.275800Z",
+  "generated_at": "2026-12-13T07:36:40.720075Z",
   "is_demo": false,
   "items": [
     {
@@ -562,6 +562,23 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "2c495a0b75f925d2",
+      "category": "investing",
+      "title": "Nasdaq Index and S&P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+      "summary": "Nasdaq Index and S&P500: Friday Rebound Faces Fed Warning and Energy Slump FXEmpire",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPandpbXlMYmlSdnQ5enAyMzg5c2lfZ3NSUWw0Nk45VXh6XzB3UkRoNmtHeUdKUnNHT0hILVY0R2czZ2xvSVpuSFRPdnNMZ0FuaEVfWXdTdWp6bWlJNmE1Smt0ZWlIWGI4THJGT0ViQVBST0x0OUlISnUzeUxKZTFXRUdOb3lvRGd5aDZLS3kyODJSUzlwRVNNLWIwNDhCa0VqUXl2X2lqZ3kyMmwyejk4Z0hBQWNZSHRCY1NneDl3X1Q?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-13T03:28:45Z",
+      "first_seen": "2026-12-13T07:36:40.720075Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "cba64404fababe47",
@@ -1187,23 +1204,6 @@
       "source": "AI 行业 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-09T09:50:44Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c2618cd40afe3f05",
-      "category": "investing",
-      "title": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street - Nasdaq",
-      "summary": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWVfS193RnhmMDdDd0NNY21xcXJPZjFhSDV5eDBxY0lkSF9CbThZcHlEQ3J3RDNvcjNVdDhaWmNyUnlXUXZ0N3Y0MkMyZUhrMUlFR1lfaTNydzNhT1p3QWdZU0JPOTRkWGxjYkF6U18xTjZXNk5vaGJPM212ZTRZWEw1SFZLT0lETkRqZFJWaWppS0NXRDExemhxRlZBZ1huMlVYLWR2UUhGdw?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-09T09:26:00Z",
       "first_seen": "2026-12-09T11:29:22.699137Z",
       "score": 10,
       "ai_generated": false,
@@ -2247,6 +2247,108 @@
       "policy_status": "待核验"
     },
     {
+      "id": "6eeb2f5d5526f39f",
+      "category": "world",
+      "title": "壹视界·微视频| “十五五”开局，中国经济稳在哪、新在哪？_重点推荐_HRB蓝网 - 哈尔滨广播电视台",
+      "summary": "壹视界·微视频| “十五五”开局，中国经济稳在哪、新在哪？_重点推荐_HRB蓝网 哈尔滨广播电视台",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EamdxdXJxVDNxYTNSd0RTN0VGMS16cmtLWmNSSWxxU2NSOVgxZ0w3UWpoUnFaNjM5VnpFT3luWk5fVV9QLXNfN0R4ZW5XMjFkMDRzZ1I5S2RqX21NRnJXelpQV0owUQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-13T07:20:58Z",
+      "first_seen": "2026-12-13T07:36:40.720075Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "0f21378b27ac5150",
+      "category": "world",
+      "title": "壹视界·微视频 | “十五五”开局，中国经济稳在哪、新在哪？ - 中国网新闻中心",
+      "summary": "壹视界·微视频 | “十五五”开局，中国经济稳在哪、新在哪？ 中国网新闻中心",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uOVNHX1k5NGhlZHpwcHBCTjFWZUJnaF9rWHFfcFpES05WTU5NUDZZdGF6UFBvdWlDb3ZNWkZrUnRMWERhR1VJc25kRE5TLVlNUkVNOU1yS3h2VmlsZnZJeWlmUHplUmdSZUhj?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-13T07:12:00Z",
+      "first_seen": "2026-12-13T07:36:40.720075Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "bdbad46984bc3e31",
+      "category": "world",
+      "title": "Two dead and three critical after Sydney dance music festival Epik, where pill-testing was available",
+      "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-13T07:07:58Z",
+      "first_seen": "2026-12-13T04:38:54.275800Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "435561c8e25422de",
+      "category": "world",
+      "title": "定调2027 中国经济这样干丨稳就业就是稳岗位、稳收入、稳预期_时政要闻 - 中国台湾网",
+      "summary": "定调2027 中国经济这样干丨稳就业就是稳岗位、稳收入、稳预期_时政要闻 中国台湾网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2R1pEZGlteS15bmNDTGlvTUFUVFV4dDlQcjNwMWtQQzBhYVBqV2gwUnJkblVoWnRHN19NWXFDRXRNQkZNVnA2N09lMmM3V0N4NjFUdjRya2h3OUlNUkJEUFdFajRGbm9xQncxeExNMUVCV2dKZFBFVw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-13T06:55:00Z",
+      "first_seen": "2026-12-13T07:36:40.720075Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "cddc1aab26ca3714",
+      "category": "world",
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "summary": "South-east Queensland, Adelaide and inner Melbourne are worst-hit areas for supply disruptions Get our breaking news email , free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermarkets across A",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-13T06:43:25Z",
+      "first_seen": "2026-12-13T04:38:54.275800Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "34c8517f88f3f3ec",
+      "category": "world",
+      "title": "习近平清洗上海市委书记陈吉宁的背后：AI政策分歧 - 华尔街日报中文网",
+      "summary": "习近平清洗上海市委书记陈吉宁的背后：AI政策分歧 华尔街日报中文网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJrcVctc1FJVkJHVDhBVmlZSXBGWkowMWFsN3BXYnREaHdYWVV4TlpkdGxjQ1BNaURmUmxYUXdNbUlNaUIxOWdGQmphX1M4QjBwZjVwMGpiVTZrMXhQRWtJbGhnRFJQcHhyUFg4aHZEMWxfZHE2SncxYUVkZEc4YmxSMFFlakpHYmNDSTA4OUg4RHVjaXNwWg?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-13T06:01:00Z",
+      "first_seen": "2026-12-13T07:36:40.720075Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "3157b8bfe8add430",
       "category": "world",
       "title": "AI如何影响就业和经济？人民日报透视中国经济热点专访 - 新浪新闻_手机新浪网",
@@ -2275,108 +2377,6 @@
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-13T03:27:18Z",
-      "first_seen": "2026-12-13T04:38:54.275800Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "a2e874250abf6c39",
-      "category": "world",
-      "title": "视频丨多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景- 国际 - 中工网",
-      "summary": "视频丨多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景- 国际 中工网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YZ0hLLXk2bjRmem5ydGdpQTlPZ2JDblkzN1JqT2ljSTdRa0gtOWpCT1B6cDZ6MDNWWTFiQng5cDhqUnkybFp1MEVTYkR6SDV1V2lGcTY4Q2RYN1VBV0Fv?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-13T03:25:00Z",
-      "first_seen": "2026-12-13T04:38:54.275800Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "7fa1f33649a17b11",
-      "category": "world",
-      "title": "多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景 - 中国新闻网",
-      "summary": "多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MRUw1XzZEZ1B0VS1ueDY2eDJraV9nZndDVDRwM3Uwc19SSU4zZUFaN29LS1dEdVpZckJNMGJUVi1uNEQ1Vm5JcWpyajdCRWVndmo1aHg1NXBlaG54enJ2S1Yyb0E5RU8y?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-13T03:23:14Z",
-      "first_seen": "2026-12-13T04:38:54.275800Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "bdbad46984bc3e31",
-      "category": "world",
-      "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
-      "summary": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-13T02:51:10Z",
-      "first_seen": "2026-12-13T04:38:54.275800Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c0c10bf194a7032b",
-      "category": "world",
-      "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-      "summary": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-13T01:13:28Z",
-      "first_seen": "2026-12-13T04:38:54.275800Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cddc1aab26ca3714",
-      "category": "world",
-      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-      "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily news podcast Shoppers have been faced with ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-13T00:15:46Z",
-      "first_seen": "2026-12-13T04:38:54.275800Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "d9512b7b110b6c63",
-      "category": "world",
-      "title": "定调2027 中国经济这样干 - 央视网",
-      "summary": "定调2027 中国经济这样干 央视网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIUlBnT0F4NFZ1dmNjTHlHdERiRFktdUQ0eldwMDY4cGROajNzLUMwQ0prTTR6T0FqczdIOUNTczMxVkxaUG5KZi1fQzZjdFlWYXUtYUlza2VQQ1NYQ2NnRXpmcGF1dEJxOWM3Rkk3R2FibElfWkNSSQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-12T23:04:32Z",
       "first_seen": "2026-12-13T04:38:54.275800Z",
       "score": 6,
       "ai_generated": false,
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 16
+        "items": 13
       },
       {
         "name": "MIT Technology Review",
@@ -2505,8 +2505,9 @@
       {
         "name": "arXiv AI 论文",
         "category": "tech",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "Feed returned no entries (invalid, empty or blocked)"
       },
       {
         "name": "BBC China",
@@ -2518,25 +2519,25 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 31
+        "items": 32
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 34
+        "items": 33
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 31
+        "items": 34
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 4
+        "items": 5
       }
     ]
   }
