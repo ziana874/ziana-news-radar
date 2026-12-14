@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:00:37.664767Z",
+  "generated_at": "2026-12-14T14:13:05.270998Z",
   "is_demo": false,
   "items": [
     {
@@ -411,40 +411,6 @@
       "policy_status": null
     },
     {
-      "id": "e1f5ee55914e1997",
-      "category": "investing",
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD - Benzinga",
-      "summary": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD Benzinga",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjVmdmg2UFhBelVxVUhUVWNtZnFHT1FiN2ktbVFpVXUxbHk4SVpwc2RVcmlUVTJIcDAtYlVVVnpRalhuTmVXSXpzRUxKNDk0dklfT3kzUVplWklOSmZGQ0ladE1UTGJLY1k5TW8tQ3B1VVlfV2g5b1RiUjYtaC1iWXlXeDVRcTFjM3VRSEU3QnE5a3g5SlppV3RpVEtQTWxLZ3VGSEZyTzNvdlMtUmxMVkhpclFGVnI0VG4zeTM3NE5xeGk0SFB1eTdjX0w0NTN5ZjN2V2dXNVRuT0lTVHFMWUtYenlaYXlUb2M3TkJfSWZtbjRSV0F0Sw?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-07T13:39:00Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "408264305f26706c",
-      "category": "investing",
-      "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
-      "summary": "",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
-      "source": "CoinDesk",
-      "source_kind": "media",
-      "published_at": "2026-12-07T09:53:15Z",
-      "first_seen": "2026-12-07T19:08:05.277606Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "2cb52d3056a787b3",
       "category": "immigration",
       "title": "Upcoming changes to Working Holiday Maker visa application rules - Immigration and citizenship Website",
@@ -564,6 +530,57 @@
       "policy_status": "待核验"
     },
     {
+      "id": "2cf5417960254f4e",
+      "category": "investing",
+      "title": "Want to Generate $2,000 a Month in Passive Income? This ETF Strategy Could Get You There. - Nasdaq",
+      "summary": "Want to Generate $2,000 a Month in Passive Income? This ETF Strategy Could Get You There. Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3dlWVVOdWZFSE1tSkN0OXFLZTVrRVhlOE1EM083MHFQbnN2TVBnWEVGM0tOTDF4Q2dfWFlPV2RRbnM3SG50VV85OXZVQnNzd3dEMU5EMFY0NW93R01XaHI3a0YyNFR5bUY5dk9CZGRzRW5mNTZid0pROHZXdFQ2Qy1DaTExRXFTaktudmtNdm5nc0FBRTJLcmRPWTFuUi1paDNmcWxqQQ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T10:26:00Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "2faffb80cf215c7d",
+      "category": "investing",
+      "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+      "summary": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+      "source": "CoinDesk",
+      "source_kind": "media",
+      "published_at": "2026-12-14T10:16:02Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1664588c6a52f66c",
+      "category": "tech",
+      "title": "StudioX AI Adds W3C SHACL and SKOS to Keep AI Agent Data True to the Model - AiThority",
+      "summary": "StudioX AI Adds W3C SHACL and SKOS to Keep AI Agent Data True to the Model AiThority",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9fMmJrV2d2cGtHbjVZbEZmZEFYVUtvUmhrZ3A4dGk2d183bVAtUWs4UEZreW9tT05Xam5wSjFaNGNLUC1VUkVfOE9Qck1wcFpudFlFc0k2dkFjejRNMVR3V0FfYWZiZFdEd2tzejRLUVF6R3JFZ2o4V0JqUUsyUGdlUDNfZ0NIM053SFRFUk94aGFlOWo2d1BvNTJjWGJ1N2lrNGZ1eW1WaVJSYUcwZlZKZTYteEx2a2VybEg1cFBESlFZd0g0?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T10:06:40Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "2ec7a09da0f0df2f",
       "category": "tech",
       "title": "‘Where Is the Computer?’ AI Agents, Cloud or Device. AI-RTZ #1300 - AI: Reset to Zero",
@@ -644,23 +661,6 @@
       "source_kind": "index",
       "published_at": "2026-12-14T03:24:00Z",
       "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "89eda775b79598ce",
-      "category": "tech",
-      "title": "StudioX AI Adds W3C SHACL and SKOS to Keep AI Agent Data True to the Model - Kitsap Sun",
-      "summary": "StudioX AI Adds W3C SHACL and SKOS to Keep AI Agent Data True to the Model Kitsap Sun",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc3MxOWVBY1Btc3FYNmhxQTlydFJaMEc5X3lNUU9NNHcwSERZNTh4X19VOUtwVGtyR3J5d1FwRzJ4cWh3bGpFSkRNdlV1bEtCN0NKLU1Za0M2djk0QndqZmtJN2hlOUF4WFRIcDNEUGV3RUgwb2t0TDc2a0NFdG5ON05pTnJGTWtzYTVWanRWR2ItZmNMYUFwVGZTdS1mcGFlRlpkZ005T2cyblNxdHV0LVRianVORnV6TS16eXNWbFM1ZVd1QUd3?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T00:55:05Z",
-      "first_seen": "2026-12-14T08:00:37.664767Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -2179,23 +2179,6 @@
       "policy_status": null
     },
     {
-      "id": "7b9833ba1f2841a5",
-      "category": "world",
-      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices an",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T12:32:30Z",
-      "first_seen": "2026-12-09T11:29:22.699137Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "1ba5cd1a636c6dd2",
       "category": "immigration",
       "title": "Broken promises and unpaid wages: Auckland operator sentenced to 9 months' home detention for exploiting migrant workers - Immigration New Zealand",
@@ -2213,52 +2196,120 @@
       "policy_status": "待核验"
     },
     {
-      "id": "77774f89e0a1241a",
+      "id": "c75d2a49c951c137",
       "category": "world",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-14T05:33:36Z",
-      "first_seen": "2026-12-14T08:00:37.664767Z",
+      "published_at": "2026-12-14T14:11:36Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "cb82f0e65c0430d6",
+      "id": "43d2bf28115dc3f3",
       "category": "world",
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
+      "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Temperatures across land an",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-14T05:17:58Z",
-      "first_seen": "2026-12-14T08:00:37.664767Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "30e0c28c816b8c48",
-      "category": "world",
-      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict c",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-14T05:10:05Z",
-      "first_seen": "2026-12-14T08:00:37.664767Z",
+      "published_at": "2026-12-14T14:00:53Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d4997e620bda711b",
+      "category": "world",
+      "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
+      "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now ",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-14T13:56:19Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "871bdc500354e0e6",
+      "category": "world",
+      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
+      "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a f",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-14T13:44:43Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1e096561839faeea",
+      "category": "world",
+      "title": "外资机构看好2027年中国经济发展新动能 - Sohu",
+      "summary": "外资机构看好2027年中国经济发展新动能 Sohu",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVM2aWJoVFIxUEU0VUJHQmdoT2FwbXUwZll6R2tFZUdXTFJWaWRURXJfV2lPMGxTXzFLTVd1N1dFTUpNdEF3ZUVremY4SFNQYzUybUhoWTRqcWc5bVV6UGpEODZSSW1FR1JRS1FRMEx2ZVYtU01kTVdsWk44UUlFYnktbjRFS0VQcUItQQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T12:44:00Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1ab0dfbd780d436e",
+      "category": "world",
+      "title": "中财办：今年中国经济增长4.6%左右 明财政支出规模只增不减 - 香港電台",
+      "summary": "中财办：今年中国经济增长4.6%左右 明财政支出规模只增不减 香港電台",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFFzVlJtT3pvMHB3VTZqZmNvWnFwWjVXUW9ueFNfY0FJU2JjZEdEUjN2czVtS2ltY0FpQVJZcWNnN0dLcjBsUExwUlRyWFUwUnJEYkRZOXFKeHJGVm5sejV4ZnZBNlpYcGk4RTBpbmdGMXNLTjRKVTVYM2FUQU9RbUpuQTR2bS1KSDVaZEF6elB4VkZ6R3JScW02NmFjOFlIV0hz?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T12:43:00Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3ab69f70bd2d4a46",
+      "category": "world",
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-14T12:36:25Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2266,118 +2317,67 @@
     {
       "id": "7c908faa74318b00",
       "category": "world",
-      "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
-      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injure",
+      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezi",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
       "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-14T04:56:11Z",
+      "published_at": "2026-12-14T12:09:25Z",
       "first_seen": "2026-12-14T08:00:37.664767Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "5ac14809f0e14e5c",
+      "id": "e9b45cc0ff92cad0",
       "category": "world",
-      "title": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
-      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters ear",
+      "title": "2027年中国经济定调释放哪些信号 促进投资止跌回稳 - 中华网",
+      "summary": "2027年中国经济定调释放哪些信号 促进投资止跌回稳 中华网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWNUdMc29IOVotSWFDRTZFck83YXd4Tk1xdlRHZWxRcWpkZVJscjZ1dXY1LVJGOVpUSTlMMzFwYmQ2N2t0b1M3LUg1TmpFUXdDMzFRT3JzTWI1aHR3ZElMVWxQam5mRWpzSUctU21TUks?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T10:24:19Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3a3c297a692db54e",
+      "category": "world",
+      "title": "美国对华政策搞“机会主义” 中国以定力掌握主动 - نورنیوز",
+      "summary": "美国对华政策搞“机会主义” 中国以定力掌握主动 نورنیوز",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRXVfaDhXRVNoN1JhZFVURkppN0ItZ3hXMjdKNnNnNzBFdmJYb2xHX2lMV3p5TTBxaHUxSzBkdlp3bVp3WlQwTWFlSzRFLTNoQ0MwV1hJbFE2QVpsYmQ5NTFrRnlnTkJnUDhDM3BNdWkwRS1PR1ZCSWtVcFFRaVlVZ0NoakdUN0tMbkktNEFOQUFsNDJWd2ZlSGc2eXRyaDNDeXdMOTZ4RHdCMjE1ZDUxWkVMbXY1cDZMelh5cUU3clVwZlBadVdxMFFLX2dZUERxX05Fdmc4dUs0R25LbDBCYUU0Si1NVW9vRjQ0dXBsZGgxY1hKcUZveGZNNWJhUzBpVXUxaTZDOUExcThBU1YyNGFiZV9PaGl3VGNFZ05FblFxdFo2SW1zZ1VXNXFFQmx4eU0zWlN2aDNQVG1mNVE?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T10:15:00Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "2bdd0f1734223091",
+      "category": "world",
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its nationa",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-14T03:22:42Z",
-      "first_seen": "2026-12-13T21:25:18.408233Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "64f587e1e4edb84d",
-      "category": "world",
-      "title": "看见中国经济的确定性力量 多领域展现活力 - 中华网",
-      "summary": "看见中国经济的确定性力量 多领域展现活力 中华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Sbk9Lc2k4eGJHT253Y2hQMWp4cXJnR2NoTGRjSzRDMGdQd1FSV0tVYW1iUEpHZG1QaHF2Y2dPZkVQYmRLNWNhTUlfSlR3WEpkZHRQazA4UlpFblBaVGY3U0s1M3U4MXNJODNHUmRrTEo?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T03:00:04Z",
-      "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "68f3d3d56c489b92",
-      "category": "world",
-      "title": "定调2027 中国经济这样干丨稳就业就是稳岗位、稳收入、稳预期 - 新浪网",
-      "summary": "定调2027 中国经济这样干丨稳就业就是稳岗位、稳收入、稳预期 新浪网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HbndXcnY0d1JRNzM2YVZRa2hHUlpjaDdpeWc3YkVkVC1rMlRGSXZmNzVDdmVpc0tYR0t5U1RwQklnOXlCQVJnTWUwaUtZb3ZkdktMQWNybDlQOV9EbVRvWG9Ed0VXMHR0SE9tdmFHclNmdw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T02:49:07Z",
-      "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "dbefa4ddfe0b51ca",
-      "category": "world",
-      "title": "理响中国·聚焦2026中国经济丨面积、单产、总产再次“三增”！一图解读大国粮仓成绩单 - 中国经济网",
-      "summary": "理响中国·聚焦2026中国经济丨面积、单产、总产再次“三增”！一图解读大国粮仓成绩单 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45WXpyanZ6X0FtMjhQWW9rbzBmbi13MURobkZXQm5tVDlEVVBSTlY2Vks4VHNWSVR3Yzc4MU8xTjVZbnd0VFBXaEI3OVVWNU9peEZMa2ZUZnhQdzBUcVZjdk9Kd2tuLVJZbkE?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T02:28:00Z",
-      "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "bed1932839cb8ebe",
-      "category": "world",
-      "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
-      "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major cyb",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-14T02:23:11Z",
-      "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "efc8bac56a6f0ff0",
-      "category": "world",
-      "title": "习近平会见德国总理默茨 - 中国经济网",
-      "summary": "习近平会见德国总理默茨 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01QndLYWU5T2tJa1hTTlRlV29WTjQ3WXh4R3UxUTRjOVlRNTgwa0xxSi1nZ1JKRnRHZV9IQWt5ak5PZGlmT2xjNWJrZUVXVmMwMFFua1lPNTR6YVRub2I0aWIwWmhHRXFOZGZ6d09saw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T02:01:00Z",
-      "first_seen": "2026-12-14T08:00:37.664767Z",
+      "published_at": "2026-12-14T09:57:54Z",
+      "first_seen": "2026-12-14T14:13:05.270998Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2394,7 +2394,7 @@
       "12d6fc7b8981cf09",
       "b5d4da4ce0932726",
       "b150bfaa024c1608",
-      "2ec7a09da0f0df2f"
+      "1664588c6a52f66c"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 19,
-    "failed": 1,
+    "ok": 17,
+    "failed": 3,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2428,13 +2428,14 @@
         "name": "新西兰移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 11
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmi.homeaffairs.gov.au%20visa%20OR%20migration%20when%3A14d&hl=en-AU&g"
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2447,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "name": "CoinDesk",
@@ -2463,8 +2464,9 @@
       {
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stablecoin+OR+DeFi+OR+bitcoin+regulation+when:7d&hl=en-US&gl=US&ceid=US:en"
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
@@ -2482,7 +2484,7 @@
         "name": "AI 行业 · Google 新闻索引",
         "category": "tech",
         "ok": true,
-        "items": 35
+        "items": 34
       },
       {
         "name": "Ars Technica",
@@ -2495,7 +2497,7 @@
         "category": "tech",
         "ok": false,
         "items": 0,
-        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Read timed out. (read timeout=5)"
+        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
       },
       {
         "name": "MIT Technology Review",
@@ -2519,25 +2521,25 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 31
+        "items": 23
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 33
+        "items": 32
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 15
+        "items": 17
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 4
+        "items": 5
       }
     ]
   }
