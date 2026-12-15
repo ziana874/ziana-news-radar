@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:13:05.270998Z",
+  "generated_at": "2026-12-15T01:28:07.477076Z",
   "is_demo": false,
   "items": [
     {
@@ -190,6 +190,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-14T22:52:54Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "d1bb6ac6e14346e4",
       "category": "investing",
       "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
@@ -202,23 +219,6 @@
       "source_kind": "media",
       "published_at": "2026-12-14T07:36:02Z",
       "first_seen": "2026-12-14T08:00:37.664767Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b431ea497743c593",
-      "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-14T05:54:37Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -394,23 +394,6 @@
       "policy_status": null
     },
     {
-      "id": "3d7b3f3260957ff3",
-      "category": "investing",
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-07T21:21:48Z",
-      "first_seen": "2026-12-08T02:16:01.376324Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "2cb52d3056a787b3",
       "category": "immigration",
       "title": "Upcoming changes to Working Holiday Maker visa application rules - Immigration and citizenship Website",
@@ -528,6 +511,23 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "2b300996a0affae1",
+      "category": "world",
+      "title": "日本首相G20峰会不点名批评中国的贸易和安全政策 - 美国之音",
+      "summary": "日本首相G20峰会不点名批评中国的贸易和安全政策 美国之音",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZEo3ZXRuVGZBQS1zNEpzQ0ZXTm5qUWhqRHBVdUkzOWVFUDRMblAwNU5naU8yX09xZTM3enVmclNDbndvQUMxcmFxZFRuZjVsYi13eGRMc2NuVlh3TXRCZUNtSzRDMF9KVWRBQXMzVUh5WFQxRzF1eldMWFlBejhnNWJ4cFYwNFFuLXF6NEdiYmt4SlFpLS1MdzRPdmN2RnNCOFhtSFNxZ2tVSWdYMmFaa1pncS0yQy1adWY5ekU0YjRNSml3U016bWFvUDAyNW1RN2fSAdQBQVVfeXFMT3hxWHpXR25xek5rcXlvNUdJTXd2YWluUndqajVWRnRnVUcyV21pUlNOMm5FN0RFZlZ5LVNMZGhReFRWVjZOLUFJbzVnOFhuZXAyam1jNzVqa1FOOXJNX1pST0FBcGdMMkdKZFVnT252eFBBSmgtWm11SXZrNGZtY2ViOU9SX09JTjUxUFctTE5vdDFpTVFlWHdLQ184dExlc253RWplVktUNlFHQVlLdXR0Z19aY0p1LXJ4N2VHRURXOGtOWUVSeGJRMHpQZnVvYVROLUw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T20:49:46Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "2cf5417960254f4e",
@@ -1703,21 +1703,72 @@
       "policy_status": "待核验"
     },
     {
-      "id": "c7aaf3b747302063",
-      "category": "immigration",
-      "title": "出入境人次統計數字| 入境事務處 - Immigration Department",
-      "summary": "出入境人次統計數字| 入境事務處 Immigration Department",
+      "id": "a2e16073b4edce36",
+      "category": "world",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vMHJsQU1Jbk1QdlIxZFpGdFRJSThFRkt5cDU1T0ZOYy0xUXhtVzBZcFIwQ1ZtUUdYUVV1bEdZSnpwZnF6dXN2NUZwVjRDZ1E0d0l1UlNIZ25CLXd5SVpTZWw3eUhubE5NV3hZTXlIOEREc2lCYkdkY1NR?oc=5",
-      "source": "香港入境事务处 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T04:41:15Z",
-      "first_seen": "2026-12-14T08:00:37.664767Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-15T00:57:29Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
       "score": 8,
       "ai_generated": false,
-      "policy_status": "待核验"
+      "policy_status": null
+    },
+    {
+      "id": "ecc8013936794d85",
+      "category": "investing",
+      "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year. - Nasdaq",
+      "summary": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year. Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWwtVVlRem0yNmNyVkVyemh4MGVET0ExSDFldkxxUHZGVV9LZDMxdVRDMHBKdFp0UTBnZ3dUZTlwQU5UcXdpQ3B2ZzEycHc4UEZYbVUza2JzckVKbzhOeXU1Ti1ScEFpZGcwYnh5ZlVVWnpBQ08xdmxCTjI4cHBTLW1iTHRqeHA1RE1MUTlKNVlkb3V6YTNqQjNfaERGZUl1a3kyYWNkYTJuMG9jRmFNV0V5cnI3ME5OQWEtYg?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T23:30:00Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "5a466527d7d88795",
+      "category": "world",
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, th",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-14T22:54:23Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "0db6621bd5f56442",
+      "category": "world",
+      "title": "通胀分化加剧欧洲各央行政策博弈 - 中国经济网",
+      "summary": "通胀分化加剧欧洲各央行政策博弈 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wSHp4MU1ZM05iZUVHZGY1QWZhcDl1ZWNSaHJ6N0NuTUJnSjNqNE8wZWpFLXNBemNGZzhwVUNOa0k2ZVlYMS1HSkV5YnVoWjZrd3JPQnNsOTcxQWI2Q3lmTy1IWnl5Xy1MZ09seHZWVQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T22:29:00Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "80e5f851a402f14e",
@@ -1730,8 +1781,25 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84V2JDeHlXQlp6MUpmR2VfQUNtQnY0eGpjUXlLTFE5bjMwUld4cUZrbkdNMjMwd2V6eTQ3UzlXT3MxUGhWYzRrSzlYcHZMZnd1X1NUemRwU1ppQnI5RHB1MzVjZVZsbC0yQlpTd2tua0sxcks4VlpuUEx3?oc=5",
       "source": "澳洲移民官网 · Google 索引",
       "source_kind": "index",
-      "published_at": "2026-12-14T03:52:28Z",
+      "published_at": "2026-12-14T12:59:19Z",
       "first_seen": "2026-12-12T09:43:24.721513Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
+      "id": "c7aaf3b747302063",
+      "category": "immigration",
+      "title": "出入境人次統計數字| 入境事務處 - Immigration Department",
+      "summary": "出入境人次統計數字| 入境事務處 Immigration Department",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vMHJsQU1Jbk1QdlIxZFpGdFRJSThFRkt5cDU1T0ZOYy0xUXhtVzBZcFIwQ1ZtUUdYUVV1bEdZSnpwZnF6dXN2NUZwVjRDZ1E0d0l1UlNIZ25CLXd5SVpTZWw3eUhubE5NV3hZTXlIOEREc2lCYkdkY1NR?oc=5",
+      "source": "香港入境事务处 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-14T04:41:35Z",
+      "first_seen": "2026-12-14T08:00:37.664767Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": "待核验"
@@ -2162,23 +2230,6 @@
       "policy_status": null
     },
     {
-      "id": "1317b41048cd3770",
-      "category": "world",
-      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-      "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy pla",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-09T19:04:07Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "1ba5cd1a636c6dd2",
       "category": "immigration",
       "title": "Broken promises and unpaid wages: Auckland operator sentenced to 9 months' home detention for exploiting migrant workers - Immigration New Zealand",
@@ -2196,188 +2247,137 @@
       "policy_status": "待核验"
     },
     {
-      "id": "c75d2a49c951c137",
+      "id": "fcf3266433880876",
       "category": "world",
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "title": "服务业开放迎政策共振，“中国服务”谋求全球新站位 - Jiemian.com",
+      "summary": "服务业开放迎政策共振，“中国服务”谋求全球新站位 Jiemian.com",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50YS1Oc0d1YjJmdVZhNy1XNVJiMk5sSks0RzdUNWpvLUFsVDZHa2ZmZUk5c1pZVkI5ZHM5SG5haGxvVW42dlJvZWYwV0NuTGEzaFFDaGl1dHQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-15T01:16:21Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "9aba14c8ad7c9e9d",
+      "category": "world",
+      "title": "标普全球评级高路易：2027年中国经济最大上行空间在房地产 - 21财经",
+      "summary": "标普全球评级高路易：2027年中国经济最大上行空间在房地产 21财经",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM05pdG0xRG9iNVBLVjNyRE5ldFpGVXRPV3V1UGpvaHlvSEJTRjVlRGhGVmV0bzVhWGRBMVA2RGdFN0lwRVh3WGRMS2xBbGZYWHhhYWY0bFNrUy1YOGZuaU9mY2pJNl9qYmlwS3M1dy14eVdRVHhLYXI1eVNvR19UeV9vdzVraVd0Z3VZeQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-15T01:00:00Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "7eb2bf745f6dcfa5",
+      "category": "world",
+      "title": "Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m",
+      "summary": "Some Woolworths stores still experiencing ‘gaps in supply’, with some locations low on fruit, vegetables and milk Get our breaking news email , free app or daily news podcast Ingham’s, one of Australia’s largest poultry producers, has warne",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-15T00:58:30Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "b65c1ec3d28113ac",
+      "category": "world",
+      "title": "中财办：综合数据和机构观点 中国经济今年料增长4.6%左右 - 联合早报",
+      "summary": "中财办：综合数据和机构观点 中国经济今年料增长4.6%左右 联合早报",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFT2R0NXZ1ekpWZWMyb3pwVkFSY0kwN0YyWENteVhhSUYwNGxjcGt1cHBFaU44T0laS19adElFWjRZZHRoV0packdITGh4aF9QTlZKTmlmNVNtelVtV0RYNDZZRHJnTndsRC1r?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-15T00:51:50Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "006d745e26250824",
+      "category": "world",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-14T14:11:36Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "published_at": "2026-12-14T23:27:58Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "43d2bf28115dc3f3",
+      "id": "0e69bff3be672dd2",
       "category": "world",
-      "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
-      "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Temperatures across land an",
+      "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+      "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-14T14:00:53Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "d4997e620bda711b",
-      "category": "world",
-      "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
-      "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-14T13:56:19Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "871bdc500354e0e6",
-      "category": "world",
-      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
-      "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a f",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-14T13:44:43Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1e096561839faeea",
-      "category": "world",
-      "title": "外资机构看好2027年中国经济发展新动能 - Sohu",
-      "summary": "外资机构看好2027年中国经济发展新动能 Sohu",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVM2aWJoVFIxUEU0VUJHQmdoT2FwbXUwZll6R2tFZUdXTFJWaWRURXJfV2lPMGxTXzFLTVd1N1dFTUpNdEF3ZUVremY4SFNQYzUybUhoWTRqcWc5bVV6UGpEODZSSW1FR1JRS1FRMEx2ZVYtU01kTVdsWk44UUlFYnktbjRFS0VQcUItQQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T12:44:00Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1ab0dfbd780d436e",
-      "category": "world",
-      "title": "中财办：今年中国经济增长4.6%左右 明财政支出规模只增不减 - 香港電台",
-      "summary": "中财办：今年中国经济增长4.6%左右 明财政支出规模只增不减 香港電台",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFFzVlJtT3pvMHB3VTZqZmNvWnFwWjVXUW9ueFNfY0FJU2JjZEdEUjN2czVtS2ltY0FpQVJZcWNnN0dLcjBsUExwUlRyWFUwUnJEYkRZOXFKeHJGVm5sejV4ZnZBNlpYcGk4RTBpbmdGMXNLTjRKVTVYM2FUQU9RbUpuQTR2bS1KSDVaZEF6elB4VkZ6R3JScW02NmFjOFlIV0hz?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T12:43:00Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "3ab69f70bd2d4a46",
-      "category": "world",
-      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-14T12:36:25Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "published_at": "2026-12-14T23:08:01Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "7c908faa74318b00",
+      "id": "9799c232c111d985",
       "category": "world",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezi",
+      "title": "中国经济稳有利于世界发展 - 中国经济网",
+      "summary": "中国经济稳有利于世界发展 中国经济网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-14T12:09:25Z",
-      "first_seen": "2026-12-14T08:00:37.664767Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "e9b45cc0ff92cad0",
-      "category": "world",
-      "title": "2027年中国经济定调释放哪些信号 促进投资止跌回稳 - 中华网",
-      "summary": "2027年中国经济定调释放哪些信号 促进投资止跌回稳 中华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWNUdMc29IOVotSWFDRTZFck83YXd4Tk1xdlRHZWxRcWpkZVJscjZ1dXY1LVJGOVpUSTlMMzFwYmQ2N2t0b1M3LUg1TmpFUXdDMzFRT3JzTWI1aHR3ZElMVWxQam5mRWpzSUctU21TUks?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VZ3BpN3pCVHVnSXhNN05RZ0RyV2RnUngxZWw1S21RazlMSXBJN0VGOWxibUg3ZkNIOXFWLWY5OHlVbVI4QzYzaUo0TGlidjFua3lDQkE1MmxBaGhlYUFxZmRlZFQ3S2dLcFlRZkhtdw?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-14T10:24:19Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "published_at": "2026-12-14T22:22:00Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "3a3c297a692db54e",
+      "id": "484daa8f61e80043",
       "category": "world",
-      "title": "美国对华政策搞“机会主义” 中国以定力掌握主动 - نورنیوز",
-      "summary": "美国对华政策搞“机会主义” 中国以定力掌握主动 نورنیوز",
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vlad",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRXVfaDhXRVNoN1JhZFVURkppN0ItZ3hXMjdKNnNnNzBFdmJYb2xHX2lMV3p5TTBxaHUxSzBkdlp3bVp3WlQwTWFlSzRFLTNoQ0MwV1hJbFE2QVpsYmQ5NTFrRnlnTkJnUDhDM3BNdWkwRS1PR1ZCSWtVcFFRaVlVZ0NoakdUN0tMbkktNEFOQUFsNDJWd2ZlSGc2eXRyaDNDeXdMOTZ4RHdCMjE1ZDUxWkVMbXY1cDZMelh5cUU3clVwZlBadVdxMFFLX2dZUERxX05Fdmc4dUs0R25LbDBCYUU0Si1NVW9vRjQ0dXBsZGgxY1hKcUZveGZNNWJhUzBpVXUxaTZDOUExcThBU1YyNGFiZV9PaGl3VGNFZ05FblFxdFo2SW1zZ1VXNXFFQmx4eU0zWlN2aDNQVG1mNVE?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T10:15:00Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "2bdd0f1734223091",
-      "category": "world",
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its nationa",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-14T09:57:54Z",
-      "first_seen": "2026-12-14T14:13:05.270998Z",
+      "published_at": "2026-12-14T21:23:43Z",
+      "first_seen": "2026-12-15T01:28:07.477076Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2385,10 +2385,10 @@
   ],
   "digests": {
     "world": [
+      "2b300996a0affae1",
       "1e1dbb174ab2572c",
-      "a91e6ae53198711c",
-      "d5aa25be4e0d0d44",
-      "0bc138824fdbaac1"
+      "a2e16073b4edce36",
+      "5a466527d7d88795"
     ],
     "tech": [
       "12d6fc7b8981cf09",
@@ -2404,8 +2404,8 @@
     ],
     "investing": [
       "3ae9c909ec7b492a",
-      "d1bb6ac6e14346e4",
       "b431ea497743c593",
+      "d1bb6ac6e14346e4",
       "41cf4b295fde8dbd"
     ]
   },
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 17,
-    "failed": 3,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2433,9 +2433,8 @@
       {
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmi.homeaffairs.gov.au%20visa%20OR%20migration%20when%3A14d&hl=en-AU&g"
+        "ok": true,
+        "items": 11
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2464,9 +2463,8 @@
       {
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stablecoin+OR+DeFi+OR+bitcoin+regulation+when:7d&hl=en-US&gl=US&ceid=US:en"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
@@ -2483,8 +2481,9 @@
       {
         "name": "AI 行业 · Google 新闻索引",
         "category": "tech",
-        "ok": true,
-        "items": 34
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI%20agent%20OR%20semiconductor%20OR%20robotics%20when%3A3d&hl=zh-CN&gl=US&cei"
       },
       {
         "name": "Ars Technica",
@@ -2495,9 +2494,8 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
+        "ok": true,
+        "items": 18
       },
       {
         "name": "MIT Technology Review",
@@ -2521,25 +2519,25 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 23
+        "items": 27
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 32
+        "items": 33
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 17
+        "items": 14
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 5
+        "items": 8
       }
     ]
   }
