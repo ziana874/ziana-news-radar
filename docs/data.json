@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:07:29.002703Z",
+  "generated_at": "2026-12-16T21:12:41.532565Z",
   "is_demo": false,
   "items": [
     {
@@ -377,23 +377,6 @@
       "policy_status": null
     },
     {
-      "id": "90e2f2f70b007a91",
-      "category": "investing",
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "summary": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-09T19:05:45Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "2cb52d3056a787b3",
       "category": "immigration",
       "title": "Upcoming changes to Working Holiday Maker visa application rules - Immigration and citizenship Website",
@@ -457,40 +440,6 @@
       "source_kind": "official",
       "published_at": "2026-12-11T16:00:00Z",
       "first_seen": "2026-12-11T23:21:11.162092Z",
-      "score": 11,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "7d236629684d16d9",
-      "category": "investing",
-      "title": "Federal Reserve issues FOMC statement",
-      "summary": "Federal Reserve issues FOMC statement",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source": "美国美联储官方公告",
-      "source_kind": "official",
-      "published_at": "2026-12-09T19:00:00Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
-      "score": 11,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "df5e436ca74d4a86",
-      "category": "investing",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "source": "美国美联储官方公告",
-      "source_kind": "official",
-      "published_at": "2026-12-09T19:00:00Z",
-      "first_seen": "2026-12-09T20:46:50.671906Z",
       "score": 11,
       "ai_generated": false,
       "policy_status": null
@@ -1720,6 +1669,57 @@
       "policy_status": "待核验"
     },
     {
+      "id": "8f6477a98af14073",
+      "category": "investing",
+      "title": "Wednesday's ETF with Unusual Volume: BBEM - Nasdaq",
+      "summary": "Wednesday's ETF with Unusual Volume: BBEM Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nQnRpYUl0djNRNlhNdjM1LW9RSHJsek5adGdLaDVzOE5xMFk4ZEpnRW9sQnRZVUp5Z1djNS03bG01SEljZkppNnliYndoVjVha2JRVWhvNUUxT3ZqeHBEUnVYakxKaDBGem9CdWh6ajl1N1VU?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-16T19:00:00Z",
+      "first_seen": "2026-12-16T21:12:41.532565Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f0d582db5b8c5780",
+      "category": "investing",
+      "title": "Wednesday's ETF Movers: PSI, SILJ - Nasdaq",
+      "summary": "Wednesday's ETF Movers: PSI, SILJ Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XSGE5aTBsdFkyaG9EbDlvR1Rfb2pPcFFKbHpxU1pub0xOTFJEWWVWcUJDZGVPZEFTZzVWc25kaEZzekx6T2RWQ0NpTU54TmE2TnR6VG94MXdvdUwtNWtIYVN3d0ZQbkpyaGN0YjVROA?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-16T18:59:00Z",
+      "first_seen": "2026-12-16T21:12:41.532565Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "104adb52dfa761dc",
+      "category": "investing",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-16T18:54:11Z",
+      "first_seen": "2026-12-16T21:12:41.532565Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "80e5f851a402f14e",
       "category": "immigration",
       "title": "Immigration and citizenship - Department of Home Affairs - Immigration and citizenship Website",
@@ -1737,18 +1737,18 @@
       "policy_status": "待核验"
     },
     {
-      "id": "43447bd93d3ab476",
+      "id": "5dc566727dbb15e0",
       "category": "world",
       "title": "李迅雷：内需破局，政策求变——2027年中国经济展望 - 大河财立方",
       "summary": "李迅雷：内需破局，政策求变——2027年中国经济展望 大河财立方",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZYTNjTGNqNDRlNkNIZlUxUlJOUDNHdm9RNGdlZklDV1pWMGlRekg1eURKaTZxdmJKOUNZU3JGd2lsS0NlNF9iSmZrSkpySHg1cWZ3UHVRUHdockhpSFcwMGNGT0lNc29NQkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kMG1tN21IOG1jc1I5V0tNNk1qUjZpX2wyWTRnSGlLZkVVWFZBc2pSdXpUWnhVbEpGeVhQUzlXd01nUWk5dTZGclNNZWk4cDZzMkoxcHUwdw?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-16T13:11:53Z",
-      "first_seen": "2026-12-16T17:07:29.002703Z",
+      "first_seen": "2026-12-16T21:12:41.532565Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -2094,6 +2094,57 @@
       "policy_status": "待核验"
     },
     {
+      "id": "1b5d4f9f87577ee4",
+      "category": "world",
+      "title": "Canada spy chief says Iran likely behind targeting of synagogues and US consulate in Toronto",
+      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consula",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-16T20:48:09Z",
+      "first_seen": "2026-12-16T21:12:41.532565Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1095e6566eacb5aa",
+      "category": "world",
+      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery ",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-16T20:19:39Z",
+      "first_seen": "2026-12-16T21:12:41.532565Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "570e49bd132b1d4f",
+      "category": "world",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-16T19:26:16Z",
+      "first_seen": "2026-12-16T21:12:41.532565Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "9c5d8e62c09c6777",
       "category": "world",
       "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -2330,64 +2381,13 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "95434790fb02ff22",
-      "category": "world",
-      "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-      "summary": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-16T07:00:32Z",
-      "first_seen": "2026-12-16T08:40:40.954350Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ec0d1688f1061621",
-      "category": "world",
-      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies Reader callout: tell us your experience wit",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-16T06:22:27Z",
-      "first_seen": "2026-12-16T08:40:40.954350Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "286a0c28ab56e6eb",
-      "category": "world",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-16T06:09:13Z",
-      "first_seen": "2026-12-16T17:07:29.002703Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
     "world": [
       "dc3104116bcff4b6",
       "2b300996a0affae1",
-      "43447bd93d3ab476",
+      "5dc566727dbb15e0",
       "61d3b91c29c14bc5"
     ],
     "tech": [
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,19 +2434,19 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 15
+        "items": 17
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "name": "CoinDesk",
@@ -2476,7 +2476,7 @@
         "name": "美国美联储官方公告",
         "category": "investing",
         "ok": true,
-        "items": 4
+        "items": 2
       },
       {
         "name": "AI 行业 · Google 新闻索引",
@@ -2493,8 +2493,9 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
       },
       {
         "name": "MIT Technology Review",
@@ -2530,13 +2531,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 17
+        "items": 18
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 8
+        "items": 7
       }
     ]
   }
