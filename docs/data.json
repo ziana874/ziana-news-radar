@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:40:40.954350Z",
+  "generated_at": "2026-12-16T11:46:06.834825Z",
   "is_demo": false,
   "items": [
     {
@@ -188,6 +188,23 @@
       "score": 13,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "c6881374c5f4f2e7",
+      "category": "tech",
+      "title": "AI Agent Uncovers HDMI Copy Protection Keys Affecting 303 Monitor Models From 31 Brands, Helps Researcher Record Protected 4K Netflix Video - Wccftech",
+      "summary": "AI Agent Uncovers HDMI Copy Protection Keys Affecting 303 Monitor Models From 31 Brands, Helps Researcher Record Protected 4K Netflix Video Wccftech",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQVh3SnFaeHRQRXNMUFdvWHRoOXF3Ynpvc1l4cl9VTllNZE5KY0RYOFpXZmlfUjZLVzBjRkpiNnd6djFEZmd2T2s2cng1Q2s1N05nSmhsdzVWWW5oVVNGWkhBejJXOUcyYjFYOGFOUXZDbVFlWHdCVThvbFNqVWxnclJXa2RKWTM3YnRHWkZpWVZJQS1STjA0TGtlQ2ppektTNnZNblMwMXhvcXRMZ3k3aXlhYmlQaXJ1RlJnNmZMUDVQNGJRS0VaMHV3Q2pHRE5WNHN4N3BNOE1NZldKRUlJaHZ2TVQ5azl3T2xkblQ4M2tUd9IB9wFBVV95cUxQeks5eVZUamFkeEltUmZ0Y1M2Z1RQejUtRXlTdFMyV1BQdDl6Z3RGLXg4Zl8xcFNNN3JoY2ctczJRckt1ZURhLWpsTjdweVFkSUppR0I2ZGprUVRVNlRrdEt2cUdiYWc1SjN6Y0xkV2lKMWJqN0NsV3dqeDJURXVYeWJTVGpVNXE3UW5fMmpOU1JYRHFpQUcyMHp5RnZaUGVhdnY2ZVJYS0poV2JVR0plN0JnekVEZUVEWmNHQnpJcmFyQUMxczFOYlVGSG9qWWJMeE5JWUJkVVBOdEFTcXBETmt1clI0ZVJiWUg2dWJoQ2tNOGRNck1B?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-16T11:13:25Z",
+      "first_seen": "2026-12-16T11:46:06.834825Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "b431ea497743c593",
@@ -1244,23 +1261,6 @@
       "policy_status": null
     },
     {
-      "id": "8c84d61ae0e6c60b",
-      "category": "tech",
-      "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
-      "summary": "arXiv:2612.16233v1 Announce Type: new Abstract: AI agents can now prove hard theorems and find new constructions, but most are built to solve a single, fixed problem. Mathematical research runs for weeks or months: attempts fail, lemmas are",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.16233",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-12T05:00:00Z",
-      "first_seen": "2026-12-11T05:58:05.042001Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "0e0b9ca5e0c27485",
       "category": "investing",
       "title": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust - The Block",
@@ -2077,6 +2077,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "5837c5ab20f9ab3c",
+      "category": "world",
+      "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
+      "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Earlier today, another wave of strikes hit the Ukrainian city of Zaporizhzhia , with at least one person killed and 18 people injured. The G",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-16T11:32:58Z",
+      "first_seen": "2026-12-16T11:46:06.834825Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3b30375bcc693ec3",
+      "category": "world",
+      "title": "权威解读丨从11月份经济数据看中国经济增长点 - 中证网",
+      "summary": "权威解读丨从11月份经济数据看中国经济增长点 中证网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JU1NHa3FpaDNqdGRSQmlhRkVyRl9hYnJERGVxcUtQWDJBTlVsZExTMWtEanN6ZmJ5MUhXaG9XMm9TeGxwLWljUDdhLUM3WFhlZlk4LUJNRERJWGtzM3M2bmtmb19iQ1FXYTM2V0lJWk9kdXcyclRQMA?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-16T10:08:00Z",
+      "first_seen": "2026-12-16T11:46:06.834825Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "d991a93edd4a4907",
       "category": "world",
       "title": "中国经济是否需要一次量化宽松 - 财新",
@@ -2347,40 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "1f8a09de448ba710",
-      "category": "world",
-      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-15T21:00:08Z",
-      "first_seen": "2026-12-16T02:15:02.196297Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1e0fc9153737144e",
-      "category": "world",
-      "title": "New Israeli foreign minister promises to crack down on settler violence",
-      "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-15T20:31:46Z",
-      "first_seen": "2026-12-15T14:06:24.442521Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2391,10 +2391,10 @@
       "5f762e209458683d"
     ],
     "tech": [
+      "c6881374c5f4f2e7",
       "8413e3842541f0fc",
       "ed70253695a40fa9",
-      "12d6fc7b8981cf09",
-      "b5d4da4ce0932726"
+      "12d6fc7b8981cf09"
     ],
     "immigration": [
       "ddb40986889ad12b",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 18,
+    "failed": 2,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 8
+        "items": 11
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2445,8 +2445,9 @@
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
-        "ok": true,
-        "items": 3
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmd.gov.hk%20%E7%B0%BD%E8%AD%89%20OR%20%E4%BA%BA%E6%89%8D%20when%3A30d"
       },
       {
         "name": "CoinDesk",
@@ -2469,8 +2470,9 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
       },
       {
         "name": "美国美联储官方公告",
@@ -2494,7 +2496,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 20
+        "items": 15
       },
       {
         "name": "MIT Technology Review",
@@ -2518,25 +2520,25 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 31
+        "items": 30
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 33
+        "items": 32
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 19
+        "items": 14
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 8
+        "items": 9
       }
     ]
   }
