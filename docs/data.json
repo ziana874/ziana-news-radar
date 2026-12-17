@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:57:15.313842Z",
+  "generated_at": "2026-12-17T22:13:20.988874Z",
   "is_demo": false,
   "items": [
     {
@@ -183,7 +183,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-17T13:20:38Z",
+      "published_at": "2026-12-17T21:59:21Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -445,6 +445,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b4314e635f408fe8",
+      "category": "investing",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "source": "美国美联储官方公告",
+      "source_kind": "official",
+      "published_at": "2026-12-17T20:30:00Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 11,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "657db3d308b5e142",
       "category": "investing",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -511,6 +528,40 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "86c9e8807b9e4ba2",
+      "category": "investing",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-17T20:05:06Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d35b084b46963e76",
+      "category": "investing",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-17T18:45:33Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "a1e232241f2e2459",
@@ -989,18 +1040,18 @@
       "policy_status": null
     },
     {
-      "id": "bb554a3cb19f2640",
+      "id": "e3661cce4b34de54",
       "category": "investing",
-      "title": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists - The Motley Fool",
-      "summary": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists The Motley Fool",
+      "title": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists - Nasdaq",
+      "summary": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists Nasdaq",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWVRSTmlrMzJwNzZvTVd2Tkd6M0M2OEI2ZDlfY1lWLVV4eUR1Rl9jbktvekFubkZTRWFtUTUzbWVzWi1fX01zTHBwODRrc1M0LU1LejBlcmFmY2kyM1RVWDZqY3JQWmd2U1JrT1laMy1MclViRzFoVHFrZDdLMUdYYkxuSjFNU1NyNm1rX1NSQ0F0UFgtOHJ5ak5qU3dfTjNzcndYNGdxWGU0eks3OG40WHRWc29SNDZCTVY4ZUkyelZuNlNY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzBqU1dJTkVJTS1wYkZya21GZHZSVG9lQkFsbDZxZE4xeFpVUUlJZG5wVVJQYkxodk9NNXNYTFY3a0txdzkxUXR1NzExb21fSFJxN1ZiS2ZtbGJmZ0EwSnpZMDl2bW5pdmhHV29qaTdaYWZzSkdlT01mN19zOWhIdjgyWFhmMkFzRWhwMjVMbVNET0xJUEFOSHpjTjJBZnhxVVJIVWQ3b2Nkdw?oc=5",
       "source": "纳指与标普 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-16T06:30:02Z",
-      "first_seen": "2026-12-16T08:40:40.954350Z",
+      "published_at": "2026-12-16T06:50:00Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1431,23 +1482,6 @@
       "policy_status": null
     },
     {
-      "id": "4062197b3412b45c",
-      "category": "investing",
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus - Yahoo Finance",
-      "summary": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus Yahoo Finance",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXJLN0Z0blNpWTB5WnE0WGFZTWNXaWVmTEVFazZkYVVhRFBLbTc2cmJIeGpYVWtqd0VzdWFDYVFaWlQ2RGJpRHdSYkV5R1laREtsZ2t1b1pTbWFCX3FZRmJ4RFlEbXZIOFFnVXRNSDBtZmEyRzE0aHdPYnY5ZW9TZlpVME1fZ0d0Nm9RbnJZUWozVzQ?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T03:24:00Z",
-      "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "0914fa35a177b15f",
       "category": "immigration",
       "title": "Change to crew visa applications next month - Immigration New Zealand",
@@ -1463,40 +1497,6 @@
       "score": 10,
       "ai_generated": false,
       "policy_status": "待核验"
-    },
-    {
-      "id": "ad0b0e293ee13a0f",
-      "category": "investing",
-      "title": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. - Nasdaq",
-      "summary": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGdjWnVONFVncWJtME1xNUdaMkVYVTA2WmdyRy13MGUzYTRCV3doRjA3N0JpRU1BTm9CTzBjLWlIXzNxY3VpTFY0LU1oNnkybjJQVWp4UFBydmRBZ21ScnJsdmlmdGxqYXZ5eUk3X09jUUhPM0MtcDdfSzRCRS1kQ1ZyRDN3ZDZlam1oTm11emJzWmNzemtIMlN1ZHZDSjg?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-13T13:20:00Z",
-      "first_seen": "2026-12-13T13:31:09.001563Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "2c495a0b75f925d2",
-      "category": "investing",
-      "title": "Nasdaq Index and S&P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
-      "summary": "Nasdaq Index and S&P500: Friday Rebound Faces Fed Warning and Energy Slump FXEmpire",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPandpbXlMYmlSdnQ5enAyMzg5c2lfZ3NSUWw0Nk45VXh6XzB3UkRoNmtHeUdKUnNHT0hILVY0R2czZ2xvSVpuSFRPdnNMZ0FuaEVfWXdTdWp6bWlJNmE1Smt0ZWlIWGI4THJGT0ViQVBST0x0OUlISnUzeUxKZTFXRUdOb3lvRGd5aDZLS3kyODJSUzlwRVNNLWIwNDhCa0VqUXl2X2lqZ3kyMmwyejk4Z0hBQWNZSHRCY1NneDl3X1Q?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-13T03:28:45Z",
-      "first_seen": "2026-12-13T07:36:40.720075Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
     },
     {
       "id": "cd67e88f3ff1aef6",
@@ -2213,6 +2213,91 @@
       "policy_status": "待核验"
     },
     {
+      "id": "d8dcf0a7e0e2e279",
+      "category": "world",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civil",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-17T21:58:47Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "362b1f939f04f5ef",
+      "category": "world",
+      "title": "读懂中国经济新方向 看见世界发展新动力 - Sohu",
+      "summary": "读懂中国经济新方向 看见世界发展新动力 Sohu",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYm9fRXNDRGwzY1lFQUJRRlhrQ0FDcnAyTHRjSWM0aWw5WTlKbnVyVFZ5blpsdVNyeGlqSVdTdm1QUTFGODhYekJlTkI2dEh0RHRwekxtN1pEQ2FlNVRjZ0dncVNreFpRSXZILTgxQm5WM01xanM4OUlEMjRtWkYzeEFOUmRvekYw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-17T21:43:00Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "40c3cf6b0ec3305f",
+      "category": "world",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-17T21:20:29Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3c96f6176c6c0819",
+      "category": "world",
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-17T19:21:42Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "6280a9c985ef406a",
+      "category": "world",
+      "title": "众院中国特设委员会发布提升台湾威慑力十项政策建议 - 美国之音",
+      "summary": "众院中国特设委员会发布提升台湾威慑力十项政策建议 美国之音",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMzltdnJ0MkZhVXNSVVVab2tWNGJtR28waENvazZXa3VtaFQtQUR6eEZPWEZwejNPU2dyX1lmdzlScmxRM2QtZUhEQ3ZkbTRMSy1OZGFxeG9YRVgzSXI1TGlQeGtIelR0VVVtSlNHSjRDODZpMlFtVWxQWWYzYVY2X0NFc29ac25NTV9PWTQ4Sm5nVVNONGs0OEo4X1BUdlplMkpZNmNWY0xJQV9pRm5MTW54RnpzMGdhRE5DNF9hWF9EVzcwSzJj0gHKAUFVX3lxTE1BVG1JY2t5QmljTFd6S2FWV1FseTN3ZV9DT1BjZzYxSFBHVzF0bktDbno1b01lUGRibVBKaFJKNDlHM1lsOUczS1ZEX1R5WWEzamJPTlctUWNMWnFJRVlVXzhkenFGOEVjVTU1eVAyWjJMaDh2dzdFd1BMcFpXX0dwOUVaODltMjZEMlR3eFBLa3N4MmRRT0haWUp0RWRxQWpfczdZQml2bVA3NnRXRk1iNzdQcUpBYUQ5TnVEQWhwT1daWVJLVGpZRWc?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-17T18:10:35Z",
+      "first_seen": "2026-12-17T22:13:20.988874Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "2e4e500de1abd52e",
       "category": "world",
       "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
@@ -2296,91 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "8143500aa1d3de66",
-      "category": "world",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-17T13:52:29Z",
-      "first_seen": "2026-12-17T17:57:15.313842Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "fcb1ec913b066d28",
-      "category": "world",
-      "title": "HSBC prevents AI agents from accessing customer accounts",
-      "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go as",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-17T13:33:05Z",
-      "first_seen": "2026-12-17T17:57:15.313842Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "daf5dfa24fe37b02",
-      "category": "world",
-      "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-      "summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox par",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-17T11:23:09Z",
-      "first_seen": "2026-12-17T12:55:22.044533Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "a13608dfee87b7db",
-      "category": "world",
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-17T10:55:00Z",
-      "first_seen": "2026-12-17T12:55:22.044533Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cbb16f73a60e6e2c",
-      "category": "world",
-      "title": "中国人民大学社会政策模拟仿真平台“万众社区”正式落地 探索数智赋能社会治理新路径 - 人大新闻网",
-      "summary": "中国人民大学社会政策模拟仿真平台“万众社区”正式落地 探索数智赋能社会治理新路径 人大新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyQ1R6TV9NQlhuMEpBc2hTN3ozQUtybkhZTWVQbXZYd25ES3ZiUXQzNGMzZGJnTE85NFJEcU9mTjhteFBnby1XNXAtQVVfT00tY1lQV1NxdVFDeXVN?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-17T09:01:36Z",
-      "first_seen": "2026-12-17T12:55:22.044533Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 25
+        "items": 24
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2476,7 +2476,7 @@
         "name": "美国美联储官方公告",
         "category": "investing",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "name": "AI 行业 · Google 新闻索引",
@@ -2493,8 +2493,9 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": true,
-        "items": 15
+        "ok": false,
+        "items": 0,
+        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
       },
       {
         "name": "MIT Technology Review",
@@ -2518,7 +2519,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 25
+        "items": 28
       },
       {
         "name": "The Guardian World",
@@ -2530,7 +2531,7 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 20
+        "items": 21
       },
       {
         "name": "国际要闻 · Google 新闻索引",
