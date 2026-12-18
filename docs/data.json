@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:36:07.069935Z",
+  "generated_at": "2026-12-18T17:45:02.725232Z",
   "is_demo": false,
   "items": [
     {
@@ -166,7 +166,7 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
       "source_kind": "media",
-      "published_at": "2026-12-18T06:00:00Z",
+      "published_at": "2026-12-18T14:43:56Z",
       "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
@@ -462,6 +462,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "dba3c45f8f9a8c2d",
+      "category": "immigration",
+      "title": "Statement on International Migrants Day",
+      "summary": "“Here in Canada and around the world, migration shapes lives, families and communities in countless ways. For many people, leaving home isn’t a choice they make freely, but an imperative arising from conflict, persecution or crisis. For oth",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/12/statement-on-international-migrants-day.html",
+      "source": "加拿大 IRCC 官方新闻",
+      "source_kind": "official",
+      "published_at": "2026-12-18T16:04:00Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
+      "score": 11,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
       "id": "b4314e635f408fe8",
       "category": "investing",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -513,23 +530,6 @@
       "policy_status": null
     },
     {
-      "id": "d0d0930caf4f908a",
-      "category": "investing",
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "source": "美国美联储官方公告",
-      "source_kind": "official",
-      "published_at": "2026-12-11T16:00:00Z",
-      "first_seen": "2026-12-11T23:21:11.162092Z",
-      "score": 11,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "9b61e0497e5544a2",
       "category": "immigration",
       "title": "Minister Metlege Diab to make an announcement on attracting and retaining skilled talent in rural and remote communities",
@@ -545,6 +545,23 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "56f6327ac2be4278",
+      "category": "tech",
+      "title": "Perplexity launches a coding agent that can swap AI models mid-task - Startup Fortune",
+      "summary": "Perplexity launches a coding agent that can swap AI models mid-task Startup Fortune",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRjYmR2Q2YzeVY2ZENCdFRxVDh4VWx1OHpXRkZsRXBqT3VUSkt6SlRCNkU0MXJGcFhDTTRDaEJIQldFTVpReDR3aFVLS0xLY2ozcVhQT2tqWUZTTWhJamF1SlYwdlRLdTB6MDcyN2dja0NEYTB3TG92YVdydXB2VVJiNnZ5d0l4dWl0QS1PdExoVXZjSjlHZnUzMA?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-18T17:38:55Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "412870fcfbd934ff",
@@ -695,6 +712,23 @@
       "source_kind": "research",
       "published_at": "2026-12-18T05:00:00Z",
       "first_seen": "2026-12-18T12:36:07.069935Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "ef3c714ed4371776",
+      "category": "investing",
+      "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising - Nasdaq",
+      "summary": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOW9TTHJmU01OOWJEVzluQWVhLS14OURBZDZaU1hkWDRzN1RxLWxIOFRCZG1ES29mS1dCTzhscGl0VTJfNEtDWk1ZZjU1VWZpOVlxekVmQ2ZGbDNDVDFET2ZBUXFOOWxKR0Y0T1FkLVBOSHE5NnZsdFc3dFdVd1p3VkQzZTdVVmdiV1pfYlRZLTlKU2NMeUdzQ0F5OVlQMHVNVUgzT3FobW00VWNYMlRSNnI4Y19pN3VNbnhlTQ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-18T04:50:00Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1329,23 +1363,6 @@
       "policy_status": null
     },
     {
-      "id": "6c1e3888e32a5b21",
-      "category": "tech",
-      "title": "Investors Eye Robotics, AI Agents: 21 Startups to Watch - shattered.io",
-      "summary": "Investors Eye Robotics, AI Agents: 21 Startups to Watch shattered.io",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOWVBa2d5a3FvQ3NSc2xkcGxlT1pOUUVyM0JILXNpQ3lyX2dwRVNlbjdqak5nVnc1aXAzN3EyME5BaEkwTTd1NTlyVnU1MlZ3NlVndmtRRXliZ2NCdnl2b0xvVGVReG5VR2lCOU1Hb01zSDVsTG55SEk5a0Q3OUlxemEwcmQwM2ZTQkE?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-16T02:01:49Z",
-      "first_seen": "2026-12-16T02:15:02.196297Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "fd0e41a05e68b531",
       "category": "investing",
       "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Nasdaq",
@@ -1754,6 +1771,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "0952a6af727e016e",
+      "category": "world",
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has warned that the country’s far-right opposition is inciting racist violence for political gai",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-18T17:00:44Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "927a912507dce713",
       "category": "immigration",
       "title": "- Immigration and citizenship Website",
@@ -2094,23 +2128,6 @@
       "policy_status": null
     },
     {
-      "id": "5aa63f22b3b7edb3",
-      "category": "immigration",
-      "title": "VAC service fee increases in January 2027 - Immigration New Zealand",
-      "summary": "VAC service fee increases in January 2027 Immigration New Zealand",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmRkRkhpTXozSUJCaDhCMnZQVkE3SmtjN181R1BZN0FNZFkyeHpyaWo5eWd3b2gzbkVnMHY5V2ZHTDQxWUl6bEdSTlZPbUxxUndYMHhLWVF3aGxlOUFRMmU2ZzVldHpLMEYtMGFPQXQ2QmwwS3Fvcm92bTNlWUQ1a00yaGY0TURIOXE5MjZxRGw5ai1xdG5UOGpfUQ?oc=5",
-      "source": "新西兰移民官网 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-12-15T02:23:22Z",
-      "first_seen": "2026-12-15T10:08:43.818107Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": "待核验"
-    },
-    {
       "id": "a2e16073b4edce36",
       "category": "world",
       "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
@@ -2196,6 +2213,40 @@
       "policy_status": null
     },
     {
+      "id": "7ff74f888ea260e4",
+      "category": "world",
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "summary": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, said Ed Miliba",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-18T17:17:44Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "bb8d46d14fcb1c45",
+      "category": "world",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-18T12:34:50Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "705e8d6ab60b94ba",
       "category": "world",
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
@@ -2225,6 +2276,40 @@
       "source_kind": "index",
       "published_at": "2026-12-18T09:39:28Z",
       "first_seen": "2026-12-18T12:36:07.069935Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "a49118f59efe697e",
+      "category": "world",
+      "title": "2026中国经济新数据 - 驻德国大使馆",
+      "summary": "2026中国经济新数据 驻德国大使馆",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMXJidEMyTk1KY3duSktabTl3TDFNcU1rcFFTbWpsTFQydFRLMW5zQVUtSTVKMkJzM05ONUdrSC1WNWdFZFlzdEJIUDVrZDJxR0tuZ2JSQWRIU3RGdVBGd0NUcV9YYXJGalZKTkxibWNtVWVo?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-18T09:00:00Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "87ad021424523771",
+      "category": "world",
+      "title": "从11月份经济数据看中国经济增长点_ 经济要闻 - 福建省经济信息中心",
+      "summary": "从11月份经济数据看中国经济增长点_ 经济要闻 福建省经济信息中心",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMU3Z3SVJKTW5uUWk4d0VYMmhzTkxQU3JvZExNaWE0QlMwVHZuM09tQzI0bUVqakZNUFZ0ZEplT0JMelIxRGVGZUVXMFdzU2hrSHlOOGZ5RndwdXVvWEJ3UEx3SHdhZkMtMnZUU1A3QTl3dUE?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-18T08:58:00Z",
+      "first_seen": "2026-12-18T17:45:02.725232Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2296,91 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "fbffe84dda461639",
-      "category": "world",
-      "title": "为技能人才评价立好规矩 - 中国经济网",
-      "summary": "为技能人才评价立好规矩 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IblBSeFBRWTJvQi1nM19YMVNjLVNmc0VyUlVZSEs2czRZMXU4NlVMSS03ZXdYelBSTThYRW1vZ0RzT1FYM2ZxTlVwNTdqbVRFdHNwbzB3eU5JOVRGRndv?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T03:05:00Z",
-      "first_seen": "2026-12-18T05:27:45.874997Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "fb804fd82ac3fb84",
-      "category": "world",
-      "title": "解读中央经济工作会议：2027年中国经济将保持稳健运行 - 中国网新闻中心",
-      "summary": "解读中央经济工作会议：2027年中国经济将保持稳健运行 中国网新闻中心",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HLXJ5ZGRTc1ZrQ2NtdWtIMkdCTC0wY1BlM0JxVTVfenR6cDhqTUc0RnRkU0lHMWs5SlhsZ1RRSDBGV0JyWUFDcEhONnFrZDFJNUV4V082WGh6bGhUXzFwRUNTS1VfeDk5NUE?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T01:27:39Z",
-      "first_seen": "2026-12-18T05:27:45.874997Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "dd86608c1877d30b",
-      "category": "world",
-      "title": "理响中国·聚焦2026中国经济丨模式创新、体验升级！ 一图解读开局之年消费新动能 - 央广网",
-      "summary": "理响中国·聚焦2026中国经济丨模式创新、体验升级！ 一图解读开局之年消费新动能 央广网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PZXctMHVlV2FfQWhLeUF6bFZ6aFRTSTMtYmZycmZGOHZsSVZlTlpCa3phWERCNUc0ZDNmckt0b0F0LTVDUXNkQzFxWm80UEpvSmRPY1A3dFpkNmNtb3lFRHdPZ0VfYm9v?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T00:59:51Z",
-      "first_seen": "2026-12-18T05:27:45.874997Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "34b7b9572809b143",
-      "category": "world",
-      "title": "读懂中国经济新方向 看见世界发展新动力 - 中青在线",
-      "summary": "读懂中国经济新方向 看见世界发展新动力 中青在线",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4RXdtcnVncWpTODN1eVRNMVdUOWQ5bDZJbTVIMXFER0kzRENXNEJScHBFX3NsaGxFTjk3dkNmeWl1WVBFNFk5dURlVVlEQzVyaTI4ODRRU1E0RFFVX2Jkbl9rd0VBVGpaay1WWlN4N2M0YXJHYlB0cg?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T00:35:00Z",
-      "first_seen": "2026-12-18T12:36:07.069935Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "47fc7de155928b3f",
-      "category": "world",
-      "title": "从“骐骥驰骋”到“绵绵吉祥”，总台春晚主题藏着中国经济向前发展的两种力量 - ThePaper.cn",
-      "summary": "从“骐骥驰骋”到“绵绵吉祥”，总台春晚主题藏着中国经济向前发展的两种力量 ThePaper.cn",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVm9UU1plckNaM19JUEE4MGFDc2JObXhPenlVSktEVEpmektkR3o5cDB3SFdQMVRibXZHSDA4TlVMM1VUZ3NFQWdlSFBsdUpLRGNrMFdaTGJTUzZiazFsUQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-17T23:38:00Z",
-      "first_seen": "2026-12-18T05:27:45.874997Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2415,14 +2415,14 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 18,
-    "failed": 2,
+    "ok": 20,
+    "failed": 0,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
         "category": "immigration",
         "ok": true,
-        "items": 1
+        "items": 2
       },
       {
         "name": "新西兰移民官网 · Google 索引",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 23
+        "items": 22
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2469,15 +2469,14 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+S%26P+500+OR+ETF+when:3d&hl=en-US&gl=US&ceid=US:en"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "美国美联储官方公告",
         "category": "investing",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "name": "AI 行业 · Google 新闻索引",
@@ -2519,26 +2518,25 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 22
+        "items": 21
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 35
+        "items": 34
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 19
+        "items": 20
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%"
+        "ok": true,
+        "items": 10
       }
     ]
   }
