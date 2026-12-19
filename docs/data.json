@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:08:32.574409Z",
+  "generated_at": "2026-12-19T05:17:18.209187Z",
   "is_demo": false,
   "items": [
     {
@@ -394,23 +394,6 @@
       "policy_status": null
     },
     {
-      "id": "12d6fc7b8981cf09",
-      "category": "tech",
-      "title": "Can Weight-Space Programming Misalign LLMs?",
-      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights a",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.15908",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-12T05:00:00Z",
-      "first_seen": "2026-12-11T05:58:05.042001Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "2cb52d3056a787b3",
       "category": "immigration",
       "title": "Upcoming changes to Working Holiday Maker visa application rules - Immigration and citizenship Website",
@@ -545,6 +528,40 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "1e81f7a864f175c4",
+      "category": "tech",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 224 # Comments: 164",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News 热门",
+      "source_kind": "community",
+      "published_at": "2026-12-19T01:45:19Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "e280b6ae438ad72d",
+      "category": "tech",
+      "title": "Yes, AI Agents and Robots Watch Videos Too - Sebastian Barros Newsletter",
+      "summary": "Yes, AI Agents and Robots Watch Videos Too Sebastian Barros Newsletter",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTkh6OW1LZ2ZHc3AyRzU5SWFsVU11Y2VWV21QZV81eUhGeXZvamcxYWZaZDhvSWVLRktiQUFPVTVPTjY0V2k4MUhDRHhFVHM0UmZrekw5OG5qbWhPY1VqLW1LWmNfNkExTnpjeDNKUW04Ulg3M0F0V21ITi10aXdrZFpB?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T00:23:56Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "f053db1c5c45c109",
@@ -1363,23 +1380,6 @@
       "policy_status": null
     },
     {
-      "id": "c10e15b765bf9c2b",
-      "category": "tech",
-      "title": "Forecasting AI Adoption Across U.S. States",
-      "summary": "arXiv:2612.23309v1 Announce Type: new Abstract: As Artificial Intelligence (AI) adoption expands across sectors, understanding where and how adoption occurs has become an important research and policy question. However, AI adoption forecast",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.23309",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-16T05:00:00Z",
-      "first_seen": "2026-12-16T05:59:40.343066Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "fd0e41a05e68b531",
       "category": "investing",
       "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Nasdaq",
@@ -1771,6 +1771,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "89d6c095e5e6e49d",
+      "category": "world",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the countr",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-19T01:17:07Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "7d54936b56f54899",
+      "category": "immigration",
+      "title": "香港特別行政區政府入境事務處新資本投資者入境計劃延長逗留期限申請表香港特別行政區政府 - Immigration Department",
+      "summary": "香港特別行政區政府入境事務處新資本投資者入境計劃延長逗留期限申請表香港特別行政區政府 Immigration Department",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkWmtMaWU2eV91NEEtZXhZVVhLTFN5SXhucmdaWDdaMU5CSjRXRUpsZTFBR1pObENPaVlmdlVwQ0RXekkyVHo2TEZVVFV5bTJWUU00OTZVUUU?oc=5",
+      "source": "香港入境事务处 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T01:11:01Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
       "id": "0952a6af727e016e",
       "category": "world",
       "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
@@ -1956,23 +1990,6 @@
       "score": 8,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "d0be2aba574d1c95",
-      "category": "immigration",
-      "title": "Applications for New Zealand Refugee Advisory Panel open in 2027 - Immigration New Zealand",
-      "summary": "Applications for New Zealand Refugee Advisory Panel open in 2027 Immigration New Zealand",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmxHdVlQczVxVkV5RVBZUF81NUVsREd3VGpMMVQxa0JzaDVaSjd6ekpQMjJiT0I5bHB3eENuZXlNRmJ2RkVKZUx6ZWFYWEFjNjl1blZ4T3Y0TE9QZzNnWVRON3N5TWlUckVuT1ZvYWNkZGhRdDVlM0E5SFBlZ3g3TTBnaDlwcGMyZmpjdUNqMjVWc0FkZWdVRXNQMzRiTzY3WmNBeUVBcl94SVptQzFJS0dURzdSMWJndHc?oc=5",
-      "source": "新西兰移民官网 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-12-17T02:06:01Z",
-      "first_seen": "2026-12-17T05:56:03.023063Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": "待核验"
     },
     {
       "id": "0df1904d5149cac3",
@@ -2179,36 +2196,70 @@
       "policy_status": null
     },
     {
-      "id": "a91e6ae53198711c",
+      "id": "b62dcf34158f02ef",
       "category": "world",
-      "title": "Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided",
-      "summary": "Liberal and National parties win 74 of 88 seats in Legislative Assembly as Labor reduced to just three while the Greens take nine and One Nation two Full Victorian election results: votes tracker and seat counts Get our daily political emai",
+      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the ",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
       "source": "The Guardian World",
       "source_kind": "media",
-      "published_at": "2026-12-14T02:29:09Z",
-      "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 8,
+      "published_at": "2026-12-19T05:00:28Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "d5aa25be4e0d0d44",
+      "id": "bd0755e5894a2a9d",
       "category": "world",
-      "title": "财政政策保持力度更重实效 - 中国经济网",
-      "summary": "财政政策保持力度更重实效 中国经济网",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VcWRyVEJFMWxjWFg1MDJPNGo2cF9icnRZUFJBMTBOdGFrcHd6SXl5Q3RrQmpyWkhhREU2cmdRSmxJNFpBbldNSzVKRTBtS2dHMGJHandGOTgtNVJRaWZyRDVBci1HSFlNREJTQ3NZZw?oc=5",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-19T03:10:23Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "a948348cf72907bd",
+      "category": "world",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the Europ",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-19T00:16:00Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "4ad3a98e643def6c",
+      "category": "world",
+      "title": "理响中国·聚焦2026中国经济丨模式创新、体验升级！ 一图解读开局之年消费新动能 - 新浪新闻_手机新浪网",
+      "summary": "理响中国·聚焦2026中国经济丨模式创新、体验升级！ 一图解读开局之年消费新动能 新浪新闻_手机新浪网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ZldYS0pEQjVzcHUzbFRuNzktUVZ3RE1iMTFsOGRYQ1lPSHZlSVNScV9Uc1Q1bUJBMXpTLV9hcG5ITnFtUU1iZWM2MWNzMkF1NXZjZkF1UWpyMUlMVjF4dGdUZkRMdlZXNFEtLUFhTDNjaVRWT0E?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-13T22:18:00Z",
-      "first_seen": "2026-12-14T03:50:35.995235Z",
-      "score": 8,
+      "published_at": "2026-12-18T23:06:00Z",
+      "first_seen": "2026-12-19T05:17:18.209187Z",
+      "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
@@ -2330,57 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "2af0f10fd0602587",
-      "category": "world",
-      "title": "中国经济积蓄长远发展底气 - 中国新闻网",
-      "summary": "中国经济积蓄长远发展底气 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WOXdhTXRqMVRFb3JfVTVqX1lXdHZZRlBWaU1ZdzNITzZDN21RdmR1c0lXR3Yzc3pRR1M2ZkR2QzRXNFNQUTVJamtaMlA4X2pqVEUwUXhscThqNUgzRTVRbnZ3cjYyUGky?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T09:39:28Z",
-      "first_seen": "2026-12-18T12:36:07.069935Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "a49118f59efe697e",
-      "category": "world",
-      "title": "2026中国经济新数据 - 驻德国大使馆",
-      "summary": "2026中国经济新数据 驻德国大使馆",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMXJidEMyTk1KY3duSktabTl3TDFNcU1rcFFTbWpsTFQydFRLMW5zQVUtSTVKMkJzM05ONUdrSC1WNWdFZFlzdEJIUDVrZDJxR0tuZ2JSQWRIU3RGdVBGd0NUcV9YYXJGalZKTkxibWNtVWVo?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T09:00:00Z",
-      "first_seen": "2026-12-18T17:45:02.725232Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "87ad021424523771",
-      "category": "world",
-      "title": "从11月份经济数据看中国经济增长点_ 经济要闻 - 福建省经济信息中心",
-      "summary": "从11月份经济数据看中国经济增长点_ 经济要闻 福建省经济信息中心",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMU3Z3SVJKTW5uUWk4d0VYMmhzTkxQU3JvZExNaWE0QlMwVHZuM09tQzI0bUVqakZNUFZ0ZEplT0JMelIxRGVGZUVXMFdzU2hrSHlOOGZ5RndwdXVvWEJ3UEx3SHdhZkMtMnZUU1A3QTl3dUE?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T08:58:00Z",
-      "first_seen": "2026-12-18T17:45:02.725232Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 22
+        "items": 23
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 1
+        "items": 2
       },
       {
         "name": "CoinDesk",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 17
+        "items": 20
       },
       {
         "name": "MIT Technology Review",
@@ -2505,20 +2505,21 @@
       {
         "name": "arXiv AI 论文",
         "category": "tech",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "Feed returned no entries (invalid, empty or blocked)"
       },
       {
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 21
+        "items": 22
       },
       {
         "name": "The Guardian World",
@@ -2530,13 +2531,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 22
+        "items": 17
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 10
+        "items": 8
       }
     ]
   }
