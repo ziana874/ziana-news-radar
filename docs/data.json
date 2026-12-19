@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:56:30.211965Z",
+  "generated_at": "2026-12-19T17:10:39.873671Z",
   "is_demo": false,
   "items": [
     {
@@ -377,23 +377,6 @@
       "policy_status": null
     },
     {
-      "id": "41cf4b295fde8dbd",
-      "category": "investing",
-      "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? - Nasdaq",
-      "summary": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027? Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek1MMXhMaUpnLW9HaFZyaEk0WG1TcDBCb3RyaF9TMGlTc0FkbU1vLThQck9SaHM4U0ZmQzZxVTZhV1M5MjMwY2FYcUxfVmEwZnNxQVF2dmx2TGxfbWppbk5kOHc5Mm9XZjJBS3czdjloVDdyQVVmYW5HazQ3c05ZUjNveW9OcXRhSE9OOWQyemZjQVhxVXFRTlMtbWZ3VGF4QmFrVW5tdjlHWWV4TlNfeEZyS1pEQQ?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-12T14:26:00Z",
-      "first_seen": "2026-12-12T22:01:46.825425Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "2cb52d3056a787b3",
       "category": "immigration",
       "title": "Upcoming changes to Working Holiday Maker visa application rules - Immigration and citizenship Website",
@@ -530,6 +513,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "6a248b8cfaaa284f",
+      "category": "investing",
+      "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now. - Nasdaq",
+      "summary": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now. Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmtBWklfRjM2Q2JLd01lZnhqMkNpMFlaazRuZ0xEQ0Y4SUtrZC15UVBCa3VtamhKN29hc3dIOV9jUkFJZmJueVE5bmgxWHdGYmswQ0JyblBRVTdXWGdpUXdhZ3o2VUxVbTZzRDE3UDROeGhzd3dxU2w0VGhSa0tOVF9Ua0d4S09OYlUzaFlWRi1sZVplRzR2bg?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T15:05:00Z",
+      "first_seen": "2026-12-19T17:10:39.873671Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "167c2dec5d8861ba",
+      "category": "tech",
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence Robotics Tomorrow",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T14:15:56Z",
+      "first_seen": "2026-12-15T10:08:43.818107Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "1e81f7a864f175c4",
       "category": "tech",
       "title": "Expanding our safeguards on AI research",
@@ -610,23 +627,6 @@
       "source_kind": "index",
       "published_at": "2026-12-18T18:22:15Z",
       "first_seen": "2026-12-18T22:08:32.574409Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "167c2dec5d8861ba",
-      "category": "tech",
-      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
-      "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence Robotics Tomorrow",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T18:15:16Z",
-      "first_seen": "2026-12-15T10:08:43.818107Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -2196,9 +2196,26 @@
       "policy_status": null
     },
     {
+      "id": "a7e64497e6b8ca0f",
+      "category": "world",
+      "title": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？ - 中国日报网",
+      "summary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？ 中国日报网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04ZldjMHRWUnl2MDhjZlBOdS1HdEtraV9IZTIyVTVzeE12WWdWT2hMTXU1ZktUbWdDU1h1VmVLN2JQR2E3azlnLUpxSmxOeno4elgxUUFQZkpUVjkzU0xpOXdKc0NVSlcwSXdqZnRJYl9rS3lCOFd1VnhuYw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T14:20:41Z",
+      "first_seen": "2026-12-19T17:10:39.873671Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "fe8e7746efa17524",
       "category": "world",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "title_zh": "",
       "summary_zh": "",
@@ -2206,25 +2223,59 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-19T11:55:10Z",
+      "published_at": "2026-12-19T12:37:58Z",
       "first_seen": "2026-12-19T11:56:30.211965Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
     },
     {
-      "id": "4d1f188727007160",
+      "id": "c446703aa7961614",
       "category": "world",
-      "title": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？ - 新华网",
-      "summary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？ 新华网",
+      "title": "数智融合启新篇，每经三项作品入选2026中国经济媒体年度典型案例 - 每日经济新闻",
+      "summary": "数智融合启新篇，每经三项作品入选2026中国经济媒体年度典型案例 每日经济新闻",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZE1ZS2xnOHVUb096clJFQUhGZkN4VXNwNnRUS3hzM2owRDhpUUpYTVJkR3VnbVhBQ1M2MHp2dzFWeVhxR1BvUldhWklUcXdneko2ZDNuRmZkZmZhX25DM0dSTjZYTzZRNVZXQW9xb2lBQWM5WUxv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMGRtdmZUTzN2SktTY0dnNG5tcVd6T3I4SGJhZDluZVdWZ2RyNVdJdDEwdHRVR3Z4VnlkSFhBYzRLeEpuZmRNeXdYSV90VzAtWTk2MXBVZjdLRzN1YWozVlVXNE5kdw?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-19T06:27:24Z",
-      "first_seen": "2026-12-19T11:56:30.211965Z",
+      "published_at": "2026-12-19T11:59:00Z",
+      "first_seen": "2026-12-19T17:10:39.873671Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "4b7f13f6c88f6bf4",
+      "category": "world",
+      "title": "中国经济面面观丨解读中央经济工作会议：创新实干谋长远 - 新华网",
+      "summary": "中国经济面面观丨解读中央经济工作会议：创新实干谋长远 新华网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjZmalZ0a1VrTXg5Uy1JUGZIZHBiSUtqUk9NX2ZBQ0FXbWsyekdsLVpnQXBYZnVwQ1A3bnpfSTdFQzBhUC1RSkUxcV9qU2NwVV9xZVVsd1B4ZGtJbFJXcGtJZ0gtV3FzSUJXVXNVbkJWcVlGTllEMXN3VGFYVHhhRzRKU1UxR0t5?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T11:47:10Z",
+      "first_seen": "2026-12-19T17:10:39.873671Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f3a9fd34d696662a",
+      "category": "world",
+      "title": "中国经济数据点评（2026年11月）：外需韧性延续，内需仍处调整_宏观研究_研报 - 证券之星",
+      "summary": "中国经济数据点评（2026年11月）：外需韧性延续，内需仍处调整_宏观研究_研报 证券之星",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LWUhhU3NIVEtIQUJHN0pnY0c3Zm42U3p5UDI4YVBqSEU3SVZmNDRIVG50aUd5cnlka1VQOGFfWEZKdXJXeXJRd1c1aGpmbk5NbDBsclN4U2VBcmZvc0pXRHZR?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T08:21:00Z",
+      "first_seen": "2026-12-19T17:10:39.873671Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2330,57 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "156d7bca4ddf3052",
-      "category": "world",
-      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s cos",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-18T19:13:43Z",
-      "first_seen": "2026-12-18T22:08:32.574409Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "aa2ff73205ec7563",
-      "category": "world",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-18T17:58:54Z",
-      "first_seen": "2026-12-18T22:08:32.574409Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "7ff74f888ea260e4",
-      "category": "world",
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-18T17:17:44Z",
-      "first_seen": "2026-12-18T17:45:02.725232Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 18,
-    "failed": 2,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,19 +2434,19 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 23
+        "items": 7
       },
       {
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 3
+        "items": 5
       },
       {
         "name": "CoinDesk",
@@ -2493,9 +2493,8 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
+        "ok": true,
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2520,7 +2519,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 22
+        "items": 26
       },
       {
         "name": "The Guardian World",
@@ -2532,13 +2531,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 17
+        "items": 20
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 6
+        "items": 5
       }
     ]
   }
