@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:10:39.873671Z",
+  "generated_at": "2026-12-19T21:27:22.022842Z",
   "is_demo": false,
   "items": [
     {
@@ -513,6 +513,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "dbac23fc743de97b",
+      "category": "tech",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time n",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News 热门",
+      "source_kind": "community",
+      "published_at": "2026-12-19T18:29:30Z",
+      "first_seen": "2026-12-19T21:27:22.022842Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "dfcd88ca038e8bee",
+      "category": "investing",
+      "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - Nasdaq",
+      "summary": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T18:06:00Z",
+      "first_seen": "2026-12-19T21:27:22.022842Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "6a248b8cfaaa284f",
       "category": "investing",
       "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now. - Nasdaq",
@@ -550,7 +584,7 @@
       "id": "1e81f7a864f175c4",
       "category": "tech",
       "title": "Expanding our safeguards on AI research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 224 # Comments: 164",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 715 # Comments: 743",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -1363,23 +1397,6 @@
       "policy_status": null
     },
     {
-      "id": "66353d85ff89bb04",
-      "category": "tech",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.22966",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-16T05:00:00Z",
-      "first_seen": "2026-12-16T05:59:40.343066Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "fd0e41a05e68b531",
       "category": "investing",
       "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Nasdaq",
@@ -1477,40 +1494,6 @@
       "source_kind": "media",
       "published_at": "2026-12-15T09:21:28Z",
       "first_seen": "2026-12-15T10:08:43.818107Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "80eba06647c20929",
-      "category": "investing",
-      "title": "Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says - Bitcoin News",
-      "summary": "Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says Bitcoin News",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHhCazQ3ZWdGanBUSm1nWnAwSFp1ZjV1R0dMNktEVmd4RG80V0NySzRLREdaVUlKQ09YcEpHZFJ0QTFBcXRJWWVZUVBmUHZOYk9BY2RPWHp6QTVtR1FHb3lNYzRXQVZSSHFGOXNoeVpuQnRwM2I3OWRxMUtUYVFMMU5JcnlrcExUOVhzVWFSM19BSjd5TmNvR2o1aFRRVmg3cDk5a203TQ?oc=5",
-      "source": "Web3 监管 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T23:05:00Z",
-      "first_seen": "2026-12-15T10:08:43.818107Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "2b300996a0affae1",
-      "category": "world",
-      "title": "日本首相G20峰会不点名批评中国的贸易和安全政策 - 美国之音",
-      "summary": "日本首相G20峰会不点名批评中国的贸易和安全政策 美国之音",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZEo3ZXRuVGZBQS1zNEpzQ0ZXTm5qUWhqRHBVdUkzOWVFUDRMblAwNU5naU8yX09xZTM3enVmclNDbndvQUMxcmFxZFRuZjVsYi13eGRMc2NuVlh3TXRCZUNtSzRDMF9KVWRBQXMzVUh5WFQxRzF1eldMWFlBejhnNWJ4cFYwNFFuLXF6NEdiYmt4SlFpLS1MdzRPdmN2RnNCOFhtSFNxZ2tVSWdYMmFaa1pncS0yQy1adWY5ekU0YjRNSml3U016bWFvUDAyNW1RN2fSAdQBQVVfeXFMT3hxWHpXR25xek5rcXlvNUdJTXd2YWluUndqajVWRnRnVUcyV21pUlNOMm5FN0RFZlZ5LVNMZGhReFRWVjZOLUFJbzVnOFhuZXAyam1jNzVqa1FOOXJNX1pST0FBcGdMMkdKZFVnT252eFBBSmgtWm11SXZrNGZtY2ViOU9SX09JTjUxUFctTE5vdDFpTVFlWHdLQ184dExlc253RWplVktUNlFHQVlLdXR0Z19aY0p1LXJ4N2VHRURXOGtOWUVSeGJRMHpQZnVvYVROLUw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-14T20:49:46Z",
-      "first_seen": "2026-12-15T01:28:07.477076Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1754,23 +1737,6 @@
       "policy_status": "待核验"
     },
     {
-      "id": "cc13a4ccf6f43fc4",
-      "category": "immigration",
-      "title": "MBIE seeks investor insights on the Active Investor Plus visa - Immigration New Zealand",
-      "summary": "MBIE seeks investor insights on the Active Investor Plus visa Immigration New Zealand",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDFzNl9mbDNHQkhpLUdDVF9ZRGNfcW00end5aE1yNzlGWE1jUFNKMXFNamdPMmU2ZWg4VFFBVVNMclNtWlYzOGJCckYxSHFBUExoUHhRLU85WEZ6dWEyYXhVM1BCdWVyWUV2Mm9WTmgweERCa1djUi1sd1Jzby00bDZSbEZUMzIzRUJOSi1jR1lMMVpJLWYza0tUUHJrVkplenJGS1RIQVdYRDQxQ01JSHIzMHJYUQ?oc=5",
-      "source": "新西兰移民官网 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-11-04T21:15:44Z",
-      "first_seen": "2026-11-04T23:45:28.418709Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": "待核验"
-    },
-    {
       "id": "80e5f851a402f14e",
       "category": "immigration",
       "title": "Immigration and citizenship - Department of Home Affairs - Immigration and citizenship Website",
@@ -1956,6 +1922,23 @@
       "score": 8,
       "ai_generated": false,
       "policy_status": null
+    },
+    {
+      "id": "1d055c6a7c825403",
+      "category": "immigration",
+      "title": "Temporary Graduate visa (subclass 485) Post-Higher Education Work stream - Immigration and citizenship Website",
+      "summary": "Temporary Graduate visa (subclass 485) Post-Higher Education Work stream Immigration and citizenship Website",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXUydVpQYVZraWRXYUtfcEIyazBxWjBnd1VnQUtzdmktX2Y4WnRnZWM5bmJidUZFWmo4SVFGTmppb3NmRVpsM3Z4RnFVcm0zYkFkR1JsVGdHQkJTaTVhTDZNbndGeVM3elVYcnR4YThzQUJJbjNWQlh5LUtISHd6NXVUeFJHTmtqYUZkdExEaW9qbVEyU2lJa0JCWU9jbU5MOGg2VzN1MkU3aEhxSWdmTDAxcnhSQQ?oc=5",
+      "source": "澳洲移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-17T08:00:00Z",
+      "first_seen": "2026-12-19T21:27:22.022842Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": "待核验"
     },
     {
       "id": "63cfd6b8fdc2b7d4",
@@ -2196,6 +2179,40 @@
       "policy_status": null
     },
     {
+      "id": "ab7076b34f83a43a",
+      "category": "world",
+      "title": "一组数据感受中国经济稳健前行的底气 - 经济观察网",
+      "summary": "一组数据感受中国经济稳健前行的底气 经济观察网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuM0h1OUp5NnJmeVJ4UEo3bDA3aFBHUV9kSlBqeWtRWWlSVl9uYVJuUGdDZGo0OE1WWWp1UWV6eFBlYW02czhlTTIwd2RWTGp2R2JZQmc1RWw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T21:07:00Z",
+      "first_seen": "2026-12-19T21:27:22.022842Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "87b8e38d4e1666fd",
+      "category": "world",
+      "title": "如何做空中国经济？ - Howl.link",
+      "summary": "如何做空中国经济？ Howl.link",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FcUMxWkVaQ1g4alpnY1VQNm1fT2F1NnlvUnRZOFVxOVFrSmlFTWY3WnVvbG43OFNtb2dJ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-19T20:24:40Z",
+      "first_seen": "2026-12-19T21:27:22.022842Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "a7e64497e6b8ca0f",
       "category": "world",
       "title": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？ - 中国日报网",
@@ -2364,23 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "5e68c4bcf6576599",
-      "category": "world",
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to hi",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-18T20:06:26Z",
-      "first_seen": "2026-12-18T22:08:32.574409Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 7
+        "items": 26
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "name": "CoinDesk",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 19
+        "items": 14
       },
       {
         "name": "MIT Technology Review",
@@ -2519,7 +2519,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 26
+        "items": 22
       },
       {
         "name": "The Guardian World",
@@ -2531,7 +2531,7 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 20
+        "items": 22
       },
       {
         "name": "国际要闻 · Google 新闻索引",
