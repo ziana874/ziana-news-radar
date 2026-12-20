@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:24:17.124722Z",
+  "generated_at": "2026-12-20T21:44:26.085683Z",
   "is_demo": false,
   "items": [
     {
@@ -15,23 +15,6 @@
       "source_kind": "official",
       "published_at": "2026-11-10T19:00:59Z",
       "first_seen": "2026-11-10T19:50:46.321646Z",
-      "score": 17,
-      "ai_generated": false,
-      "policy_status": "待核验"
-    },
-    {
-      "id": "3daf3211af3fc83b",
-      "category": "immigration",
-      "title": "Building a stronger Canada through a well-managed, predictable immigration system",
-      "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admiss",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html",
-      "source": "加拿大 IRCC 官方新闻",
-      "source_kind": "official",
-      "published_at": "2026-11-05T21:30:00Z",
-      "first_seen": "2026-11-05T23:41:18.674385Z",
       "score": 17,
       "ai_generated": false,
       "policy_status": "待核验"
@@ -1873,6 +1856,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "47d5369b1305ed53",
+      "category": "immigration",
+      "title": "Family visa processing priorities - Immigration and citizenship Website",
+      "summary": "Family visa processing priorities Immigration and citizenship Website",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlo0UmJZVU43V09rVFowYnJpMUUxYUo2RnlxbHZyVlFTZlVkZnA3RUVHc2tlV3c1OUhtY284X3B4YXZleGR2UkNxSGtlUFFtOEpDNG5SRllDeWdiQ0FLaGtRMGdkZWlTWTc5d0FJeEFBVEN1ajFwSjFWbkNQd2tvS1dMekw5T2o4VXRGYnhWczlRcWtScF9GYlVkYUM0anByODNXNmNYNkJsWlFIamJmZ19UYw?oc=5",
+      "source": "澳洲移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-18T08:00:00Z",
+      "first_seen": "2026-12-20T21:44:26.085683Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
       "id": "b507408bf940a67d",
       "category": "immigration",
       "title": "Subclass 309 Partner (Provisional) visa - Immigration and citizenship Website",
@@ -2111,6 +2111,57 @@
       "policy_status": null
     },
     {
+      "id": "880204e6a9b09638",
+      "category": "world",
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Chr",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-20T19:53:55Z",
+      "first_seen": "2026-12-20T21:44:26.085683Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c321bbb59a1a3c5c",
+      "category": "world",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken so",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-20T19:07:28Z",
+      "first_seen": "2026-12-20T05:06:31.266215Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "04c3d567025f7775",
+      "category": "world",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-20T16:23:27Z",
+      "first_seen": "2026-12-20T21:44:26.085683Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "36fe437be72a2fef",
       "category": "world",
       "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
@@ -2123,6 +2174,23 @@
       "source_kind": "media",
       "published_at": "2026-12-20T15:52:00Z",
       "first_seen": "2026-12-20T12:04:43.430617Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "41b01f79cffce73d",
+      "category": "world",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-20T15:29:13Z",
+      "first_seen": "2026-12-20T21:44:26.085683Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2157,6 +2225,23 @@
       "source_kind": "media",
       "published_at": "2026-12-20T14:31:02Z",
       "first_seen": "2026-12-20T12:04:43.430617Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "a3cc22f19e3b6ed8",
+      "category": "world",
+      "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+      "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email , free app or daily news podcast Betty Zhang began working in a univers",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-20T14:00:09Z",
+      "first_seen": "2026-12-20T21:44:26.085683Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2232,7 +2317,7 @@
     {
       "id": "e50a62df7837da99",
       "category": "world",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "title_zh": "",
       "summary_zh": "",
@@ -2296,91 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "814f0ecd30eb6b6c",
-      "category": "world",
-      "title": "中国明年将实施更加积极有效的财政政策 - 联合早报",
-      "summary": "中国明年将实施更加积极有效的财政政策 联合早报",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlYUVaMGx1eTVXSkNtSkN2N3R5WDhweFZFb040RVdLZ3dHYl9mZUliMmdUT0tULWRlaG1uODRwMEV1UEIwWEhlaUk5TmpyTVlzYWZra3o4amRfWGVrRHNDN0tNV3FsendFV3ZN?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-20T07:34:45Z",
-      "first_seen": "2026-12-20T12:04:43.430617Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "a9233ee35c62f3d0",
-      "category": "world",
-      "title": "2027怎么干 中国经济年会传递新信号 - 中国新闻网",
-      "summary": "2027怎么干 中国经济年会传递新信号 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FWGZqcUNUYXUxNGdHeUtJZFlVU1lSZHRzNzJqLWs0NUtfU3NSWFI0djNmZU5rSkNnLUU4S2xiMG1uSnJIU1pKQzRWcFZfT1VCSG5UZ3Z5TjhsN3JvRzZMaThHVFlQMUpO?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-20T07:24:51Z",
-      "first_seen": "2026-12-20T12:04:43.430617Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "d61f545e226d8b45",
-      "category": "world",
-      "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
-      "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spi",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-20T06:00:59Z",
-      "first_seen": "2026-12-20T12:04:43.430617Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c321bbb59a1a3c5c",
-      "category": "world",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken so",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-20T05:14:36Z",
-      "first_seen": "2026-12-20T05:06:31.266215Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "0131aa80f8bfd188",
-      "category": "world",
-      "title": "中国经济面面观丨解读中央经济工作会议：创新实干谋长远 - 中证网",
-      "summary": "中国经济面面观丨解读中央经济工作会议：创新实干谋长远 中证网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41MTZEY002b2xZV0tZdVdsbTc4WWszRlNyZVc0TUJrdnBrREczS2l1dUhNZi1rYzdSWGtsR1FtUTMzb0RGRWJlcTB1TG5rN1JIN2xDUzJremdlbFI1R0RVMGtSRHhTRWpieG5OdnYtZ1ZTSkxidzhvVg?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-20T02:47:00Z",
-      "first_seen": "2026-12-20T05:06:31.266215Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2398,9 +2398,9 @@
     ],
     "immigration": [
       "ddb40986889ad12b",
-      "3daf3211af3fc83b",
       "f8b85cb2d96f7e90",
-      "bf80ecedea996d4d"
+      "bf80ecedea996d4d",
+      "ea8d95cc9d2bd638"
     ],
     "investing": [
       "b431ea497743c593",
@@ -2422,7 +2422,7 @@
         "name": "加拿大 IRCC 官方新闻",
         "category": "immigration",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "name": "新西兰移民官网 · Google 索引",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 27
+        "items": 28
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 18
+        "items": 16
       },
       {
         "name": "MIT Technology Review",
