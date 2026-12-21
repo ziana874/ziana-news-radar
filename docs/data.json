@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:01:32.714713Z",
+  "generated_at": "2026-12-21T21:09:02.860178Z",
   "is_demo": false,
   "items": [
     {
@@ -394,6 +394,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "d531088ef6edefd4",
+      "category": "investing",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
+      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "source": "美国美联储官方公告",
+      "source_kind": "official",
+      "published_at": "2026-12-21T21:00:00Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 11,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "dba3c45f8f9a8c2d",
       "category": "immigration",
       "title": "Statement on International Migrants Day",
@@ -462,21 +479,72 @@
       "policy_status": null
     },
     {
-      "id": "9b61e0497e5544a2",
-      "category": "immigration",
-      "title": "Minister Metlege Diab to make an announcement on attracting and retaining skilled talent in rural and remote communities",
-      "summary": "Minister Metlege Diab to make an announcement on attracting and retaining skilled talent in rural and remote communities",
+      "id": "1994b0ad5b0d7aba",
+      "category": "investing",
+      "title": "3 Market Risks That Could Define 2027, and an ETF for Each - Nasdaq",
+      "summary": "3 Market Risks That Could Define 2027, and an ETF for Each Nasdaq",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/minister-metlege-diab-to-make-an-announcement-on-attracting-and-retaining-skilled-talent-in-rural-and-remote-communities.html",
-      "source": "加拿大 IRCC 官方新闻",
-      "source_kind": "official",
-      "published_at": "2026-11-06T20:32:00Z",
-      "first_seen": "2026-11-06T23:14:51.559747Z",
-      "score": 11,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNwR2pac2I5c21zbHQtZFMyOWNlRXNUcXB5NnplSlVqVXM1YXlQdU1YdDJDN0U3NVhmTERUdXZLZnktQ3d1SXpxMXVMeW8wS3dkaWxlVFdvQU4ySEtlM21hLUNhSm80dGVmZHExWmZJdFNHclhLcnJKdVdwVFJsRG1oVQ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T20:05:00Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 10,
       "ai_generated": false,
-      "policy_status": "待核验"
+      "policy_status": null
+    },
+    {
+      "id": "90f2e7fb90bf13c7",
+      "category": "tech",
+      "title": "PANW to Acquire Clutch Security: Can It Secure AI Agent Identities? - Zacks Investment Research",
+      "summary": "PANW to Acquire Clutch Security: Can It Secure AI Agent Identities? Zacks Investment Research",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNEdheElGTFlzeURCUk5BMDZQempUOUxoc1M0aU5tODdreDh3NmRhVGR2MUc5NllQQkVBN1hFbHhsd25oRDI2ZF9DNFlXcUZWM2RBYjhSNFd4Y3RWOVV2eXRMbmkySXQ1bEdqUTJORHA3QXZuVlRiU3VFVnZaNzR1VC1MNDRSbnNlbE91UE1hT0ZLTTFKLVV4d0xnZE9CSnlnVzlQcTBwODFUZw?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T18:51:27Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1212d006c77fe0ee",
+      "category": "tech",
+      "title": "Micro1 Agrees to Acquire OpenHands to Expand AI Agent Research - Unite.AI",
+      "summary": "Micro1 Agrees to Acquire OpenHands to Expand AI Agent Research Unite.AI",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWQxTHR2RW82TXI4eks4US1MYmlvXzkxcVhMeC0xckhLQXdHUjltY0VadnRXMHNzMGV1VGtpZXVoY21RX0FMcHRaNjY2Q2VKSlR4OEYtc1ZDdUhhaUNwNlQzdjJLWGExSXc0OWJDUXA4T1kzcG4zNnUwQlZqV2w1WnNUZXdndllYRVhTZA?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T17:07:04Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "47f4a1f70e8e3430",
+      "category": "tech",
+      "title": "Stagwell Adds AI-Agent Advertising to The Media Machine - Unite.AI",
+      "summary": "Stagwell Adds AI-Agent Advertising to The Media Machine Unite.AI",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUI2QVFOWE1OTGpZYXFucEpaXzBoakpXQTc3VVM4TnVRLWVUS2NaWm1HOEpRdzFjbDV4SVZ1ZzVTSjcydlNpQVZBbGlIYkZrODJ2WDREd3dqZ1Voc28zb25EbXRNQ1RYVDZBY3BrUkRmaXltZ01RYUo3SFBzcHc4V1pfOA?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T15:56:08Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "9a50a73678877dec",
@@ -491,6 +559,23 @@
       "source_kind": "index",
       "published_at": "2026-12-21T14:01:48Z",
       "first_seen": "2026-12-21T15:01:32.714713Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "fc413ef027194f40",
+      "category": "investing",
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN - Benzinga",
+      "summary": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN Benzinga",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T13:47:00Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -955,57 +1040,6 @@
       "policy_status": null
     },
     {
-      "id": "f053db1c5c45c109",
-      "category": "tech",
-      "title": "More AI Agent Pipelines are Emerging as Beeble Introduces New AI-Native Environment - No Film School",
-      "summary": "More AI Agent Pipelines are Emerging as Beeble Introduces New AI-Native Environment No Film School",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKRGg2TzhRbXpMa3NJNUtSM2p2ZG42S1N1YXVNV3Q3X0NnU0ZqZ2xyekF2eldGZEE4RHR6ZlppaEFES0F4OVFVNTNaeUExMWx6dVM1VXJkajdhWWh6?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T21:31:20Z",
-      "first_seen": "2026-12-18T22:08:32.574409Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "deda075b87c8d4d7",
-      "category": "tech",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research - OpenAI",
-      "summary": "Staying in the loop: Measuring human oversight of agent-mediated AI research OpenAI",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T20:09:31Z",
-      "first_seen": "2026-12-18T22:08:32.574409Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cbd6c6cd680c3cd1",
-      "category": "tech",
-      "title": "Quantum Machines launches AI agent to calibrate new quantum chips - SDxCentral",
-      "summary": "Quantum Machines launches AI agent to calibrate new quantum chips SDxCentral",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzFPS2ZMZDR1aDg0ai1vclhZVTd3aUwxVGs1dlo3Nm1wdmNwYlc2ZTZ2dmJQOGVUZTgtRHctMHl2Vm0yZ0x0MXE2d0dpei16c09mMzFmdFQyNDRMT1JtLXQ5T2k3ZF8yMzgyYWQwUVotcEJvQ3Z0czlkeEhYSjhWbk5vU0RoWXpxaFd4alVaSEJiSXNlTmd6Qm8taF9RbmM?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T18:22:15Z",
-      "first_seen": "2026-12-18T22:08:32.574409Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "c483aa81e4822857",
       "category": "investing",
       "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High - Nasdaq",
@@ -1409,57 +1443,6 @@
       "source_kind": "index",
       "published_at": "2026-12-16T06:50:00Z",
       "first_seen": "2026-12-17T22:13:20.988874Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "fd0e41a05e68b531",
-      "category": "investing",
-      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Nasdaq",
-      "summary": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE1VMzJneGt4dnhVVXdIbzVoZTJTU3hTNzVwLW5jRkFOWXJZRm9pTVJkekxOSVQzcTFvUkNWN0dhODduMmUzVENZRHdOODRtTDBwcVpzd1A3N0o0ZG1Zc2w0ZFNJbU1BeV94NnFuSGUxNHFyUlcycXZxM3oxVFRkT3pPRVUxaDNnNlBjS1E3ZXNnRmRmeGhRQzRHRkJUYS1hTE5qZw?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-16T01:20:00Z",
-      "first_seen": "2026-12-16T02:15:02.196297Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "36f81d41115ab63c",
-      "category": "investing",
-      "title": "Vanguard Split 5 of Its ETFs in April. Will Its S&P 500 Fund Be Next? - Nasdaq",
-      "summary": "Vanguard Split 5 of Its ETFs in April. Will Its S&P 500 Fund Be Next? Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUU4S1VKaU1Ra2t5eXpnTmk4ZXJiSUoyb09aSkxLVzhoazJFOGRnSXlZMjRSalVWRkRiT0VhczZsUG5pdVI1d3FVRXU4TVR2c3RzUDl6RE9zNXJSbmpiMDc5RHhJS1A2R092OWs2T2pORWVZUms3TDZtUVFQdDltb1VXc2F3RWdvTGFVYUx3RUI0T1B4OG1R?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-15T22:58:00Z",
-      "first_seen": "2026-12-16T17:07:29.002703Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "57dd4979e2308aaa",
-      "category": "investing",
-      "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - Nasdaq",
-      "summary": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYTJjMUFRRVBNZzBPWHJ5TzBLNHRVSDJna0FpUnNnNXN0c25LZmx1Y3YyS2tWUVdPTmlKZFhPcVZTS3FuUlhjTmh5LWRQYUszX3BkR0JENVZUaG93cWF2M2poVlBFUm8tdFNza2xxdXhmLWNKemE3NXZTeXhnc2tRdWRPU0djNXVvd1lsQjZnY1RLSTlOYXV4Szk0WGJoakhGRzlYbi1TSnVtTlBBZHE1RmlBZUNENnB0NkpfNDlR?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-15T20:05:00Z",
-      "first_seen": "2026-12-16T02:15:02.196297Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -2128,9 +2111,60 @@
       "policy_status": null
     },
     {
+      "id": "5a13b7fb5360f523",
+      "category": "immigration",
+      "title": "Statistics — student visa applications - Immigration New Zealand",
+      "summary": "Statistics — student visa applications Immigration New Zealand",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNXNPa051dFlvV2ZIV2EzU2pfelNXbUt1VUlXWlMzMUU3ek8yT2Y1cW1zck15QWZpWTgtYlB5TmFmR2lQWlV4NXhmMm9YZXYzYndMMmNnMEtIeVJoUE9fMm5VUnFBYmFORkYxRmMxZjVDTWlaMDRWc0hsaklVNEh2dlMzZk44OF9FMG5tWlBFUEhXVlktdVRjdGwyZklOTXhsem45dTlZaUkzNnc?oc=5",
+      "source": "新西兰移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-10T08:00:00Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 7,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
+      "id": "861824077c323e4f",
+      "category": "world",
+      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-21T16:50:44Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "15d024c71c021836",
+      "category": "world",
+      "title": "第18届中国经济年会（2026—2027）在京举办 - 中国社会科学院",
+      "summary": "第18届中国经济年会（2026—2027）在京举办 中国社会科学院",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCRG5pbmlqVzItYUdKNUdwOTJ4T3pyTTZJMGNsZWxYWmFINjJ5azNPRXpVdXRxNDFHclVWWTNZQXdoYXI0SUtYbWxsVlNFblJpWW5CUHI2UUo3ekRtZXAyMmFsNEJVSWV4?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T16:48:12Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "28a1b3b04d77c4a9",
       "category": "world",
-      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "title": "China vows measures against US laws to restrict AI chip exports",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "title_zh": "",
       "summary_zh": "",
@@ -2138,8 +2172,42 @@
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_kind": "media",
-      "published_at": "2026-12-21T14:30:59Z",
+      "published_at": "2026-12-21T15:54:41Z",
       "first_seen": "2026-12-21T15:01:32.714713Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "06bfe3792b3dda0f",
+      "category": "world",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions ",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-21T15:07:24Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "5c52a0b2f8a03fed",
+      "category": "world",
+      "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳 - 中国新闻网",
+      "summary": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43NEE5dWhjS21mMFBCSkF5eFFrOWM2YXJ4T2RobFFabVZBUUdSbTRQQjcyLWxnQ3p3M3JoLW5BQTRFNWZKa3AzR0pRTWVvUmRGSkRmN0lKOTFaRWF2NW5tdUx5MWRTVkR2?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T14:56:06Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2156,23 +2224,6 @@
       "source": "The Guardian World",
       "source_kind": "media",
       "published_at": "2026-12-21T14:00:38Z",
-      "first_seen": "2026-12-21T15:01:32.714713Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "725145ae2adf1c1b",
-      "category": "world",
-      "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳 - 紫牛新闻",
-      "summary": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳 紫牛新闻",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16N2FuRXhFUmJVWUM0VlhNaDNDRnF4OVJDdUlTTWt3RXRza29lRks2WFBVRTNqbXVuc1lVdGpMX3NXZWdleDYxQUtUSnpYN29DVzNsNkh2TktoSVg2TUF4ZUJFYk5udjNT?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-21T13:42:00Z",
       "first_seen": "2026-12-21T15:01:32.714713Z",
       "score": 6,
       "ai_generated": false,
@@ -2247,6 +2298,23 @@
       "policy_status": null
     },
     {
+      "id": "f9f2adb2e61b1535",
+      "category": "world",
+      "title": "第十八届中国经济年会在京举行 - 第一财经",
+      "summary": "第十八届中国经济年会在京举行 第一财经",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fOFBzemlIY3dVbWE1ZnpyR1dzYnBpNThiLTdIZmR4RzRGbGljUVlBMURrMGFGOEpqcjJCWldoekxfXy1EMUZQcGxfMFFoWHYzU1ZMaQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-21T11:25:36Z",
+      "first_seen": "2026-12-21T21:09:02.860178Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "6050936d3d3cff5f",
       "category": "world",
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -2313,74 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "c5b9c64c528f3f08",
-      "category": "world",
-      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-21T08:31:35Z",
-      "first_seen": "2026-12-21T15:01:32.714713Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cbd1b4450775e578",
-      "category": "world",
-      "title": "世行上调2026年中国经济增速预期 - 新浪财经_金融信息服务商",
-      "summary": "世行上调2026年中国经济增速预期 新浪财经_金融信息服务商",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN21yU1h5WHBWcHZkODdRYThWZlA5S2ZRZm0wejR5NlpXa09nUHVZSDN4RmN2ekVwTFVlbG9fLXUydVk1WUpkc3dDdDBJZzFHYTF6QUloSkhYZFZTYUhOQ3JZWUlIVlpKMnA0UmZEU0JUa1VJYUZBSFR1bEtQUUtJMUtrWUhXQVJmSjBr?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-21T07:49:49Z",
-      "first_seen": "2026-12-21T15:01:32.714713Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "74e5a1df369fc817",
-      "category": "world",
-      "title": "世界银行上调增速预期，中国经济凭什么稳得住？ - 新京报",
-      "summary": "世界银行上调增速预期，中国经济凭什么稳得住？ 新京报",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tbl95MV9aMHhuUjFEd2VBbkJCOFVBVnBNWXhjYnFpWUlfeXcwZGNCd1NLYUx0LUFCOEZQcXlEQ2NPeExqeTA5Y3pSbWlLN1BkOG9yR05MbzhZdDY5SnY2ZFlRY24?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-21T06:52:00Z",
-      "first_seen": "2026-12-21T15:01:32.714713Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "10d8da1cc394be31",
-      "category": "world",
-      "title": "【新华网】中国经济面面观丨解读中央经济工作会议：创新实干谋长远 - 同济大学新闻网",
-      "summary": "【新华网】中国经济面面观丨解读中央经济工作会议：创新实干谋长远 同济大学新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTmRuRy11Rlg5dGxaWFNCdENqU2VrUUZ4OHRFWHUxeVdaZER6NkNLdVlHTVhLX0pYcFptY0pUcGpyUzViWEZ3V1Bqc19kLTdBWmc5S1RKb1lCUQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-21T06:40:54Z",
-      "first_seen": "2026-12-21T15:01:32.714713Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 17,
-    "failed": 3,
+    "ok": 20,
+    "failed": 0,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2445,9 +2445,8 @@
       {
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aimmd.gov.hk%20%E7%B0%BD%E8%AD%89%20OR%20%E4%BA%BA%E6%89%8D%20when%3A30d"
+        "ok": true,
+        "items": 4
       },
       {
         "name": "CoinDesk",
@@ -2470,15 +2469,14 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+S%26P+500+OR+ETF+when:3d&hl=en-US&gl=US&ceid=US:en"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "美国美联储官方公告",
         "category": "investing",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "name": "AI 行业 · Google 新闻索引",
@@ -2496,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 15
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2520,7 +2518,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 32
+        "items": 35
       },
       {
         "name": "The Guardian World",
@@ -2532,14 +2530,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 24
+        "items": 28
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%"
+        "ok": true,
+        "items": 4
       }
     ]
   }
