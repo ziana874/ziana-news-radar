@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:26:52.793827Z",
+  "generated_at": "2026-12-22T23:15:49.791475Z",
   "is_demo": false,
   "items": [
     {
@@ -122,6 +122,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-22T22:41:22Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "a9562e3ead3cc683",
       "category": "world",
       "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
@@ -134,23 +151,6 @@
       "source_kind": "media",
       "published_at": "2026-12-22T15:00:06Z",
       "first_seen": "2026-12-22T19:26:52.793827Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b431ea497743c593",
-      "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-22T13:37:09Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -496,18 +496,18 @@
       "policy_status": null
     },
     {
-      "id": "0557c6eccea7f1cb",
+      "id": "e772293f644fd639",
       "category": "investing",
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
       "source": "Cointelegraph",
       "source_kind": "media",
       "published_at": "2026-12-22T17:15:35Z",
-      "first_seen": "2026-12-22T19:26:52.793827Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -542,6 +542,23 @@
       "source_kind": "index",
       "published_at": "2026-12-22T15:43:00Z",
       "first_seen": "2026-12-22T19:26:52.793827Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "ce6071f39bf7785e",
+      "category": "world",
+      "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知 - 每日经济新闻",
+      "summary": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知 每日经济新闻",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdVo2YzFSdUtrQWV6bk5VSzhiRFBTUWozV3FuY19ISUVWeWRLTE8xUmNqNnVQNUtwSlZuWE1xYzV5d2EyMTZiM2tOV3ZUVm1UN09NWThIbV9ta2ctWEJnUXRsVVFoQQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-22T15:09:00Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1652,6 +1669,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "42c33b1e67fe13f7",
+      "category": "world",
+      "title": "转向与分化主导全球货币政策变局 - 中国经济网",
+      "summary": "转向与分化主导全球货币政策变局 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oMEl6Vmc4WVY2cVZ0d1NzNERFSkFyQjU2VHJBVnFnLXU5N29kSUZ5N25DS2xzODg0Z0lYZ1YyNFZUeUVhZ2YyeFpIR0pSZ0xTN1hMNnhnQXU0U3k5V191TVdFdVU5Rkt0NVFBYXpaWQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-22T22:17:00Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "f66ae70404a648f5",
       "category": "world",
       "title": "Houthis and Yemen government trade blame after strike kills 17",
@@ -1686,6 +1720,23 @@
       "policy_status": null
     },
     {
+      "id": "1b0e4ba4ada8ae95",
+      "category": "world",
+      "title": "中国信通院政策与经济研究所肖荣美： 推动先进制造业“做大总量”和“做优价值” - 搜狐网",
+      "summary": "中国信通院政策与经济研究所肖荣美： 推动先进制造业“做大总量”和“做优价值” 搜狐网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2ZkX0h0eUhOeThHemFhSXhyVTdSMXdhNUZHaDYtQktfdDhaQ2FMd3BZQzIyckMwa2x4U2VNczlJTGZQTm9LOUt6T1ZtSjBOakZiclhWOTU0eFVzVVkyNV9TdF9ZSUdRTFkyTHBHQmlDbHJEeEdUb3hXQWU5My1Kb0hTRFgyeVEwbGpQNg?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-22T14:33:17Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "a1fe49791af80c54",
       "category": "world",
       "title": "中国信息通信研究院政策与经济研究所‌韦柳融：完善未来产业全链条培育体系 - 人工智能",
@@ -1714,23 +1765,6 @@
       "source": "The Guardian World",
       "source_kind": "media",
       "published_at": "2026-12-22T04:54:35Z",
-      "first_seen": "2026-12-22T06:46:30.376557Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "fbb3fea9ade4c9ef",
-      "category": "world",
-      "title": "中国信通院政策与经济研究所肖荣美：推动先进制造业“做大总量”和“做优价值” - 飞象网",
-      "summary": "中国信通院政策与经济研究所肖荣美：推动先进制造业“做大总量”和“做优价值” 飞象网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MczZGZjZaM2xoSU15dGRFakdMNnh5a2gwRklHRXg0R1Jvd0o0aW9xeVdfYzNTVE90T2dLQ0lsQ2czRW93U1JPOXNZUGR3a0RaMkZaUmJnTkVVeHpuMWRZ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T02:10:57Z",
       "first_seen": "2026-12-22T06:46:30.376557Z",
       "score": 8,
       "ai_generated": false,
@@ -2094,10 +2128,78 @@
       "policy_status": "待核验"
     },
     {
+      "id": "13854931e86fd2f5",
+      "category": "world",
+      "title": "国际机构为何接连上调中国经济预期？ - 新蓝网",
+      "summary": "国际机构为何接连上调中国经济预期？ 新蓝网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aQWYwenF3cDR0YWU2bW4xV3JVYXV3OVFoODlVRVM1N241Ny1RM2ZyYkhXQ0NUR3Z2U3lTdzZVSUxmNm9ObTVjaFNjVkVOaUU?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-22T22:59:00Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f13728ee8e8f5ed5",
+      "category": "world",
+      "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+      "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-22T22:55:51Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "94eef8f5fa6aa18a",
+      "category": "world",
+      "title": "新旧动能转换的压力，为何也是中国经济前行的动力 - 上观",
+      "summary": "新旧动能转换的压力，为何也是中国经济前行的动力 上观",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZE1XUmxxQ2pyVkVXUHlwM2NFWXJ5RmZSdFIzMUFfM0lobmdFZFc1VVFNQU5uVEFXNWVWX1M5dGFtRy1kS1FFTGZZRDFWWHJpRVhHQk4ydlZ0QQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-22T22:43:00Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "a0a1824e1abb060f",
+      "category": "world",
+      "title": "Source of Mers virus cases in China remains unexplained",
+      "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC China",
+      "source_kind": "media",
+      "published_at": "2026-12-22T18:28:47Z",
+      "first_seen": "2026-12-22T23:15:49.791475Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "a19f99876d468ba8",
       "category": "world",
-      "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
-      "summary": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN offic",
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official ",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -2279,116 +2381,14 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "0c399b49a98a9ec9",
-      "category": "world",
-      "title": "India bans foreigners from joining anti-government protests",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-22T07:46:08Z",
-      "first_seen": "2026-12-22T13:54:44.531024Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1f1ace1a6525c635",
-      "category": "world",
-      "title": "农业保险进万家惠农政策入民心-中国吉林网 - 第一新闻",
-      "summary": "农业保险进万家惠农政策入民心-中国吉林网 第一新闻",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnSWJHNHh3bUNCOUVmMlBvZHlza0doZjlLdmw1MUdRRy16NlExSVFlZ3FrM1BQQ1o0MGpjWU1hREJKZjJvTG4xY0hPVjR6ODBSbHF2Z3kzYWxpRTJXX2FZS1JxU2EtZw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T07:19:00Z",
-      "first_seen": "2026-12-22T19:26:52.793827Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "aba0446fcc3132a5",
-      "category": "world",
-      "title": "收评：沪指跌0.59% 白酒股逆势走强 - 中国经济网",
-      "summary": "收评：沪指跌0.59% 白酒股逆势走强 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nV3lkSUlrc1hzV3drcU1IRVRCSXVwVEl6RjlaMmNTSmd5N2VuMXhWX21QX3V6Mk5LOEZaaWJCeEl4ZGxSYXVnenNuaGYxYnloZ3VGcW80OUFPYTFMbHB0M0J3RElIeW0zc3lFelBRa3VIZw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T07:18:00Z",
-      "first_seen": "2026-12-22T13:54:44.531024Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "5b4771801eaf4177",
-      "category": "world",
-      "title": "面对面｜白重恩：2008年为何成为中国经济的增长分水岭？ - 财新",
-      "summary": "面对面｜白重恩：2008年为何成为中国经济的增长分水岭？ 财新",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5eGI4aUhFT0FpVVpEQnp4WFZ6dmxQeXNnYkhkV1ptRkdVVkQ1YXR2TmgtalI3aldJZ0NyZU8tdEpCd0l2YkNKZ3N5ZTdMVFBGVElHd2x1YVAxQVRGNDdPaS1R?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T07:10:00Z",
-      "first_seen": "2026-12-22T13:54:44.531024Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "2385632df8f95b91",
-      "category": "world",
-      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parl",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-22T06:10:55Z",
-      "first_seen": "2026-12-21T15:01:32.714713Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "f8e497f0f9a13775",
-      "category": "world",
-      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
-      "summary": "‘No evidence’ the Minns government’s tough approach is working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-22T04:20:53Z",
-      "first_seen": "2026-12-22T06:46:30.376557Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
     "world": [
       "a9562e3ead3cc683",
+      "ce6071f39bf7785e",
       "8293fc57567ccbf6",
-      "50dc5e0fc38b0d24",
-      "f66ae70404a648f5"
+      "50dc5e0fc38b0d24"
     ],
     "tech": [
       "93c4d2c5cd695f85",
@@ -2440,7 +2440,7 @@
         "name": "英国移民政策 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 7
+        "items": 6
       },
       {
         "name": "香港入境事务处 · Google 索引",
@@ -2512,13 +2512,13 @@
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 28
+        "items": 30
       },
       {
         "name": "The Guardian World",
@@ -2530,13 +2530,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 28
+        "items": 32
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 6
+        "items": 5
       }
     ]
   }
