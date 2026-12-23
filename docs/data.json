@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:07:00.473867Z",
+  "generated_at": "2026-12-23T23:11:30.503283Z",
   "is_demo": false,
   "items": [
     {
@@ -122,6 +122,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "b431ea497743c593",
+      "category": "investing",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "source_kind": "media",
+      "published_at": "2026-12-23T21:19:00Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "61525b8551d30956",
       "category": "investing",
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
@@ -134,23 +151,6 @@
       "source_kind": "media",
       "published_at": "2026-12-23T17:40:18Z",
       "first_seen": "2026-12-23T19:07:00.473867Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b431ea497743c593",
-      "category": "investing",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-23T05:57:22Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
       "score": 12,
       "ai_generated": false,
       "policy_status": null
@@ -462,6 +462,23 @@
       "policy_status": null
     },
     {
+      "id": "a59b61cf8af077ec",
+      "category": "tech",
+      "title": "Best AI Agent Business Data Provider in 2027? Sprouts Data Sets Out Buyer Criteria for Web Search APIs Versus AI-Ready Structured Data - Business Insider",
+      "summary": "Best AI Agent Business Data Provider in 2027? Sprouts Data Sets Out Buyer Criteria for Web Search APIs Versus AI-Ready Structured Data Business Insider",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNLXdfWkVFTEJ0eEZPMzlXMjkwaTlCaEVSNjZGLXZsYWJEUFYwb2FxRzJ0UzN2STY4U2JKYm5iUzNpYXZBbnllSDM2aERLRVpaLTFLOGM5MTMzSERvVWRMWV9YZGRCMW1IS2dVc1NyZVE5MUVfcnd3NFBTMnlCSGw5bkdXWS1DaDNHSWxQOUpISi16VlJZdExDY1ZKdlFXVWZPdjdZZHdCUENrcjB5bVBQeEgxQXhpYmdRcXF2MXFINUhjS3hhVXVsMUV0azJTWXdna01tYmJ3em92WTVoR05WZndmc1hmcHpHUGRyTDRBOE5xMVZRa0hvQS1MbDFuWmI1X2ZibVZtUWFvR1NXQkNPZ1RuaVhNbGNVTi13RXl2ejNQclIweXRZNVdfWVRNNlJJU1YzdE1HOXE?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-23T18:12:00Z",
+      "first_seen": "2026-12-23T23:11:30.503283Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "31aa0a48a864bc3f",
       "category": "tech",
       "title": "Eclypsium December InfraTrust Pulse Report Highlights AI-Agent Attacks on Infrastructure - Unite.AI",
@@ -481,7 +498,7 @@
     {
       "id": "ff1d79e06e6356c5",
       "category": "investing",
-      "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "summary": "",
       "title_zh": "",
       "summary_zh": "",
@@ -1116,23 +1133,6 @@
       "summary_zh": "",
       "why_zh": "",
       "url": "https://arxiv.org/abs/2612.29901",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-21T05:00:00Z",
-      "first_seen": "2026-12-21T05:44:36.922227Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "bff6be1394fd104f",
-      "category": "tech",
-      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
-      "summary": "arXiv:2612.29963v1 Announce Type: new Abstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jai",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.29963",
       "source": "arXiv AI 论文",
       "source_kind": "research",
       "published_at": "2026-12-21T05:00:00Z",
@@ -2094,6 +2094,74 @@
       "policy_status": "待核验"
     },
     {
+      "id": "afc6b69a559a73b9",
+      "category": "world",
+      "title": "漫画丨“小秤小表”不能失准 - 中国经济网",
+      "summary": "漫画丨“小秤小表”不能失准 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5NzRqbjlmOUhPRjhxajk2T0Z2d1FpN0ZWOFJDUFFrRDhhLVE3ZVdFaHhfX3M3RXMwTXRUNUFRU0REZlE4c21xclV0bURHZ2h4VVNreWExWUhUWXNPRkY0ZjN6b1d6cjUxbWc?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-23T22:57:00Z",
+      "first_seen": "2026-12-23T23:11:30.503283Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "3b1c4b1d144174ce",
+      "category": "world",
+      "title": "突破2000亿件，“小包裹”见证活力中国 - 中国经济网",
+      "summary": "突破2000亿件，“小包裹”见证活力中国 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13MHpBVlM0cVFPZXlBSjVKbUZuNGNsSWl1eU5uelZCaTBVYWIzNkVZNlZvdkF1WnlkbHp5VDIxeEsxMzNSdm9TX1NwWjZMMG9Kb3BVUTFBSHhRcnllaTlR?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-23T22:46:25Z",
+      "first_seen": "2026-12-23T23:11:30.503283Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "36e1d42fb9e750a7",
+      "category": "world",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-23T22:16:20Z",
+      "first_seen": "2026-12-23T23:11:30.503283Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "76c7b4a24374254f",
+      "category": "world",
+      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three ",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-23T22:12:05Z",
+      "first_seen": "2026-12-23T23:11:30.503283Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "e24af0441a1702be",
       "category": "world",
       "title": "答问中国经济之四十二：商品零售放缓，等于整体消费疲软吗？ - 新浪军事",
@@ -2257,7 +2325,7 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNX040a21jRS1nUFQ0ZXQyRGJlSnBLN255SlAzQ0pXNlhxQVhsbngxTkk3YlJGM00ySXR4MUZROVZ3QVVpb3JDMDVOTy13bnFWRHVRR2o2OWV5cDZDaWFUbnZtRzVBUVRyTEZUX1RxaHVweUlWU2lUWDFWZVVFR252T1BNSjc2bU5ydlgtNDdhWGxDdk41aTE3U2VfbVpwVEt1ZGY4emExTUVqY0QtaTJnRXJzcTc4Z1hWeGNkMUwwaFpzOE1GYVYxdElTMDBROTAtU3lGc1dCOG4zTG1yZTMzVnppOEtoVUlNcXVyS3kwQjFoak9QWm1UZU50VzPSAfwBQVVfeXFMUGJPd1NxN0dpM2hpaWVodFFxNnNlY19RaGFFZF9aR05tUFpyM1Bjb2V6S012dXBQUXM3Mm1pZGU1Z0JGVHZ5ZGVLUXd1VldwRFJoYS13cW91LVpSZ2huTm05TThPaE5HbC1Kb0UyMzZjdmRaelQxdHo0VF9LUDlJYTZ5S2NmRUktMVkzR2NsdXZFR0FwcDZMWUtOcTVKZVZibHRiZ1pVS0l2emxDQmxHdmpLVWJMenczQTAxTkY3TEk2LTRNMnpyajhqZGRlNGUzRDdPUGJOeWZyTlNJaHJlZmQxMV9xX3JfSkF5X1hIRlVSMTNBRFItaFJnVXBU?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-23T14:00:54Z",
+      "published_at": "2026-12-23T14:06:31Z",
       "first_seen": "2026-12-23T19:07:00.473867Z",
       "score": 6,
       "ai_generated": false,
@@ -2313,74 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "a73fc226345f3bff",
-      "category": "world",
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-23T08:04:26Z",
-      "first_seen": "2026-12-23T06:05:12.650211Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "91de9dd8c8f5e96a",
-      "category": "world",
-      "title": "中国经济关键词：创新驱动、绿色转型（经济形势理性看） - 人民日报",
-      "summary": "中国经济关键词：创新驱动、绿色转型（经济形势理性看） 人民日报",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hS09NZ0x3QVlZeGpmMUd6LXZmaXRITTZweExTYjRzTGctYXhBX1ZLUVJvUTNLUGZ4SVVDWjZNVEdPb2RyRkpYVk1QUE9kaDd1Q2wwUy1qRzg2QmtFMkVDUXBWclJjVVhnTU5JSElLc1VGR3l3X3d4R3lZQVp0cFU?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-23T06:40:15Z",
-      "first_seen": "2026-12-23T13:39:12.894780Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ef7f5dadc3e81b85",
-      "category": "world",
-      "title": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网",
-      "summary": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ 新华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zOWhfd3l1ZGEyYVU2ajlLUURPZmpybnByd0ZqdHBBMGlGYjg4QjJQZ2VRUEJOdnVNUk9MZGZjcm8xc2VaRmNRbXJpV0JWcnE4LVpqTEVtXzNZME9sdW9aSDNqblI0OEp4YXhEMERKNDQyOE5aNXNV?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-23T05:27:35Z",
-      "first_seen": "2026-12-23T06:05:12.650211Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "cc6e3f7cc8c922e1",
-      "category": "world",
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the mo",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-23T05:12:59Z",
-      "first_seen": "2026-12-23T06:05:12.650211Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
     }
   ],
   "digests": {
@@ -2403,8 +2403,8 @@
       "ea8d95cc9d2bd638"
     ],
     "investing": [
-      "61525b8551d30956",
       "b431ea497743c593",
+      "61525b8551d30956",
       "4d41df0e5c8a7e2a",
       "d531088ef6edefd4"
     ]
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 17
+        "items": 16
       },
       {
         "name": "MIT Technology Review",
@@ -2512,13 +2512,13 @@
         "name": "BBC China",
         "category": "world",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 27
+        "items": 28
       },
       {
         "name": "The Guardian World",
@@ -2530,7 +2530,7 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 22
+        "items": 23
       },
       {
         "name": "国际要闻 · Google 新闻索引",
