@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-25T18:49:00.628398Z",
+  "generated_at": "2026-12-25T23:01:22.473047Z",
   "is_demo": false,
   "items": [
-    {
-      "id": "ddb40986889ad12b",
-      "category": "immigration",
-      "title": "Canada takes action to efficiently process existing permanent residence applications for Ukrainians and Hong Kongers",
-      "summary": "Canada’s 2027–2029 Immigration Levels Plan builds on the government’s progress to take back control over the immigration system and return immigration to sustainable levels. It also ensures the efficiency and integrity of the immigration sy",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/canada-takes-action-to-efficiently-process-existing-permanent-residence-applications-for-ukrainians-and-hong-kongers.html",
-      "source": "加拿大 IRCC 官方新闻",
-      "source_kind": "official",
-      "published_at": "2026-11-10T19:00:59Z",
-      "first_seen": "2026-11-10T19:50:46.321646Z",
-      "score": 17,
-      "ai_generated": false,
-      "policy_status": "待核验"
-    },
     {
       "id": "f2b65fbecfc28dc2",
       "category": "tech",
@@ -275,6 +258,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "ab28c4a2fa9fee76",
+      "category": "investing",
+      "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto",
+      "summary": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns BeInCrypto",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfQUpTdko2YVk3anE2QkZiT2ROejJ4Wmg5Qzl1T3VrYWx4RmZzTXNBcDByUnNBUVpRNDlhS01mRnlRdGhLcjVMXzRTRGNKakpvQThyeUlCNkFMVzdNdkxwdi11NA?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-25T16:32:57Z",
+      "first_seen": "2026-12-25T13:38:16.515217Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "90aff02431b9b9a7",
       "category": "world",
       "title": "China warns of global economic chaos over US chip law",
@@ -287,23 +287,6 @@
       "source_kind": "media",
       "published_at": "2026-12-25T14:01:20Z",
       "first_seen": "2026-12-25T18:49:00.628398Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ab28c4a2fa9fee76",
-      "category": "investing",
-      "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto",
-      "summary": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns BeInCrypto",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfQUpTdko2YVk3anE2QkZiT2ROejJ4Wmg5Qzl1T3VrYWx4RmZzTXNBcDByUnNBUVpRNDlhS01mRnlRdGhLcjVMXzRTRGNKakpvQThyeUlCNkFMVzdNdkxwdi11NA?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T05:56:39Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1261,6 +1244,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "91a158849792dbad",
+      "category": "investing",
+      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years - Nasdaq",
+      "summary": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1ZlUmRUcnBibGhnN2ZpelkwU1lLNE4tSEJ6LUgzVGYwcjg3VkpUTzZkRjJ2YUpONmd6TVVwYV9LNjRGczAzVW9mLWhhRU1TbEswQmZ2dUdvVm82bDI3TzFWMUwxQ19KSHV5aFEwM1J1dG5uYnc2TC1GWXBoYlRsSTBnZlp4MHA1NDNnYzNWOVZFUG1EUXY4dVlLdVA2bm9ZTFJQNWJvXzA1ekdzS283UW1kSHdiRkxfdU53Vw?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-25T22:25:00Z",
+      "first_seen": "2026-12-25T23:01:22.473047Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "49554155a3d1a1ad",
       "category": "investing",
       "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St.",
@@ -1290,6 +1290,23 @@
       "source_kind": "index",
       "published_at": "2026-12-25T18:20:00Z",
       "first_seen": "2026-12-25T18:49:00.628398Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "8887003abcd34696",
+      "category": "investing",
+      "title": "Xtrackers S&P 500 Inverse Daily Swap UCITS ETF | LU0322251520 | DBX1AC - extraETF",
+      "summary": "Xtrackers S&P 500 Inverse Daily Swap UCITS ETF | LU0322251520 | DBX1AC extraETF",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxMklnWENPaC02QWUxbWwyMjdqTGFZMDJLT2FHQndWU2tfbjZHR2k0WUlIOTBlQmdsNURoMmhQN0xVckh3LW9sbllnekN3RnhTcGk0c01zclU2Q3lC?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-25T11:46:55Z",
+      "first_seen": "2026-12-25T23:01:22.473047Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1528,40 +1545,6 @@
       "source_kind": "index",
       "published_at": "2026-12-24T16:56:00Z",
       "first_seen": "2026-12-24T18:55:11.912596Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "b2ad6af2d9758843",
-      "category": "investing",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-24T16:26:00Z",
-      "first_seen": "2026-12-24T18:55:11.912596Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "a8b9ab6ea70803c0",
-      "category": "investing",
-      "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests - Nasdaq",
-      "summary": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUdBXzdaaVlsYlNFRnJOMl9zb1RpM0lfM29jYjNGeURxLVp6c091OUs1UG1Talg3YnNac01NXzEzNjllTXF3emdPRUhMdW1hTUZNTW1kZlJpby12WlI5SmtnUnRrdm1yYktWRC1vX3pUUkZKQnNGbkxZOFREbGRpTUZJYjJscVMxNnptRlY0aC1Jc3NNS3AxOWdqZG9jejFVOE5BQ1RITm8?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-24T16:09:00Z",
-      "first_seen": "2026-12-24T23:02:33.861321Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1975,6 +1958,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "1e39f16af2567e02",
+      "category": "world",
+      "title": "中国人民银行：推动货币政策操作框架改革完善 - 中国新闻网",
+      "summary": "中国人民银行：推动货币政策操作框架改革完善 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NTGJPQ25aaGEyMjlLR2s5SjhvMXBEOG5VWTV2X3ltbHB2NTZ4cFppSVFCcDcycmlLS0h0blhibXZ2Z18wQ0Q4VDF6X2ZpdUhHSi0tR0xrVXk1SVcyS2tuQjJUV2Vnc0lB?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-25T22:38:16Z",
+      "first_seen": "2026-12-25T23:01:22.473047Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "c185a5f9182ea807",
       "category": "world",
       "title": "中国人民银行货币政策委员会2026年第四季度例会：维护金融市场稳定运行提供充足流动性保障 - 证券日报",
@@ -2128,6 +2128,23 @@
       "policy_status": null
     },
     {
+      "id": "aab1c296e1986ac5",
+      "category": "world",
+      "title": "新旧动能转换需找准着力点丨中国经济·年终观澜 - 东方财富",
+      "summary": "新旧动能转换需找准着力点丨中国经济·年终观澜 东方财富",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQ1VuQTZ0cFhKRW5RWk9sSENDNExZYmhHSldjNVlhbHpmVi1xaTNvRGc4Qnh6c1dob0g4UVZRRVA5NTRpTHl4SHpZZ1FqVWltN1pURUFqazlkQ2J4elJiblYtckd1QQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-25T11:02:02Z",
+      "first_seen": "2026-12-25T23:01:22.473047Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "d8f48bd95adc70dd",
       "category": "world",
       "title": "中国人民银行：要继续实施适度宽松的货币政策 - 21财经",
@@ -2247,40 +2264,6 @@
       "policy_status": null
     },
     {
-      "id": "ded665895207419d",
-      "category": "world",
-      "title": "战争、动荡与巨变：2026年重大地缘冲突回顾- 中国评论新闻 - 中國評論新聞",
-      "summary": "战争、动荡与巨变：2026年重大地缘冲突回顾- 中国评论新闻 中國評論新聞",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xX3ZrQVAwSmV4RTJPUXd5VmRxTkVYUE43WXZBaUNwRFNBUDM3WWlHRnhub2pJdUNiTUx5cE8yRjMwTHRuYVZBbGpXdGRQZHRScVNKT3dTcFdKMXkwZl8xMlh3?oc=5",
-      "source": "国际要闻 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T07:26:06Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8754319d53dc2f3c",
-      "category": "world",
-      "title": "绿色产业不仅拉动中国经济增长更帮助其他国家减碳 - 中青在线",
-      "summary": "绿色产业不仅拉动中国经济增长更帮助其他国家减碳 中青在线",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rV21lQ2g3RkRSY0twZUpDekRteHFjSlBiVHhLMGo4V3htVjFtYkxRckZHV2ZZenNPNU5vRUJrOEZxb1pRdTUwWkJKd1Q5Y0dXWUpON2YtWUlhQlR3NHFMVkk3Z0pIaUNQcEdqVEEtUGZzM0p2UnlRZDJGNmlUUQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T06:59:00Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "50f806dd964e9103",
       "category": "immigration",
       "title": "New registration and invitation process for second and third WHMs - Immigration and citizenship Website",
@@ -2293,6 +2276,23 @@
       "source_kind": "index",
       "published_at": "2026-12-23T08:00:00Z",
       "first_seen": "2026-12-24T23:02:33.861321Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
+      "id": "2905f526f15afef2",
+      "category": "immigration",
+      "title": "Partner processing enquiry form - Immigration and citizenship Website",
+      "summary": "Partner processing enquiry form Immigration and citizenship Website",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdU02eE5HV2dmMFJocHFuTzB6c1k1RWhFUk5JOHYtTWhoLW5nbk8xRkd5QkxvVDdUOS1pSGRoSER2Zm5qS2hzemM2MEtjV1RLd29Pb1draWlqaFV1OWFaRm1IT2psVVRRWkdiMWozMXVoaDZMTmFtc2dlMmZ2Y3FZTDFHb0RGLTZPYVBjaEdMLVVmVGxhTTRfWm4xNHhwOWdzZnlfMVdQdkFBSmQy?oc=5",
+      "source": "澳洲移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-23T08:00:00Z",
+      "first_seen": "2026-12-25T23:01:22.473047Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": "待核验"
@@ -2397,10 +2397,10 @@
       "81c03eea7a994984"
     ],
     "immigration": [
-      "ddb40986889ad12b",
       "bf80ecedea996d4d",
       "ea8d95cc9d2bd638",
-      "9bace6507668786b"
+      "9bace6507668786b",
+      "2cb52d3056a787b3"
     ],
     "investing": [
       "b431ea497743c593",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 20,
-    "failed": 0,
+    "ok": 17,
+    "failed": 3,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2463,8 +2463,9 @@
       {
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stablecoin+OR+DeFi+OR+bitcoin+regulation+when:7d&hl=en-US&gl=US&ceid=US:en"
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
@@ -2493,8 +2494,9 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": true,
-        "items": 14
+        "ok": false,
+        "items": 0,
+        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
       },
       {
         "name": "MIT Technology Review",
@@ -2518,7 +2520,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 28
+        "items": 23
       },
       {
         "name": "The Guardian World",
@@ -2530,13 +2532,14 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 28
+        "items": 26
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": true,
-        "items": 6
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%"
       }
     ]
   }
