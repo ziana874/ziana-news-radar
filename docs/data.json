@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:01:22.473047Z",
+  "generated_at": "2026-12-26T05:57:34.744336Z",
   "is_demo": false,
   "items": [
     {
@@ -50,23 +50,6 @@
       "published_at": "2026-11-26T03:30:17Z",
       "first_seen": "2026-11-26T08:24:28.559448Z",
       "score": 14,
-      "ai_generated": false,
-      "policy_status": "待核验"
-    },
-    {
-      "id": "9bace6507668786b",
-      "category": "immigration",
-      "title": "Parliamentary Secretary Peter Fragiskatos to highlight Budget 2026 investments",
-      "summary": "Peter Fragiskatos, Parliamentary Secretary to the Minister of Immigration, Refugees and Citizenship, will make an announcement to highlight federal budget investments to build a stronger, more independent and resilient economy and make life",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/parliamentary-secretary-peter-fragiskatos-to-highlight-budget-2026-investments.html",
-      "source": "加拿大 IRCC 官方新闻",
-      "source_kind": "official",
-      "published_at": "2026-11-10T23:40:55Z",
-      "first_seen": "2026-11-11T06:28:51.077715Z",
-      "score": 13,
       "ai_generated": false,
       "policy_status": "待核验"
     },
@@ -207,23 +190,6 @@
       "policy_status": "待核验"
     },
     {
-      "id": "f49508a2da7f6e68",
-      "category": "immigration",
-      "title": "Apply early and be ready: Tips for a smooth student visa application - Immigration New Zealand - Immigration New Zealand",
-      "summary": "Apply early and be ready: Tips for a smooth student visa application - Immigration New Zealand Immigration New Zealand",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWVMWjlnUjlTZWJQa0FUbkF6SFpza3h1M2Z0bUI3bXo5cklITi1VQ0VPRHJ5SWZCUXozdlBJQjFFMFVFaUNYQ0JreTR1SUNCelhtdDF0THhRWlAxMUV1U24tSlcxMzdvVjYyN3ZqUHg2NHhYRzZFV29TT1VrQUVOT0VjbllsZGF1Qk9QRUNIU0Y3VDR6OXAteHR3Y1JTdzI5QlJVdm1nTXF1bTgwWlVRb1pIZ1gybE9CSkdBTXQyVldzZVpKVU5xcC14cFVSUQ?oc=5",
-      "source": "新西兰移民官网 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-11-11T02:50:43Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": "待核验"
-    },
-    {
       "id": "d531088ef6edefd4",
       "category": "investing",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
@@ -256,6 +222,23 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "b137cce6eff111ad",
+      "category": "tech",
+      "title": "Microsoft Exposes New AI Agent Cyberattack Tactics: Over 17,000 Model Calls in 5 Days for Just $30 in Inference Costs - mashdigi.com",
+      "summary": "Microsoft Exposes New AI Agent Cyberattack Tactics: Over 17,000 Model Calls in 5 Days for Just $30 in Inference Costs mashdigi.com",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VM3JQUmFPVF8zZEJfV1g2SEhydEoxM3FpcjBtcm1uQWxsUGdhLXF0a2pNVEFraFRlTjN2Ul9yaUdJMkdNVGwwaEdlbjdiRGxPMnJBLTEzMG94bllOd0hnMHFsSWhkSUZCOUxmQi1tdGVfZ0pfT0ZqZkVR?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T01:00:37Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "ab28c4a2fa9fee76",
@@ -955,23 +938,6 @@
       "policy_status": null
     },
     {
-      "id": "9b001f6d8a83741e",
-      "category": "tech",
-      "title": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
-      "source": "MIT Technology Review",
-      "source_kind": "media",
-      "published_at": "2026-12-22T10:00:00Z",
-      "first_seen": "2026-12-22T13:54:44.531024Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "cf8822440c4a4c1a",
       "category": "immigration",
       "title": "Changes to Working Holiday Maker visa application rules (subclasses 417 and 462) - Immigration and citizenship Website",
@@ -1244,6 +1210,40 @@
       "policy_status": "待核验"
     },
     {
+      "id": "f49508a2da7f6e68",
+      "category": "immigration",
+      "title": "- Immigration New Zealand",
+      "summary": "Immigration New Zealand",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWVMWjlnUjlTZWJQa0FUbkF6SFpza3h1M2Z0bUI3bXo5cklITi1VQ0VPRHJ5SWZCUXozdlBJQjFFMFVFaUNYQ0JreTR1SUNCelhtdDF0THhRWlAxMUV1U24tSlcxMzdvVjYyN3ZqUHg2NHhYRzZFV29TT1VrQUVOT0VjbllsZGF1Qk9QRUNIU0Y3VDR6OXAteHR3Y1JTdzI5QlJVdm1nTXF1bTgwWlVRb1pIZ1gybE9CSkdBTXQyVldzZVpKVU5xcC14cFVSUQ?oc=5",
+      "source": "新西兰移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T00:09:21Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
+      "id": "b5d51e4e4362d8e7",
+      "category": "investing",
+      "title": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027? - Yahoo Finance",
+      "summary": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027? Yahoo Finance",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2ZYSU14OUVZalBQNDFncVJOdDg5eFNZN2R3WVZHU19ROFFkU3JxTEhXVWduYy1mWlNvNmJ4b1ZqMXExSWctSG9EMWpUT0xnZWE4SndZcDM3WnVyV2RISThUZFRUZFNpd0MwTWdWYWNOdjloWldieXI1R2RJblVBOGJ6cGw2czgzQXhzdFZzQXk?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-25T23:50:01Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "91a158849792dbad",
       "category": "investing",
       "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years - Nasdaq",
@@ -1290,6 +1290,23 @@
       "source_kind": "index",
       "published_at": "2026-12-25T18:20:00Z",
       "first_seen": "2026-12-25T18:49:00.628398Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "4009e4c78e15f3f9",
+      "category": "investing",
+      "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus - Stocktwits",
+      "summary": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus Stocktwits",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQelkzbmFCR29XUThDdkJTdGlCS2s4dzdod0xGcXhfRFI0TUxUcllPdkRnNmg5cnp1RmdsTW8xeVAzT2tSS3FQbU5IQkstNmVWdzZnT3N3akRObE03UzdHdTNnWjdjVXRyMlB4el9teE54NVNHNzJpNTdNOW5fMHVCLUlQZUZmSGJmNHBHeWhWWTlzRlRqcTdBekdJZVRIdDE1OWRhc2FTS2M1aDM4bW16Qmp2QUZmUlVqRGR4QXlPMUNtdHhIeTgzNWJjVW1nUm5oSkVuSkFkT2NRZWp1eVNhRkFlZ19pejdKVDd2clR6bGY3UnFXVW52VE9SckRDSnBMbDluVDJhMmJFcWswLWZ3UlljTk5zZnJ6?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-25T14:13:03Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1516,40 +1533,6 @@
       "policy_status": null
     },
     {
-      "id": "f7b89ccf12de0738",
-      "category": "investing",
-      "title": "Thursday's ETF Movers: BOTZ, FRDM - Nasdaq",
-      "summary": "Thursday's ETF Movers: BOTZ, FRDM Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55RS1UWGJpbWoxa0hPMDNxT09wR1NkcEdaOG9zMXBkRk5vamVYVElqNXg2MmkwbmNhSUtXY053Z1FTcXhtcEdWdy1XUGJXVUdpeXBYbDZuMDcyeERSNkt5dFhZQ1M5SEhUcDBGOEFpMA?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-24T17:38:00Z",
-      "first_seen": "2026-12-24T18:55:11.912596Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "2d610dd50ec0c6b8",
-      "category": "investing",
-      "title": "Is Vanguard's Growth ETF Worth Buying Heading Into the New Year? - Nasdaq",
-      "summary": "Is Vanguard's Growth ETF Worth Buying Heading Into the New Year? Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPenNHQmtacWhFYU9oXzNOU1doNUFWdzJDRnJsdlYxUUg0R2M1OHh4dzFaOVQ4eFE3RGIyMVduQ0d3aEh4QVpqNXZsem9hSWR6bWdaS0NIb1FQMzJHQzRGNllqUFBoTGxxdWtEcHpqdlJYOEkzS013YUZPR1NobVBOdlFyZnRQenlxMGc?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-24T16:56:00Z",
-      "first_seen": "2026-12-24T18:55:11.912596Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "46d73c7ec3408882",
       "category": "world",
       "title": "US and China agree to extend trade truce by six months",
@@ -1732,40 +1715,6 @@
       "source_kind": "media",
       "published_at": "2026-12-22T04:54:35Z",
       "first_seen": "2026-12-22T06:46:30.376557Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "2dbd624394b6a96b",
-      "category": "world",
-      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-      "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of abo",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-21T02:00:16Z",
-      "first_seen": "2026-12-21T05:44:36.922227Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6b9b56d5bfa385b8",
-      "category": "world",
-      "title": "We're optimistic about the new Spanish government",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-21T00:27:51Z",
-      "first_seen": "2026-12-21T05:44:36.922227Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1956,6 +1905,91 @@
       "score": 8,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "8a2f18fbdbb1c722",
+      "category": "world",
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-26T05:27:33Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "08b269ed200c3438",
+      "category": "world",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-26T03:50:18Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "50e1ad26ed45185a",
+      "category": "world",
+      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s cl",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-26T02:14:08Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d4590eebf5e0d3f2",
+      "category": "world",
+      "title": "信心从“向上箭头”里读出来 国际组织上调中国经济预期 - 中华网新闻",
+      "summary": "信心从“向上箭头”里读出来 国际组织上调中国经济预期 中华网新闻",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yQlVrRGdLRmNZbV94RFJEaElvSzBaX0p0TEVhUkVsWmQ0MnBoeHhRZ2p1OU13WWY5RHJJOHlGVk9TaVRaZVhoc0JjMzdVMVlOLUxHbEtYMFlMSDQ0eHdEdVpnRnVrTEJMYk1RdUFuRG8?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T02:01:37Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1a1a717d0aa7bdf9",
+      "category": "world",
+      "title": "中国人民银行货币政策委员会召开2026年第四季度例会 完善资本市场稳市机制 提供充足流动性保障 - 证券之星",
+      "summary": "中国人民银行货币政策委员会召开2026年第四季度例会 完善资本市场稳市机制 提供充足流动性保障 证券之星",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fbXlWYXdoUHo5RlUzSFhvTDBoR0NIQ0JrUnRVZEw4bndzSGRyOXkzWjZDZmF0cnBsWldPN1NtdlE0UU0xUlpqTjY3WXhhcDY5ZzhKd3Z1NVlFS2cxeGE0eEhR?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T00:46:46Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "1e39f16af2567e02",
@@ -2213,57 +2247,6 @@
       "policy_status": null
     },
     {
-      "id": "551ac2c438fc0f67",
-      "category": "world",
-      "title": "世界银行上调增速预期 中国经济为世界注入稳定力量 - http://www.jingjiribao.cn/",
-      "summary": "世界银行上调增速预期 中国经济为世界注入稳定力量 http://www.jingjiribao.cn/",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MS3haNjV0R194Y05sSmxMSTVTMzdKaXVZMFh5NkxKV1Ayay1UVnFPLXMyU1ByLU9ucnN1TkRjb3hXT0VrWWUxWktjeDFnaTlocEFPaVZFbTE3d0dINmVCaHJpOA?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T08:04:28Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "32170e86948b7bff",
-      "category": "world",
-      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of peo",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-25T08:00:47Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "e50763c6112aec0d",
-      "category": "world",
-      "title": "透视中国经济热点，李稻葵和高志凯聊经济和就业 - 京报网",
-      "summary": "透视中国经济热点，李稻葵和高志凯聊经济和就业 京报网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Sa0Q0M2hjajJFd211cGlRQldLSmtMcjIybVlYRzhoYnVIYWFoTFBmVl85Y0hFTmlGVHhENkJ0NThSRU9MSnE4ZGJ6RENGT0EwaVRMaF8zYWRtY1hzVWF6N2pjVUNtZnBJREhTcnpCanprZw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T07:39:00Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "50f806dd964e9103",
       "category": "immigration",
       "title": "New registration and invitation process for second and third WHMs - Immigration and citizenship Website",
@@ -2381,6 +2364,23 @@
       "score": 3,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "d0be2aba574d1c95",
+      "category": "immigration",
+      "title": "Applications for New Zealand Refugee Advisory Panel open in 2027 - Immigration New Zealand",
+      "summary": "Applications for New Zealand Refugee Advisory Panel open in 2027 Immigration New Zealand",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmxHdVlQczVxVkV5RVBZUF81NUVsREd3VGpMMVQxa0JzaDVaSjd6ekpQMjJiT0I5bHB3eENuZXlNRmJ2RkVKZUx6ZWFYWEFjNjl1blZ4T3Y0TE9QZzNnWVRON3N5TWlUckVuT1ZvYWNkZGhRdDVlM0E5SFBlZ3g3TTBnaDlwcGMyZmpjdUNqMjVWc0FkZWdVRXNQMzRiTzY3WmNBeUVBcl94SVptQzFJS0dURzdSMWJndHc?oc=5",
+      "source": "新西兰移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-17T08:00:00Z",
+      "first_seen": "2026-12-26T05:57:34.744336Z",
+      "score": 3,
+      "ai_generated": false,
+      "policy_status": "待核验"
     }
   ],
   "digests": {
@@ -2399,8 +2399,8 @@
     "immigration": [
       "bf80ecedea996d4d",
       "ea8d95cc9d2bd638",
-      "9bace6507668786b",
-      "2cb52d3056a787b3"
+      "2cb52d3056a787b3",
+      "dba3c45f8f9a8c2d"
     ],
     "investing": [
       "b431ea497743c593",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 17,
-    "failed": 3,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 6
+        "items": 5
       },
       {
         "name": "CoinDesk",
@@ -2463,9 +2463,8 @@
       {
         "name": "Web3 监管 · Google 新闻索引",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stablecoin+OR+DeFi+OR+bitcoin+regulation+when:7d&hl=en-US&gl=US&ceid=US:en"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "纳指与标普 · Google 新闻索引",
@@ -2494,9 +2493,8 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrs"
+        "ok": true,
+        "items": 18
       },
       {
         "name": "MIT Technology Review",
@@ -2507,8 +2505,9 @@
       {
         "name": "arXiv AI 论文",
         "category": "tech",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "Feed returned no entries (invalid, empty or blocked)"
       },
       {
         "name": "BBC China",
@@ -2532,14 +2531,13 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 26
+        "items": 18
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%9B%BD%E9%99%85%E6%94%BF%E6%B2%BB%20OR%20%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%"
+        "ok": true,
+        "items": 4
       }
     ]
   }
