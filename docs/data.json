@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:54:53.914707Z",
+  "generated_at": "2026-12-26T17:44:03.910663Z",
   "is_demo": false,
   "items": [
     {
@@ -1057,23 +1057,6 @@
       "policy_status": null
     },
     {
-      "id": "6a248b8cfaaa284f",
-      "category": "investing",
-      "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now. - Nasdaq",
-      "summary": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now. Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmtBWklfRjM2Q2JLd01lZnhqMkNpMFlaazRuZ0xEQ0Y4SUtrZC15UVBCa3VtamhKN29hc3dIOV9jUkFJZmJueVE5bmgxWHdGYmswQ0JyblBRVTdXWGdpUXdhZ3o2VUxVbTZzRDE3UDROeGhzd3dxU2w0VGhSa0tOVF9Ua0d4S09OYlUzaFlWRi1sZVplRzR2bg?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-19T15:05:00Z",
-      "first_seen": "2026-12-19T17:10:39.873671Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "0914fa35a177b15f",
       "category": "immigration",
       "title": "Change to crew visa applications next month - Immigration New Zealand",
@@ -1890,6 +1873,125 @@
       "policy_status": "待核验"
     },
     {
+      "id": "5591ac07c86fdd1b",
+      "category": "immigration",
+      "title": "Subclass 190 Skilled Nominated visa - Immigration and citizenship Website",
+      "summary": "Subclass 190 Skilled Nominated visa Immigration and citizenship Website",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWTRVc0NGbE5La1hXVlUydWVtZVRMVzNGZk16V2dPWE9CUVBoSkVIYXEtZTV2MXV5T2o2Rm1lQTI5eTAxRF91NVdqMGFPeGF3ME1pQ2tscDN1bVJjdjU4WFQ0WExMbF9lTHMxaUh2dWdmU0JfNm9LOVpqM1h2czdqeFhMZjBtbzN4eldhYjE5Zjk?oc=5",
+      "source": "澳洲移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-17T08:00:00Z",
+      "first_seen": "2026-12-26T17:44:03.910663Z",
+      "score": 7,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
+      "id": "7c4c9c6767bc2102",
+      "category": "investing",
+      "title": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga",
+      "summary": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? Benzinga",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUVBd3FFMW5FZHlzVjFWZWNiY3ZYUWNXbGNoZEdSMW1qY2xPZk9EWVVNaER6blhpOVFUS1JoS2IxQWFsNFlLUFduWk1iYVAwMHIwQWVqV1E1MnZlVmVMRzhPRWg4VUhmRWdtZDNDZmNfWmpvT18zY0dXMnNmMkRxTDUyX1hoUk15SktXb1B4LUdEZFlUa0Z1QnJrbjR2aWRPWGstVnJNMEZCOGxGRW1RWWYzUkdZdEptODY5U1c3OE1sc2dWUS1zZHZXdGt4Q2p6VEd3?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T17:30:05Z",
+      "first_seen": "2026-12-26T17:44:03.910663Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "151b67d0e9047376",
+      "category": "world",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-26T17:10:46Z",
+      "first_seen": "2026-12-25T18:49:00.628398Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "b195d17c50faabb8",
+      "category": "world",
+      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+      "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed th",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-26T15:00:25Z",
+      "first_seen": "2026-12-26T17:44:03.910663Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c5fe1b74fbb60b9d",
+      "category": "world",
+      "title": "中国经济确实很有韧性，尤其是中国居民 - 乌有之乡网刊",
+      "summary": "中国经济确实很有韧性，尤其是中国居民 乌有之乡网刊",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03RTd4SThUZ09xN1EyTUZYMlR2U2tKYjBSd2pxMjlibGNsZDg1MnZaMXBPRktfNGU0RmFpZWViaFVEM3hIdmlGOUgzSTlXVl8yTl8yWG8wMjBKUENveDN4T0N4aTlBMmNt?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T14:37:30Z",
+      "first_seen": "2026-12-26T17:44:03.910663Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "9a05223f5d48085b",
+      "category": "world",
+      "title": "世界发展越快，越需长远眼光 - 中国经济网",
+      "summary": "世界发展越快，越需长远眼光 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WTXBXU1dkUmxzbjI3NlgyNVhVYlptTmlqQ2c3NUVjbTBtUldISnQzSjZIbVVvbUc3SUpOcTd1MDJfT0VFUUd0ZkdCWmdXTktXRnNZQU43dGNXc3ZDRHk0WGpmdw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T14:07:00Z",
+      "first_seen": "2026-12-26T17:44:03.910663Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "88a7d5eb64927db1",
+      "category": "world",
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "summary": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorit",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-26T13:45:26Z",
+      "first_seen": "2026-12-26T17:44:03.910663Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "dbf991f6e4b9941f",
       "category": "world",
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -2145,91 +2247,6 @@
       "policy_status": null
     },
     {
-      "id": "11c11abafdce5368",
-      "category": "world",
-      "title": "中国人民银行：继续实施适度宽松的货币政策 - 新浪网",
-      "summary": "中国人民银行：继续实施适度宽松的货币政策 新浪网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDNHNnTnF5X2pGZndsX1o1SDhDbTZFek45WWg5NjVVa2I0MzZfajVwRVVsangyZGhYTnVYajhpRGtoZE0zMGRmWUsxcw?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T16:19:30Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "654caadd14ec1516",
-      "category": "world",
-      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-      "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelli",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-25T14:57:53Z",
-      "first_seen": "2026-12-25T18:49:00.628398Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "151b67d0e9047376",
-      "category": "world",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-25T14:55:53Z",
-      "first_seen": "2026-12-25T18:49:00.628398Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "21ad598ea224904e",
-      "category": "world",
-      "title": "中国证监会与央行等将谋划出台更多增量政策 - 中国新闻网",
-      "summary": "中国证监会与央行等将谋划出台更多增量政策 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tMEJzU0o4dTRZY2p4V3lHY3NJeWJHaHJKbms5SEdMRFUzYTFTaVBtZVpRVWtUNkpvVXl2b05Rc1B5SlllYTZZU3NVdlRBNmhnWlFoeEJmVGNnQ05NaS1TWDk5VUVKeFN1?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T14:10:20Z",
-      "first_seen": "2026-12-25T18:49:00.628398Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "0a5aa0f3968beb4e",
-      "category": "world",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tec",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-25T14:00:54Z",
-      "first_seen": "2026-12-25T18:49:00.628398Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "907946628d951714",
       "category": "immigration",
       "title": "登記或補領香港身份證| 入境事務處 - Immigration Department",
@@ -2242,6 +2259,23 @@
       "source_kind": "index",
       "published_at": "2026-12-25T09:11:27Z",
       "first_seen": "2026-12-26T12:54:53.914707Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
+      "id": "6f1c043e1e73e12f",
+      "category": "immigration",
+      "title": "入境事務處總部各辦事處 - Immigration Department",
+      "summary": "入境事務處總部各辦事處 Immigration Department",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkNFFYOUhKZUNHVnVleXlfTzd1WGFPNFBmeThnMzlnVnJtX3pDRmFQZ3ZGSE5uMjNzX0NzcC1uOFpZRmpqSTFkbEJ3SFUxT2VtV05ROWluY1M?oc=5",
+      "source": "香港入境事务处 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-24T08:00:00Z",
+      "first_seen": "2026-12-26T17:44:03.910663Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": "待核验"
@@ -2347,40 +2381,6 @@
       "score": 5,
       "ai_generated": false,
       "policy_status": "待核验"
-    },
-    {
-      "id": "6fb29a4bf698c3b3",
-      "category": "immigration",
-      "title": "Points calculator - Immigration and citizenship Website",
-      "summary": "Points calculator Immigration and citizenship Website",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHFKX0FZQUxMeDUxNW9FbDM0WU1xQmpTNTBOTVRsQ2kwU3V5QnR3UDZPOEx5eWhvd1NXdFRkRzhFMXZpY2pNc1dxM2VYaUsyUnJ1YVRjeEFKZHM1UWw3V2IyY1JGeVYtQUlldTVWcFdlMnBkb3lKdlBkeDdsT29xNVpwekdDV3ppUmlNWjJQVThZVHdXYlR2NlV3?oc=5",
-      "source": "澳洲移民官网 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T08:00:00Z",
-      "first_seen": "2026-12-25T06:07:06.625432Z",
-      "score": 3,
-      "ai_generated": false,
-      "policy_status": "待核验"
-    },
-    {
-      "id": "edc5874874586bbc",
-      "category": "immigration",
-      "title": "反非法勞工行動拘一百零三人（附圖） - Immigration Department",
-      "summary": "反非法勞工行動拘一百零三人（附圖） Immigration Department",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iMnVzRzRqWXY5SldaYmxVUm1nWmhvN25HRWNqTWZQOWJwNUY5MXFBY2FjM3hSMktlckEtN0RnbEM0QTlaTy1EUk03ZkNhRjZwY1ZoaHlRNEhraFdDTUEwd29NWGF4Y2dnN0s0SkZtTQ?oc=5",
-      "source": "香港入境事务处 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-12-18T08:00:00Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 3,
-      "ai_generated": false,
-      "policy_status": "待核验"
     }
   ],
   "digests": {
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 27
+        "items": 28
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "name": "CoinDesk",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 18
+        "items": 19
       },
       {
         "name": "MIT Technology Review",
@@ -2519,25 +2519,25 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 26
+        "items": 27
       },
       {
         "name": "The Guardian World",
         "category": "world",
         "ok": true,
-        "items": 33
+        "items": 34
       },
       {
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 20
+        "items": 22
       },
       {
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 4
+        "items": 3
       }
     ]
   }
