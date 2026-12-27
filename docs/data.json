@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:06:05.001208Z",
+  "generated_at": "2026-12-27T18:07:22.469617Z",
   "is_demo": false,
   "items": [
     {
@@ -122,23 +122,6 @@
       "policy_status": null
     },
     {
-      "id": "a9562e3ead3cc683",
-      "category": "world",
-      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to it",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-22T15:00:06Z",
-      "first_seen": "2026-12-22T19:26:52.793827Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "93c4d2c5cd695f85",
       "category": "tech",
       "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
@@ -253,6 +236,23 @@
       "source_kind": "index",
       "published_at": "2026-12-27T12:20:14Z",
       "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "acd902f271f8f233",
+      "category": "tech",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 114 # Comments: 57",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News 热门",
+      "source_kind": "community",
+      "published_at": "2026-12-27T04:46:00Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -853,23 +853,6 @@
       "policy_status": null
     },
     {
-      "id": "83fd01a0f28b1cde",
-      "category": "tech",
-      "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
-      "summary": "arXiv:2612.35887v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used for recursive self-improvement, in which they generate and implement research ideas intended to advance their own capabilities. With finite c",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.35887",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-23T05:00:00Z",
-      "first_seen": "2026-12-23T13:39:12.894780Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "a008fbe848ffa831",
       "category": "investing",
       "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus - Yahoo Finance",
@@ -938,23 +921,6 @@
       "policy_status": null
     },
     {
-      "id": "ce6071f39bf7785e",
-      "category": "world",
-      "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知 - 每日经济新闻",
-      "summary": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知 每日经济新闻",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdVo2YzFSdUtrQWV6bk5VSzhiRFBTUWozV3FuY19ISUVWeWRLTE8xUmNqNnVQNUtwSlZuWE1xYzV5d2EyMTZiM2tOV3ZUVm1UN09NWThIbV9ta2ctWEJnUXRsVVFoQQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T15:09:00Z",
-      "first_seen": "2026-12-22T23:15:49.791475Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "cf8822440c4a4c1a",
       "category": "immigration",
       "title": "Changes to Working Holiday Maker visa application rules (subclasses 417 and 462) - Immigration and citizenship Website",
@@ -1018,40 +984,6 @@
       "source_kind": "media",
       "published_at": "2026-12-21T10:08:20Z",
       "first_seen": "2026-12-21T15:01:32.714713Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "03398f304025c44d",
-      "category": "investing",
-      "title": "Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom - Bitcoin News",
-      "summary": "Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom Bitcoin News",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUZ4UkpabzhGUmd1a3lWdzVOZE1zSGl3WW5ZWVlnTHZSMTc0MWxwNEVDMFMzYVlSUTFiMV9nVkhKcVMtSVNUM01pMVctVFd1VmJNQ0Vma3VwNG10UjJsaTRHTldSVWpnVHF3Qy1jcldnRjBGM0FQVlFWbXJtcy12U054WDFQMFZfODBBMFdZcVlBRDJMMmkycldLalpIZWc0T3FV?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-20T15:44:05Z",
-      "first_seen": "2026-12-20T17:24:17.124722Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "27a55baedd59c814",
-      "category": "investing",
-      "title": "I Own SCHD. Here's the Underrated ETF I Just Bought to Complement It. - Nasdaq",
-      "summary": "I Own SCHD. Here's the Underrated ETF I Just Bought to Complement It. Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUhxdlZ6THVnSlNqdmVKSHRuMDEzb3dYWGZCOTRmSlZZa2NTS0NrcjhZVmpJLTZMMDJZRVcyU3VPUmZ2QzdJbU41M2tLNWxKSTFCel9NM1dUaWluUGQ0eHRjTlNTdXBUMEQ1alhob2IxdmZNRU9OR0hwTUJYc3M1NXM4d0hSNTc0YVdrUXhyNmx1NDBzOXc?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-20T15:23:00Z",
-      "first_seen": "2026-12-20T17:24:17.124722Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1159,6 +1091,57 @@
       "policy_status": "待核验"
     },
     {
+      "id": "8ae5fcfaad7c3da1",
+      "category": "world",
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T15:25:24Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "bf29647c41f7d72b",
+      "category": "investing",
+      "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500 - Yahoo Finance",
+      "summary": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500 Yahoo Finance",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSmpnVE1lMFV4al9WbUY1ektkc1pZa0lXTFF6QklCQ3FCNFd5bHc4Q1U3VHpwNVk4OWtMQWZ3NTljUThtZFF3WGNGUElsYWlFQ0pyMUlsSjNOb1VKdXFxN05jdzQzZ01QbHplbWJyX2xTUnE3d1JfN1J1MnVRUHo1OUNRNDlnbDk1RDNvX1pldDR1eHpRaXpSRlVxcDhMZG04?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T15:07:00Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "51431b06c3d41d73",
+      "category": "investing",
+      "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 - Nasdaq",
+      "summary": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHJIUjN3M0FRLVUtOHVuQWkzbkxfWGpBZjhuc05SdlptdnZNdlVkTXpNUS02TTRDcE9RNGNEamw5SF9MSWc3RnFjblE1VzJTMFg0Zy1IRWJCY01GZ2xtRWVpRkVVYkVsNmV3RllLYzBiaDdGekhuZVc0UjFObjM4MDZVZVExUQ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T10:45:00Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "f49508a2da7f6e68",
       "category": "immigration",
       "title": "- Immigration New Zealand",
@@ -1174,6 +1157,23 @@
       "score": 8,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "5c2fb013686cc6ea",
+      "category": "investing",
+      "title": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income - Nasdaq",
+      "summary": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlJTOE1UQVpmbmc2N1lrb3E0NmFFYlhSaVZtSWxkLWIyemVlRmM2LVc2eXdMeGFQZHZBR1U3c2ZJS3pNNmwzc1IySkVwbGZ3UHpmR1RXSDNoMmdLdzhjWW5tNU42Q2lITzcxdl9LT1FOcnl2cFNYV2xyUmR1N0tyM1VsTXBkLU9hcEJZM2I1MVpSZmpYY2ZXT3FETzYwYmp2LUlFR1FqMA?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T10:04:00Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "a6a08a6d8bd75c0f",
@@ -1273,6 +1273,23 @@
       "source_kind": "index",
       "published_at": "2026-12-26T22:35:00Z",
       "first_seen": "2026-12-27T05:50:18.054216Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "40de07f9ce4f5656",
+      "category": "investing",
+      "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In. - Nasdaq",
+      "summary": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In. Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWZ2eFVYMU9CLTRLOHRjYzFWTzNZVVNBeUN5VzY0aUNSWUE2LWVoUlRhTkwzRUtycUJSbEllVGE3N0phZnpVcENZVXlWZFZoSEZNZVNqelUza0hwRG95YUZyenp6dG1GRlJSLXY0NGlPUERQVzdjMjNHdDI4T0N6MHllRmEzTVhwODRSZWtMaEpuUWFLUkE?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T20:05:00Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
       "score": 8,
       "ai_generated": false,
       "policy_status": null
@@ -1465,40 +1482,6 @@
       "policy_status": null
     },
     {
-      "id": "ee6d5314072e4962",
-      "category": "investing",
-      "title": "Should You Invest in the Invesco S&P SmallCap Energy ETF (PSCE)? - Yahoo Finance",
-      "summary": "Should You Invest in the Invesco S&P SmallCap Energy ETF (PSCE)? Yahoo Finance",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTdMaXJOMi1aRGxnWVN4RnVzcjl3V0V4Sk1qVFpOY19CQWNYVWlBNmxtX3pKaVl5ZHhUSFNSUE9qSzREc2FXUm5kY215d3JHNmFkdHM0S1ljV0IzTnhFcEVWSHRwWmZEYnhpNERtV0UtcGVlLVRjVHY0cVd1elVUb1ZZSkpiT0daUHdTei0zSUVGWU1mR3cyZzFJdU1kUQ?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T10:20:02Z",
-      "first_seen": "2026-12-25T13:38:16.515217Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6a170475936dd2af",
-      "category": "investing",
-      "title": "Should You Invest in the Invesco Energy Exploration & Production ETF (PXE)? - Nasdaq",
-      "summary": "Should You Invest in the Invesco Energy Exploration & Production ETF (PXE)? Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDNpTlNySGk0MDVucHdyZ2cwdURHX2FPd25ZeDYzWjRCa25zaGJIbk01WkhnazQ0a1g2WWtCOUpBY2htQXlJcU5BVXRUQUpxY0p4WXBNOWZTem5fdFdPeGZIb1A1SnZrVzk3X3NyRGhtYWJ4TWRMRnBaNVNMM1Y0bWNKR2VlalN3UzlmM1pSUTBXajFibnFkclZaSQ?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-25T10:20:00Z",
-      "first_seen": "2026-12-25T18:49:00.628398Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "46d73c7ec3408882",
       "category": "world",
       "title": "US and China agree to extend trade truce by six months",
@@ -1595,57 +1578,6 @@
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-22T22:17:00Z",
-      "first_seen": "2026-12-22T23:15:49.791475Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "f66ae70404a648f5",
-      "category": "world",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-22T17:11:51Z",
-      "first_seen": "2026-12-22T19:26:52.793827Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1ee2b4c97a5c567d",
-      "category": "world",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-22T14:38:28Z",
-      "first_seen": "2026-12-22T00:46:10.585862Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "1b0e4ba4ada8ae95",
-      "category": "world",
-      "title": "中国信通院政策与经济研究所肖荣美： 推动先进制造业“做大总量”和“做优价值” - 搜狐网",
-      "summary": "中国信通院政策与经济研究所肖荣美： 推动先进制造业“做大总量”和“做优价值” 搜狐网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2ZkX0h0eUhOeThHemFhSXhyVTdSMXdhNUZHaDYtQktfdDhaQ2FMd3BZQzIyckMwa2x4U2VNczlJTGZQTm9LOUt6T1ZtSjBOakZiclhWOTU0eFVzVVkyNV9TdF9ZSUdRTFkyTHBHQmlDbHJEeEdUb3hXQWU5My1Kb0hTRFgyeVEwbGpQNg?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T14:33:17Z",
       "first_seen": "2026-12-22T23:15:49.791475Z",
       "score": 8,
       "ai_generated": false,
@@ -1873,6 +1805,74 @@
       "policy_status": "待核验"
     },
     {
+      "id": "996c451a48ad641d",
+      "category": "world",
+      "title": "我们的2026：两个字读懂中国经济 - 央视网",
+      "summary": "我们的2026：两个字读懂中国经济 央视网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zd1ZhNUR2Y1ZNXzBUX01UZUwtT0dCbHhGTFVGNU5FVF85S3BVdkw1NXlnakJYazJLS0h0dVBRZW5YZ2hUZzNhUFhISGY3bTRhR25mTm1XcFRCeXdsVVhQY1Vhd05MZlAwRExGR1BubFY1elhYVU1JbVNVcw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T14:18:00Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c432fd0ca6663f7d",
+      "category": "world",
+      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+      "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begi",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T14:00:56Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "efefa9632cf42db0",
+      "category": "world",
+      "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行 - 中国新闻网",
+      "summary": "（年终特稿）投资中国共享机遇 侨界与中国经济同行 中国新闻网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CbWx1MkVaSmY2V29zZ0lBR2F3b3NWcFMwNzlEUmRLdVU5UTBQcFNMVnZDT3BiX2hOYjZiQUhrLWJ0RF9Mal94cm1UaDVTOUtHaVNfOXRNZTFXT2pzOUMweUxQS1lITzNh?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T13:38:13Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "e66abc7ad126ee6a",
+      "category": "world",
+      "title": "稳增长 创新高！一组数据看中国经济强劲韧性和底气 - 新浪财经",
+      "summary": "稳增长 创新高！一组数据看中国经济强劲韧性和底气 新浪财经",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBodHNsZFp5YWE3ak84TUJwSy1zT3dsSjU1R1QxNUYxbFVIQi00Y2VLUEZVcXd0b0pRX1V1dTVGUGhDeTd4ZDJYU00yMzRnckZyVjhJcC1OeEgzNWdfbzZOekxSYkIxaDloR1NDTFhWbkhyUQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T12:50:20Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "8abadba118ac87ed",
       "category": "world",
       "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -1936,6 +1936,23 @@
       "source_kind": "index",
       "published_at": "2026-12-27T08:15:39Z",
       "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "f5212fcafaa68b2a",
+      "category": "world",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T07:58:57Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2009,18 +2026,18 @@
       "policy_status": null
     },
     {
-      "id": "8047e4b8927e64a4",
+      "id": "49c8d59f1a5ea37c",
       "category": "world",
-      "title": "稳增长 创新高！一组数据看中国经济强劲韧性和底气 - 浙江在线",
-      "summary": "稳增长 创新高！一组数据看中国经济强劲韧性和底气 浙江在线",
+      "title": "2026中国经济回眸｜巩固“稳”的基础 - 京报网",
+      "summary": "2026中国经济回眸｜巩固“稳”的基础 京报网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lVGZocVE1Q1ZuVWZNbnhGQm5RYkFnRWFrdjRxajdrNlhWQUE0bnJ6VnVINjVWWm9zS1laTERhbHEzREV4VGZsejVSa2VmcWgyTEhxYlZvN1FEVWFBVEVhQ01WZWV5OU44YTVV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpTWt5RWZQZDFONkp2WFhjV1FwcWtQV3Zkd2lmRW9Ba2NURExuOGJuUkpGUTJJckpNVjgyQVREOVhDZUllSVpCVmhQLVhSek53NGpDcjJvcEVNVEViUGc?oc=5",
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2026-12-27T03:26:40Z",
-      "first_seen": "2026-12-27T05:50:18.054216Z",
+      "published_at": "2026-12-27T03:24:51Z",
+      "first_seen": "2026-12-27T18:07:22.469617Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2230,23 +2247,6 @@
       "policy_status": null
     },
     {
-      "id": "3ae279782a721e14",
-      "category": "world",
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communis",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-26T11:00:21Z",
-      "first_seen": "2026-12-26T12:54:53.914707Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "907946628d951714",
       "category": "immigration",
       "title": "登記或補領香港身份證| 入境事務處 - Immigration Department",
@@ -2385,10 +2385,10 @@
   ],
   "digests": {
     "world": [
-      "a9562e3ead3cc683",
       "90aff02431b9b9a7",
-      "ce6071f39bf7785e",
-      "09781ebd3ef45923"
+      "8ae5fcfaad7c3da1",
+      "09781ebd3ef45923",
+      "46d73c7ec3408882"
     ],
     "tech": [
       "f2b65fbecfc28dc2",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 18,
-    "failed": 2,
+    "ok": 19,
+    "failed": 1,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 27
+        "items": 19
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 13
+        "items": 14
       },
       {
         "name": "CoinDesk",
@@ -2469,9 +2469,8 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": false,
-        "items": 0,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
+        "ok": true,
+        "items": 35
       },
       {
         "name": "美国美联储官方公告",
@@ -2495,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 16
+        "items": 18
       },
       {
         "name": "MIT Technology Review",
@@ -2520,7 +2519,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 33
+        "items": 24
       },
       {
         "name": "The Guardian World",
@@ -2532,7 +2531,7 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 17
+        "items": 18
       },
       {
         "name": "国际要闻 · Google 新闻索引",
