@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:50:18.054216Z",
+  "generated_at": "2026-12-27T13:06:05.001208Z",
   "is_demo": false,
   "items": [
     {
@@ -52,6 +52,23 @@
       "score": 14,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "76d00e96e0aee611",
+      "category": "tech",
+      "title": "Microsoft researchers propose Boundary, a system that checks AI agent permissions outside the model - Crypto Briefing",
+      "summary": "Microsoft researchers propose Boundary, a system that checks AI agent permissions outside the model Crypto Briefing",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByZmdHSElCUlIxWDNLOTRhdUdpNzFCZEhZaFNFb1U0NTVya0hFZmVMNlhkUVF6eTNFb2dQX1BidUV3MXlyTlNVcUhfa0t0czNQM2pETVFRS0JLeVVsY3E4djRCcmhsSGFEbXRYWHZncTc2bTJOWEVBWWNLanBHdw?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T08:36:46Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "b431ea497743c593",
@@ -222,6 +239,23 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "802bbbb37563d31f",
+      "category": "tech",
+      "title": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - The Globe and Mail",
+      "summary": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? The Globe and Mail",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORUF6S2htNjZOeTdhcU42TDNDTkc4aFR2R1NzNTR5UWQybE9VdzZFOUFFd2tMcVNQSmczQVZJeFcwSWhTYkp0UmtxVGVhTUtYSWx0SV9ybnBCT19UODFNX3pjTWlKV09RRGo1b1ozX1Zza2FvVjBhNlZNSTkyNl93RUxLZHdKaGlrajlNWVVJbjVCS2N6LW1zaEVNLXhPUXI2SXg4NDI3V3VEWEdEQTYzcGc0OVhIQzByaTIwbWVvc0JzMVZJSU5Kb29DNGVTSmhNdF9pMl83MnFfNmZ3ZGF1SXhtbWx6cGFwVkUwYWhxZnZmbkRqTWdRVWhDTVZJRHk5?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T12:20:14Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "77bddb1171350876",
@@ -836,40 +870,6 @@
       "policy_status": null
     },
     {
-      "id": "8f0c787b04d5587d",
-      "category": "tech",
-      "title": "Social Deduction Games for LLM Social Skills Improvement",
-      "summary": "arXiv:2612.36107v1 Announce Type: new Abstract: Large language models are increasingly deployed as interactive agents, yet their social ability remains limited: they tend to be overly compliant and struggle with strategic interaction such a",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.36107",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-23T05:00:00Z",
-      "first_seen": "2026-12-23T13:39:12.894780Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ee8df05020da14cf",
-      "category": "tech",
-      "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
-      "summary": "arXiv:2612.36110v1 Announce Type: new Abstract: Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and infe",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://arxiv.org/abs/2612.36110",
-      "source": "arXiv AI 论文",
-      "source_kind": "research",
-      "published_at": "2026-12-23T05:00:00Z",
-      "first_seen": "2026-12-23T13:39:12.894780Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "a008fbe848ffa831",
       "category": "investing",
       "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus - Yahoo Finance",
@@ -950,23 +950,6 @@
       "source_kind": "index",
       "published_at": "2026-12-22T15:09:00Z",
       "first_seen": "2026-12-22T23:15:49.791475Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8293fc57567ccbf6",
-      "category": "world",
-      "title": "第八届中国金融学术与政策论坛（2026）成功举办 - 对外经济贸易大学新闻网",
-      "summary": "第八届中国金融学术与政策论坛（2026）成功举办 对外经济贸易大学新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41RnhTaVhjMExoYlpHWDkyV0czdXRmeGxPLXNlc3FlUmFza211bTRxZDZRY29SZGl4Tk5uZTh5WGdDbmM5bEltQXZZVmh3Q2pWV2pvZHdLcHY?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T10:37:48Z",
-      "first_seen": "2026-12-22T19:26:52.793827Z",
       "score": 10,
       "ai_generated": false,
       "policy_status": null
@@ -1176,6 +1159,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "f49508a2da7f6e68",
+      "category": "immigration",
+      "title": "- Immigration New Zealand",
+      "summary": "Immigration New Zealand",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWVMWjlnUjlTZWJQa0FUbkF6SFpza3h1M2Z0bUI3bXo5cklITi1VQ0VPRHJ5SWZCUXozdlBJQjFFMFVFaUNYQ0JreTR1SUNCelhtdDF0THhRWlAxMUV1U24tSlcxMzdvVjYyN3ZqUHg2NHhYRzZFV29TT1VrQUVOT0VjbllsZGF1Qk9QRUNIU0Y3VDR6OXAteHR3Y1JTdzI5QlJVdm1nTXF1bTgwWlVRb1pIZ1gybE9CSkdBTXQyVldzZVpKVU5xcC14cFVSUQ?oc=5",
+      "source": "新西兰移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T10:16:09Z",
+      "first_seen": "2026-10-11T15:33:23.847567Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
       "id": "a6a08a6d8bd75c0f",
       "category": "investing",
       "title": "VFLO: Index FCF Yield ETF, Cheap Valuation, Strong Performance, And Momentum (NASDAQ:VFLO) - Seeking Alpha",
@@ -1276,23 +1276,6 @@
       "score": 8,
       "ai_generated": false,
       "policy_status": null
-    },
-    {
-      "id": "f49508a2da7f6e68",
-      "category": "immigration",
-      "title": "- Immigration New Zealand",
-      "summary": "Immigration New Zealand",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWVMWjlnUjlTZWJQa0FUbkF6SFpza3h1M2Z0bUI3bXo5cklITi1VQ0VPRHJ5SWZCUXozdlBJQjFFMFVFaUNYQ0JreTR1SUNCelhtdDF0THhRWlAxMUV1U24tSlcxMzdvVjYyN3ZqUHg2NHhYRzZFV29TT1VrQUVOT0VjbllsZGF1Qk9QRUNIU0Y3VDR6OXAteHR3Y1JTdzI5QlJVdm1nTXF1bTgwWlVRb1pIZ1gybE9CSkdBTXQyVldzZVpKVU5xcC14cFVSUQ?oc=5",
-      "source": "新西兰移民官网 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-12-26T22:14:25Z",
-      "first_seen": "2026-10-11T15:33:23.847567Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": "待核验"
     },
     {
       "id": "1199a63ce83c76e4",
@@ -1669,23 +1652,6 @@
       "policy_status": null
     },
     {
-      "id": "a1fe49791af80c54",
-      "category": "world",
-      "title": "中国信息通信研究院政策与经济研究所‌韦柳融：完善未来产业全链条培育体系 - 人工智能",
-      "summary": "中国信息通信研究院政策与经济研究所‌韦柳融：完善未来产业全链条培育体系 人工智能",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OTEZjdzE1Rjg0NnpHYmZqMV9raFFVSlhacUluaEVlVWtkcUdEcko1TGQ5cnhmSVZiR1ZZckhNaURfYkNYLTNiTE9rUzZfblM0b3c?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-22T08:02:00Z",
-      "first_seen": "2026-12-22T13:54:44.531024Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "80e5f851a402f14e",
       "category": "immigration",
       "title": "Immigration and citizenship - Department of Home Affairs - Immigration and citizenship Website",
@@ -1873,6 +1839,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "26e3196af734a68a",
+      "category": "immigration",
+      "title": "Subclass 491 Skilled Work Regional (Provisional) visa - Main applicant - Immigration and citizenship Website",
+      "summary": "Subclass 491 Skilled Work Regional (Provisional) visa - Main applicant Immigration and citizenship Website",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEI4Q01mOThZbU9Ka0Z0SXhsWG00VVpTOHNnSnVKRHRoeFRCTnkzSE9Cd25ZSlVnaVNBbTBrRGJtdURpY0hnNFRpVTBBelNueUZjWVAyaklKVnhqUk1TTkxMLWFIV1Vrc3djVndkS0otRUw2aUMtVjVVc2gtcHE4Q3RiTktUeGhVamNmLUxsNmkyYXN6NThtb25hSi15WVRzOUNPNThMWHBhamEyRzlPUmNxaGlmZw?oc=5",
+      "source": "澳洲移民官网 · Google 索引",
+      "source_kind": "index",
+      "published_at": "2026-12-17T08:00:00Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 7,
+      "ai_generated": false,
+      "policy_status": "待核验"
+    },
+    {
       "id": "5591ac07c86fdd1b",
       "category": "immigration",
       "title": "Subclass 190 Skilled Nominated visa - Immigration and citizenship Website",
@@ -1888,6 +1871,125 @@
       "score": 7,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "8abadba118ac87ed",
+      "category": "world",
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, s",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T12:44:01Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "dbf991f6e4b9941f",
+      "category": "world",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayels",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T11:27:19Z",
+      "first_seen": "2026-12-26T12:54:53.914707Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "836ed3c6ec27a5c3",
+      "category": "world",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T09:18:03Z",
+      "first_seen": "2026-12-26T21:59:40.382923Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "45b70ca7bc5e0c34",
+      "category": "world",
+      "title": "全球媒体聚焦 | 中国零关税政策为最不发达国家拓展出口新空间 - 中国日报网",
+      "summary": "全球媒体聚焦 | 中国零关税政策为最不发达国家拓展出口新空间 中国日报网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TR1lObnIyMkFCZW0xamJfLWZ0VTJnWHVjMnhiREdDSzVsNGw5VEljYjNSM3JzRHFTRG5MSkE5QVlZNjZRdXVhRlp6UER0WW9FN2EzX0FZZHhxNjdienZaRmtGdlU5blF0bUZLYzRnYUR0M29fS0J3ekR5QQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T08:15:39Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "05c4fa635a712968",
+      "category": "world",
+      "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃 - 央视网",
+      "summary": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃 央视网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15UWo1dXlIMmJiZlNORU5GclFhMXhRTzN6Y1UyX2hHWFQ3Zi1lZGxCT0VwX2FvZ3ZETTcyNVVyaGY5ZDdMUjJpYnN1aElVNFhzdk1sQUVJei1EX1RLNVlIZkNKNmlTWmNqV2F4MEJnQU5OOXhEM2ZGeg?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T07:38:14Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "123bb48366d639dd",
+      "category": "world",
+      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exi",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T07:15:17Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "1fefefc8fd97cd11",
+      "category": "world",
+      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+      "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead t",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-27T06:00:43Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "e351fd0bf641fcf5",
@@ -1958,18 +2060,52 @@
       "policy_status": null
     },
     {
-      "id": "836ed3c6ec27a5c3",
+      "id": "b813e8495ae261c3",
       "category": "world",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "title": "高端访谈丨国际农发基金总裁：中国8亿人脱贫 离不开有力政策支持 - 光明网",
+      "summary": "高端访谈丨国际农发基金总裁：中国8亿人脱贫 离不开有力政策支持 光明网",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_kind": "media",
-      "published_at": "2026-12-26T23:03:13Z",
-      "first_seen": "2026-12-26T21:59:40.382923Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMTmV0QkR5UVRXLXhSc1VRRVpndjRKbFFndEE0UUJ3YzRPU0l0VmZYLU5aWXNaNDZkLUc2eWFqcEYxaU5idlBNNjc4VE42TmpUb2VBbFhPR1dVdENOM29qTUdn?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-27T01:25:11Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "95136373b78397a1",
+      "category": "world",
+      "title": "古卷新展见意趣 - 中国经济网",
+      "summary": "古卷新展见意趣 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NYkxTd0dWVlVtcVNVRjZNUWg2cHcyNTV2cEswMUl3bzB2RHFhdjZPcDVSeHJwYnplb2VLaVpPVlV6Tm9GNTVtdVEzZjIwTVlMVHp2LWkyZUNNR19uS1Z1d2JCdVpSTVctWVkxTWZmSQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T22:30:00Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "807cff2885592aad",
+      "category": "world",
+      "title": "精细服务为冰雪消费加温 - 中国经济网",
+      "summary": "精细服务为冰雪消费加温 中国经济网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UMTlTU0V6VE1Qa3dsUlVzQ1hnSjduN1JoY1VMS2ZFVWZ3dnFVOWQ1YU0yLVh3V1ZXTmNRMkJMVmwxTHBxclFya0lUa19FZ0RkX2dYazRER3pnMmd2dllkZVZOM21rZmUyczB4dXJhMA?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-26T22:20:00Z",
+      "first_seen": "2026-12-27T13:06:05.001208Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2094,23 +2230,6 @@
       "policy_status": null
     },
     {
-      "id": "dbf991f6e4b9941f",
-      "category": "world",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayels",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-26T12:00:22Z",
-      "first_seen": "2026-12-26T12:54:53.914707Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "3ae279782a721e14",
       "category": "world",
       "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
@@ -2122,108 +2241,6 @@
       "source": "The Guardian World",
       "source_kind": "media",
       "published_at": "2026-12-26T11:00:21Z",
-      "first_seen": "2026-12-26T12:54:53.914707Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6389b7c951fab436",
-      "category": "world",
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-26T10:00:18Z",
-      "first_seen": "2026-12-26T12:54:53.914707Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "ba3e421689da6e9c",
-      "category": "world",
-      "title": "财政金融协同 政策落地助力中小民企扩产增资 - 中国新闻网",
-      "summary": "财政金融协同 政策落地助力中小民企扩产增资 中国新闻网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zb2ZhU1AyQUpTWUZYdDk4c0JCZ2tETlVLVzYxWFVzZ3RLQzRpNWp0NllIb3hYT0VjNEU0cW5mOVNsaXhBMWp3MEFlajU4Q0hWQkZpTlk2MS1nYlM5YmlwcTVfbm1Idms2?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-26T08:23:49Z",
-      "first_seen": "2026-12-26T21:59:40.382923Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6795f32abb823211",
-      "category": "world",
-      "title": "Western public opinion towards AI defined by distrust, survey finds",
-      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it ",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-26T08:08:11Z",
-      "first_seen": "2026-12-26T12:54:53.914707Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "777ca312e3c7e57d",
-      "category": "world",
-      "title": "中国经济面面观丨新政落地：如何释放住房消费需求？ - 新华网",
-      "summary": "中国经济面面观丨新政落地：如何释放住房消费需求？ 新华网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWc2a1lvYkhDeXJxNkc5aE5MYnpzU3hXNGV1TklUVW9RaEgtd2tXTmkzQlpjc0hJajJjQVhiLUN4c2ZOUEFzRERpQ0FvQzdWbG5WNmpCMG5INVlnUjlORU5SV1FaN1hOU1l1ZlZCS3ZUYXRRZ2FMaTVwa1J0akxsdTdR?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-26T08:04:39Z",
-      "first_seen": "2026-12-27T05:50:18.054216Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "8a2f18fbdbb1c722",
-      "category": "world",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "source": "The Guardian World",
-      "source_kind": "media",
-      "published_at": "2026-12-26T05:27:33Z",
-      "first_seen": "2026-12-26T05:57:34.744336Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "544bedf0f916fc4f",
-      "category": "world",
-      "title": "中国经济第六轮新旧动能转换，已经开始 - 搜狐网",
-      "summary": "中国经济第六轮新旧动能转换，已经开始 搜狐网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUgtV3dUQWZ0R0JkSHRIbTAzMzFLSS1zY1BGSmhLdC0yRXlWWThOTHhPRDlQdW5jMWI5LUlwZTVZTUJtN3FCR2h4YlpoVVBsYU9uRF9nTWpMUHRRM0NMbXpjdU9SQzctT0xKN3ZPT1V5RGtpM1BOUDlkQ0ZXRlpScS1qVXJtejRn?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-26T04:35:00Z",
       "first_seen": "2026-12-26T12:54:53.914707Z",
       "score": 6,
       "ai_generated": false,
@@ -2364,23 +2381,6 @@
       "score": 6,
       "ai_generated": false,
       "policy_status": "待核验"
-    },
-    {
-      "id": "50f806dd964e9103",
-      "category": "immigration",
-      "title": "New registration and invitation process for second and third WHMs - Immigration and citizenship Website",
-      "summary": "New registration and invitation process for second and third WHMs Immigration and citizenship Website",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlZLOWJDTldrWWcxVV9BZUtjb3c1RGJidFhMS0dnclNtNy14alhQR2JkZENvMTdNLXFDbjE3VFUxXzg0a2h5RXZCY0l6T2xhU1lvSmJXa3MtWWtQOU5VcHQxbGVzWTBIQWtPTV9JNmhfM0s2WkQ3Q3BlY21NRkNMekZkR19hMG9CWTFid3UwSHMtcXloZGNLLTlpQjZJTFktdHBGYnRwOW5NMnBCY3dBS1JBb0J2SWswaUtjMHJMdWVTd0RNZ2EyNExySTc?oc=5",
-      "source": "澳洲移民官网 · Google 索引",
-      "source_kind": "index",
-      "published_at": "2026-12-23T08:00:00Z",
-      "first_seen": "2026-12-24T23:02:33.861321Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": "待核验"
     }
   ],
   "digests": {
@@ -2388,13 +2388,13 @@
       "a9562e3ead3cc683",
       "90aff02431b9b9a7",
       "ce6071f39bf7785e",
-      "8293fc57567ccbf6"
+      "09781ebd3ef45923"
     ],
     "tech": [
       "f2b65fbecfc28dc2",
+      "76d00e96e0aee611",
       "66fb885415ac44e2",
-      "93c4d2c5cd695f85",
-      "81c03eea7a994984"
+      "93c4d2c5cd695f85"
     ],
     "immigration": [
       "bf80ecedea996d4d",
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 19,
-    "failed": 1,
+    "ok": 18,
+    "failed": 2,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 5
+        "items": 27
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2469,8 +2469,9 @@
       {
         "name": "纳指与标普 · Google 新闻索引",
         "category": "investing",
-        "ok": true,
-        "items": 35
+        "ok": false,
+        "items": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq%20OR%20S%26P%20500%20OR%20ETF%20when%3A3d&hl=zh-CN&gl=US&ceid=US:zh-Han"
       },
       {
         "name": "美国美联储官方公告",
@@ -2494,7 +2495,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 13
+        "items": 16
       },
       {
         "name": "MIT Technology Review",
@@ -2519,7 +2520,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 31
+        "items": 33
       },
       {
         "name": "The Guardian World",
@@ -2537,7 +2538,7 @@
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 2
+        "items": 1
       }
     ]
   }
