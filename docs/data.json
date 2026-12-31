@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:58:04.163986Z",
+  "generated_at": "2026-12-31T23:41:56.781745Z",
   "is_demo": false,
   "items": [
     {
@@ -35,6 +35,23 @@
       "score": 14,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "f98e7f950aeffa0b",
+      "category": "world",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_kind": "media",
+      "published_at": "2026-12-31T23:26:28Z",
+      "first_seen": "2026-12-31T23:41:56.781745Z",
+      "score": 12,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "b431ea497743c593",
@@ -122,23 +139,6 @@
       "policy_status": null
     },
     {
-      "id": "66fb885415ac44e2",
-      "category": "tech",
-      "title": "AI semiconductor modeled on hippocampus learns and navigates directly on-chip - DongA Science",
-      "summary": "AI semiconductor modeled on hippocampus learns and navigates directly on-chip DongA Science",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nWXRZdjNHUy1kUnNtNVpSeE9UT2JCOFBmck51eE9jMGJlR2ZlUF9kSWtFdlZkUzUxWGc2cDlIeWRBLXRpUnhFc0Z3R0IydUd2WTVPeA?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-24T23:00:00Z",
-      "first_seen": "2026-12-25T06:07:06.625432Z",
-      "score": 12,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "2cb52d3056a787b3",
       "category": "immigration",
       "title": "Upcoming changes to Working Holiday Maker visa application rules - Immigration and citizenship Website",
@@ -188,6 +188,57 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "8020f86b46e27ef9",
+      "category": "world",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "source": "The Guardian World",
+      "source_kind": "media",
+      "published_at": "2026-12-31T23:20:27Z",
+      "first_seen": "2026-12-31T23:41:56.781745Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "6a100b341411cff4",
+      "category": "investing",
+      "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - Nasdaq",
+      "summary": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmtib2ZsTE9LM3o4YWNmZXNtd2JTMDdaSG02em9wWTlsMHRZVnI3cnJ3cnFGNEJaZU52UEFWLVZfTDQ4SEduTkRXM0pwTWIzNzNBV3V3XzQwaW1SRlNUaGg2MGs4WjZTOWdodHVNdzkxbk5KQ2JOR21nc0Q5WG5TZURKNTlhRC1SS1NQSERSa0lUMFY0c1NzQnRPd19LYnRvaWk3YlpLSmZSWmhid1JFbjBlajcwLUU?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-31T22:14:00Z",
+      "first_seen": "2026-12-31T23:41:56.781745Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "c93255c0a8b5c3a7",
+      "category": "tech",
+      "title": "AI agent security: how Google DeepMind's oversight agent checks actions before they run - ChipIn",
+      "summary": "AI agent security: how Google DeepMind's oversight agent checks actions before they run ChipIn",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55RVp3enlvOWYxOTF5QUZneERIY3lkazNtY1ROTFZNRG9wbWgzeW9FWXVJV3ZvMTN1Vzl5U3kwdnZFMFdMVjZvOGxFQlJWMWtNcEdN?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-31T15:15:04Z",
+      "first_seen": "2026-12-31T23:41:56.781745Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "14b0908075539d7f",
@@ -1142,23 +1193,6 @@
       "policy_status": null
     },
     {
-      "id": "89f6a8d7df9cbb16",
-      "category": "tech",
-      "title": "OpenAI resumes use of experimental model that organized AI agent wedding - SiliconANGLE",
-      "summary": "OpenAI resumes use of experimental model that organized AI agent wedding SiliconANGLE",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclhBX244RXZDMXFrSWltVGhudnVKWFBFOWlYbl9wb3VvdHNYWU9OZU9TZmlRb2lrOXIzSXU2MDFSTUVuQzFYN2RZV0hVSW83YURJdXNOdGtVeEo1ZHVkNGUxc2h5bmhfMjFNM0ZHY21pVm10c1VVUUhJd0F6dl9JQl90Vy13ZHRCSVlrODIyZkM1QU5TNUh6cVRjNTk0eGZMd2RGQmtKR3c5U1BvV1E?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-24T21:09:00Z",
-      "first_seen": "2026-12-24T23:02:33.861321Z",
-      "score": 10,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "fde83ece74ce4cbf",
       "category": "immigration",
       "title": "Priority processing for students who can't apply in Australia - Immigration and citizenship Website",
@@ -1261,6 +1295,57 @@
       "policy_status": null
     },
     {
+      "id": "60c2804e4ba00021",
+      "category": "investing",
+      "title": "Ripple's Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin - Bitcoin News",
+      "summary": "Ripple's Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin Bitcoin News",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaWxkR2g1VlVkRWtzYUYtUHpqMndaVm4zNGRod1ExWDhvLUFmUHpycVBhSFdUUDZXQUx0VG9NYXZUZ2VmbUsxYjE5dzF2YWNzVC1wblkzSXFCNjY2SGZ1UGVBdHcwcmdYMElGcTA4UmZGbzNJYUUySUNjZkdCNVJ6dlBIWGN0RFB0cWxEZjIyXzZqX1lxclgwSA?oc=5",
+      "source": "Web3 监管 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-31T23:10:16Z",
+      "first_seen": "2026-12-31T23:41:56.781745Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "7c1489c771358ff4",
+      "category": "tech",
+      "title": "The Next Test for AI Agent Payments Is Reconstructing a Disputed Transaction - KoreaTechDesk",
+      "summary": "The Next Test for AI Agent Payments Is Reconstructing a Disputed Transaction KoreaTechDesk",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONmxROVY1SUIyX0RkMVB6UlpUdUZEVFpES3JwNDFhanI1R3p0RlMwV2dSdmMwbFZFa21iazhGWWkydmtVZ2k2MlVYVkVsUEI1ZW1DR3JSeVlVTk1aeHM0VFg3SlBwbDh0UFpJSVc4c1hZQ0EwOGg0MU11ZFZYQzB4TUc3X3lPU2FXRHc?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-31T23:00:00Z",
+      "first_seen": "2026-12-31T23:41:56.781745Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "d2fbba8c7fecd9cd",
+      "category": "tech",
+      "title": "The HackerNoon Newsletter: How to Tell If Your AI Agent Skills Actually Work (12/31/2026) - HackerNoon",
+      "summary": "The HackerNoon Newsletter: How to Tell If Your AI Agent Skills Actually Work (12/31/2026) HackerNoon",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80SFFHbFR0TjB3bFBUcmRqNkNCalVBM0ZaOUFvU2E1aHhCMm0yTllxTnhnOEJpcko5d2pMQm1yS1I2WlFyM3NCM1NDZndHaFBLVGRTeHlEOA?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2026-12-31T20:37:30Z",
+      "first_seen": "2026-12-31T23:41:56.781745Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "2a351d6d27be86cb",
       "category": "tech",
       "title": "AI Agent Woki Launches on WhatsGPS, Bringing a New Conversational Experience to Fleet Management - The Globe and Mail",
@@ -1295,57 +1380,6 @@
       "policy_status": null
     },
     {
-      "id": "9082671e4bb6b606",
-      "category": "investing",
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2026-12-31T18:00:00Z",
-      "first_seen": "2026-12-31T19:58:04.163986Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6ad01b5dfea3a2ed",
-      "category": "tech",
-      "title": "Obsidian offers official skills for AI agents working with notes - Online Tech Tips",
-      "summary": "Obsidian offers official skills for AI agents working with notes Online Tech Tips",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc3NIeWhseDZHeHFoVjlfYnFZem9ibmo2WTJYRGF5T3cxSUIyMUY4N083M1A4M2dlcDNFazBXb1g3YjFDRG9YNExuYUEydTV1WkNla2x1OERLV1hCMzlmdkdFeDh1cjVocGM1eGVLcWJidnUweFE?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-31T17:45:39Z",
-      "first_seen": "2026-12-31T19:58:04.163986Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "a0eb7bf804a8abe7",
-      "category": "investing",
-      "title": "The Smartest Nuclear Energy ETF to Buy With $1,000 Right Now - Nasdaq",
-      "summary": "The Smartest Nuclear Energy ETF to Buy With $1,000 Right Now Nasdaq",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0pLVEFtZ3JON3BwcUVLN1ltbkVjTHZxR0w5WVdJMUtSN183OFVmRXluc1U0cVRCMW9wMXlkSGFOeDlDUFJwTmtudUx4a2puSk0tTXZGRFh2dWxmaTBLcDZkTWt1enAyTnZtSFZ6XzR6U1N0dWtHRGQ2VGlyQ0lseVdCZl8?oc=5",
-      "source": "纳指与标普 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-31T17:43:00Z",
-      "first_seen": "2026-12-31T19:58:04.163986Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "e6dfd82bb15b7c29",
       "category": "world",
       "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
@@ -1366,7 +1400,7 @@
       "id": "1d26b73c5c79576f",
       "category": "world",
       "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-      "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Get our daily political email , free app or daily news podcast Coalition ministers authorised militar",
+      "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentag",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -1417,7 +1451,7 @@
       "id": "63df174ddedd3088",
       "category": "world",
       "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-      "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states The Howard government considered using federal law to force holdout states including Queensland to introduce day",
+      "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says Australia",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -2131,7 +2165,7 @@
       "id": "714003aa1d72ccd1",
       "category": "world",
       "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast Nick Minchin has revealed he confronted Jo",
+      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon c",
       "title_zh": "",
       "summary_zh": "",
       "why_zh": "",
@@ -2207,40 +2241,6 @@
       "source": "中国与世界 · Google 新闻索引",
       "source_kind": "index",
       "published_at": "2026-12-31T10:07:37Z",
-      "first_seen": "2026-12-31T19:58:04.163986Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "4d8cbf2cddfc0804",
-      "category": "world",
-      "title": "新动能对经济增长贡献率超40%，中国经济加速“换芯” - 21财经",
-      "summary": "新动能对经济增长贡献率超40%，中国经济加速“换芯” 21财经",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc3BxcVdveXBDSkpYb2hGY1hlaEhoemFHOGNRTEFRM19SZkxvOTlVX2k0QWlTQVc0SzNwUzlBYmVIMnlHT3V2OWFSb01DMlpmcVY2MGFaRU1Hc29GcjNCNHd6bktIaHpfVEYzWldJSDBmN29RYUhFVXJMYmtrRWc3aUtVMWl3YXd2ZlZhVQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-31T09:35:00Z",
-      "first_seen": "2026-12-31T19:58:04.163986Z",
-      "score": 6,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "85048a4b4d75e5f2",
-      "category": "world",
-      "title": "这一年，中国经济韧性的一个县域注脚 - 新华网浙江",
-      "summary": "这一年，中国经济韧性的一个县域注脚 新华网浙江",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRFhBQ3dYOXAwUVl5Sm9UOGI3TWdFNWVsLWZEbS1FY0tUTVR0Wk9BcXB5MHBOMkRNSkZDaHZ5OHlhRVZERGVVNnpKOHVfQ3J5bEFPVElfRlpsVEQ3VkQ4a1ZZSlhOYU1DVXd1TEFNZUttY3VLbEZxSXozSnZOZzJuLVl3?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-31T09:23:23Z",
       "first_seen": "2026-12-31T19:58:04.163986Z",
       "score": 6,
       "ai_generated": false,
@@ -2385,15 +2385,15 @@
   ],
   "digests": {
     "world": [
+      "f98e7f950aeffa0b",
+      "8020f86b46e27ef9",
       "e6dfd82bb15b7c29",
-      "1d26b73c5c79576f",
-      "6bf75247522c8fbe",
-      "f7ccd8e15f38fa2a"
+      "1d26b73c5c79576f"
     ],
     "tech": [
       "d3c10e6e4cfcb480",
       "76d00e96e0aee611",
-      "66fb885415ac44e2",
+      "c93255c0a8b5c3a7",
       "feb3b2fbaf2e0390"
     ],
     "immigration": [
@@ -2434,7 +2434,7 @@
         "name": "澳洲移民官网 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 17
+        "items": 18
       },
       {
         "name": "英国移民政策 · Google 索引",
@@ -2446,7 +2446,7 @@
         "name": "香港入境事务处 · Google 索引",
         "category": "immigration",
         "ok": true,
-        "items": 7
+        "items": 9
       },
       {
         "name": "CoinDesk",
@@ -2494,7 +2494,7 @@
         "name": "Hacker News 热门",
         "category": "tech",
         "ok": true,
-        "items": 19
+        "items": 14
       },
       {
         "name": "MIT Technology Review",
@@ -2518,7 +2518,7 @@
         "name": "BBC World",
         "category": "world",
         "ok": true,
-        "items": 34
+        "items": 35
       },
       {
         "name": "The Guardian World",
@@ -2536,7 +2536,7 @@
         "name": "国际要闻 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 15
+        "items": 16
       }
     ]
   }
