@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:00:10.308858Z",
+  "generated_at": "2027-01-01T23:49:24.042386Z",
   "is_demo": false,
   "items": [
     {
@@ -188,6 +188,23 @@
       "score": 11,
       "ai_generated": false,
       "policy_status": "待核验"
+    },
+    {
+      "id": "1f9969fee3eae2f1",
+      "category": "investing",
+      "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? - Nasdaq",
+      "summary": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? Nasdaq",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3huaVhfQTZINkRwU1dNZk1ReWRTWWE1R2ViMS0wNEhiaExKR1BXa250bURHajVTN0FnNWtxWm5aejlRbVdRdVdIQVFsRU9Yd2M1ZVZDZHJPOUZFYUxpMUN3UDU2SnllRF8wOG9NeGlxOG1vT0k1QVBGOWR3N1ZPdVVEWXc1dHdHOWRNRkM0LWNFWERGMzFDMmNNeEhjeDhCVXN6WDk0cTN3aUhrMTNJUmlmajF3dDQ?oc=5",
+      "source": "纳指与标普 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2027-01-01T22:05:00Z",
+      "first_seen": "2027-01-01T23:49:24.042386Z",
+      "score": 10,
+      "ai_generated": false,
+      "policy_status": null
     },
     {
       "id": "a5735194ba03ebf2",
@@ -1295,6 +1312,40 @@
       "policy_status": null
     },
     {
+      "id": "07b177217653fa26",
+      "category": "tech",
+      "title": "SentinelOne (S) Stock Looks Fully Valued On Its AI Agent Push - Simply Wall St",
+      "summary": "SentinelOne (S) Stock Looks Fully Valued On Its AI Agent Push Simply Wall St",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc28yQ0pNV2FQSVoxS2VCcjlUWExWUllubTFJUWFHRXR2bHIxUmVOeUdQZTlUUmlhbFlSZWxId2p1Nm1jN0VjMk9mczdmWWt0TkhCS0NlaEY0dGFHRmlhcnlTU1V3V2lEZ0FuVEtDY1RRUEE4SGhZNGh1SS1YNkZ0SUZERmx3T2NCYjk3QlR0TDg5REdCT2R1NE9PM25LaDBxRWhRdWVnSGNNN3lzcklkTl9uVlRsNzdLLW1TUnFfdTdsQdIBxwFBVV95cUxPdkhQODJZMFhoNmVMeWR5bzBXZVFSSTBoc1lMMzBnYUFvZEs5TEFkdWVadGFxNTJ4aThxYWhaVHAzMEVFQ3ZlY3ZpY1JjS29QVndtQ1JIejgyaFBvcTBHQm9qc3FGQmZfNTVfR21fbkx2bk9oNjlIWmh5aWhiNDhUZWJXejlpR25zUWZkZHdKbkRhYnEzREVmQVktUVpaTFZHSk52b2tYM2hFQUFjZnBOWFdBRjd5M1pLU1F3aVFCV1JOU0x2bnQ4?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2027-01-01T21:14:24Z",
+      "first_seen": "2027-01-01T23:49:24.042386Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "11629df7231c3e18",
+      "category": "tech",
+      "title": "Is Your Customer Service Team Ready To Talk To My AI Agent? - Forbes",
+      "summary": "Is Your Customer Service Team Ready To Talk To My AI Agent? Forbes",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYlhreWhFX0tmUjdlc0tsVEdiazJfQ2pSb09tTVRFMHd3eEtTMUNUa21xZXJXRUpFMHF4NDBsTkZLTkVXZnhleU1fN2M0NUZKbzBUOWs3T3ZwQkFZOExaOEpRSnhKaVUxQmtDeEFJVUVxZ2tGbDVKcl9hbEdGb0FxZl9Uem44UjFoV0kwdlhiNk4tT01UVW1hX0xGX08wdWMwa21VSGFVelBmRGdVLWZ5MmJ3?oc=5",
+      "source": "AI 行业 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2027-01-01T19:54:19Z",
+      "first_seen": "2027-01-01T23:49:24.042386Z",
+      "score": 8,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "6200799dfac542f1",
       "category": "tech",
       "title": "Video | Meta Muse: Best AI Agent of 2026? | Tech360 - NDTV",
@@ -1312,57 +1363,6 @@
       "policy_status": null
     },
     {
-      "id": "5cbf6451ffdc5cd9",
-      "category": "investing",
-      "title": "Where crypto’s biggest predictions went wrong in 2026",
-      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
-      "source": "Cointelegraph",
-      "source_kind": "media",
-      "published_at": "2027-01-01T17:13:39Z",
-      "first_seen": "2027-01-01T20:00:10.308858Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "c6f2ad1b58f4773a",
-      "category": "tech",
-      "title": "The popularity and problems of AI support agents - WBUR",
-      "summary": "The popularity and problems of AI support agents WBUR",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41ODVBVnF5MWpXc01uQnUtRTltSDRodjJ6NzRCYnZuQjBiNnpPMmpjckJvQmgwSTJDZkJLd0N2YUk1Qk9sUjBFZDlJR1V1MEpMNkVXMFVJRkxnRVh4LTB3UFRQTWhlU1gwNTRVaw?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2027-01-01T17:01:08Z",
-      "first_seen": "2027-01-01T20:00:10.308858Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "6656b5453fda7aca",
-      "category": "tech",
-      "title": "AI and semiconductor demand set to sustain Japan’s recovery in 2027 - Nation Thailand",
-      "summary": "AI and semiconductor demand set to sustain Japan’s recovery in 2027 Nation Thailand",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XTjgxTmVZenFQd1RkQlRMT3huOElWU3NxYU9Ba2tpVWRFVjh4QS00YUxhRm54MXR0M0hsTTJVMVlyT2l2ZExuTEhVTDFzM19TNFpuSDhXNFd5bWRTX1RZ?oc=5",
-      "source": "AI 行业 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2027-01-01T16:20:00Z",
-      "first_seen": "2027-01-01T20:00:10.308858Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "60d21174903697e9",
       "category": "tech",
       "title": "10 AI Predictions for 2027: ROI Reckonings, Agent Governance, and Rising Cyber Risks - OODA Loop",
@@ -1373,7 +1373,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm5yOUZOaFRrLXc5LXlkTVRxMVBwMTdfSWgyWEc3TF9YSG1Wd2tuYTdpd1BzaWlDcmRfT21FZ0tlRnYwa3NzZnJUalNmemhOX3ltdWZ5cUZTXzBDMVFjbHBOU20zaHROQkFnVk9uNjluTXR3R0dTZEFndkFMTzVGaGlOQ3d0SHp0RHJ3ZGVndFJRdk5Od0pQd0ZMVDVnaDRXUXBHTGoyWURILW5OZ0J6a3VjOS1xNUJCNmlDRkx3?oc=5",
       "source": "AI 行业 · Google 新闻索引",
       "source_kind": "index",
-      "published_at": "2027-01-01T15:52:02Z",
+      "published_at": "2027-01-01T17:46:52Z",
       "first_seen": "2027-01-01T20:00:10.308858Z",
       "score": 8,
       "ai_generated": false,
@@ -1890,57 +1890,6 @@
       "policy_status": null
     },
     {
-      "id": "89d55301742acec1",
-      "category": "world",
-      "title": "小特朗普：中国在考虑100年以后，美国政客却往往为了赢得选举，采取一些极其愚蠢的政策 - 凤凰网",
-      "summary": "小特朗普：中国在考虑100年以后，美国政客却往往为了赢得选举，采取一些极其愚蠢的政策 凤凰网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOa0FUNW9ZRjFhQUVZcjE0RUtiOXoyV1N6b3V3NnlXdVlfNlhlUjJpXzNJZUE4ZTlwRUlyTXkxNUVQNklOeV9TQ09RcXk?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-27T23:42:13Z",
-      "first_seen": "2026-12-28T06:42:48.325206Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "24b2aac0c219d28b",
-      "category": "world",
-      "title": "政策托底显成效 内需潜力待释放——2026年中国经济运行回望 - 证券时报",
-      "summary": "政策托底显成效 内需潜力待释放——2026年中国经济运行回望 证券时报",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EREtzZEFnMDdvMlhOQkRQVkx0M0tSc2hpNEY0Y2VqUUNDSDlzNXVtaHlYQkxjNEU2NUJzWGJ2bEFXdmlzUXN0SUkyeDNQNzBvREh5bEF0UVROZllz?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-27T22:57:00Z",
-      "first_seen": "2026-12-28T06:42:48.325206Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
-      "id": "26a70cea86946829",
-      "category": "world",
-      "title": "提升民生政策精准性有效性 - 中国经济网",
-      "summary": "提升民生政策精准性有效性 中国经济网",
-      "title_zh": "",
-      "summary_zh": "",
-      "why_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQXJtNzg3Y1JOeHlmaGJsRkNHNmI5VUcyUTFCRmZ4S0pjcHhUZEQza2QxaWZOcktySWlvYmY2NnBPRGxsRnFiQWVXdHVVdEZYOUdYb0JHNmYyNzUwZjJ4eHJTeWc5UV9TRk1acVZBQQ?oc=5",
-      "source": "中国与世界 · Google 新闻索引",
-      "source_kind": "index",
-      "published_at": "2026-12-27T22:21:00Z",
-      "first_seen": "2026-12-28T06:42:48.325206Z",
-      "score": 8,
-      "ai_generated": false,
-      "policy_status": null
-    },
-    {
       "id": "7d54936b56f54899",
       "category": "immigration",
       "title": "香港特別行政區政府入境事務處新資本投資者入境計劃延長逗留期限申請表香港特別行政區政府 - Immigration Department",
@@ -2128,6 +2077,23 @@
       "policy_status": "待核验"
     },
     {
+      "id": "3ed0025a1b022fa8",
+      "category": "world",
+      "title": "习近平震怒 下属质疑挑战他的这项政策 - 焦点新闻",
+      "summary": "习近平震怒 下属质疑挑战他的这项政策 焦点新闻",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwSVN6Y1VBLWR5XzVtWVdxMVVSZ29lN045amllSDZoaEpHcFh0TWYzVFBVcE40bjh1TUdPNGdqUnZaTzVvVFRiRUdfX3VQMEppbDdQMEtUaUFMS3phdDZWeEdLRlFoZw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2027-01-01T22:57:48Z",
+      "first_seen": "2027-01-01T23:49:24.042386Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
       "id": "e9d49df3db6f1696",
       "category": "world",
       "title": "跟经济老哥吃顿饭 他一句点破中国经济死穴 - 焦点新闻",
@@ -2242,6 +2208,40 @@
       "source_kind": "index",
       "published_at": "2027-01-01T11:00:49Z",
       "first_seen": "2027-01-01T14:53:08.333546Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "95abafff808ffa36",
+      "category": "world",
+      "title": "四项贷款贴息政策，延续至今年底 - 新浪网",
+      "summary": "四项贷款贴息政策，延续至今年底 新浪网",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JVVJqM1hSRVN4Ul9yTnJDMmg2VHJmamw2S2pJb05IRUk1Vlp1bWlmZlJnT1dJQ2hBNEZVdmNwSjF6M3JwVmRPV3NZbU1tY0JsckltRjA2LUtfWEV5dm1sazQweDlVQXFkLWtoYWNGVnZ2UQ?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2027-01-01T08:38:00Z",
+      "first_seen": "2027-01-01T23:49:24.042386Z",
+      "score": 6,
+      "ai_generated": false,
+      "policy_status": null
+    },
+    {
+      "id": "4269f716bfacbef3",
+      "category": "world",
+      "title": "企业家看2026中国经济⑦ 以科技之质，创生活之美 - 东方财富",
+      "summary": "企业家看2026中国经济⑦ 以科技之质，创生活之美 东方财富",
+      "title_zh": "",
+      "summary_zh": "",
+      "why_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1paFRmWHl2ZWt1a3Z2NHQ5MkhIRVg2dHJOdTJtSjJwakNTTU5JTjRtdC1xVWV3eXJmZjNEZ0s2ejVPZ0RZUEpHWVpkR1V3QlB6dGNEbGdjeWh1WW9QS0F0Q0JFdWp5Zw?oc=5",
+      "source": "中国与世界 · Google 新闻索引",
+      "source_kind": "index",
+      "published_at": "2027-01-01T08:05:22Z",
+      "first_seen": "2027-01-01T23:49:24.042386Z",
       "score": 6,
       "ai_generated": false,
       "policy_status": null
@@ -2415,8 +2415,8 @@
     "message": "未配置模型；外文文章保留原文"
   },
   "health": {
-    "ok": 19,
-    "failed": 1,
+    "ok": 20,
+    "failed": 0,
     "sources": [
       {
         "name": "加拿大 IRCC 官方新闻",
@@ -2493,9 +2493,8 @@
       {
         "name": "Hacker News 热门",
         "category": "tech",
-        "ok": false,
-        "items": 0,
-        "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Read timed out. (read timeout=5)"
+        "ok": true,
+        "items": 12
       },
       {
         "name": "MIT Technology Review",
@@ -2531,7 +2530,7 @@
         "name": "中国与世界 · Google 新闻索引",
         "category": "world",
         "ok": true,
-        "items": 26
+        "items": 25
       },
       {
         "name": "国际要闻 · Google 新闻索引",
